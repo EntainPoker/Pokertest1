@@ -196,7 +196,7 @@ const totalOpenTickets = epics.reduce((s, e) => s + e.children.filter(c => cat(c
 const totalSp = epics.reduce((s, e) => s + e.childSp, 0);
 
 const byAssignee = new Map();
-for (const e of openEpics) {
+for (const e of openEpicsBase) {
   const a = e.assignee || 'Unassigned';
   byAssignee.set(a, (byAssignee.get(a) || 0) + 1);
 }
