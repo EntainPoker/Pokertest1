@@ -159,6 +159,8 @@ for (const n of newKids) {
 for (const e of epics) {
   e.tickets = e.children.length;
   e.childSp = e.children.reduce((s, c) => s + (parseFloat(c.sp) || 0), 0);
+  // Pending SP = sum of SP on OPEN child tickets (the orange pending estimates), tallied to epic level.
+  e.pendingSp = e.children.reduce((s, c) => s + ((cat(c.status) !== 'done') ? (parseFloat(c.sp) || 0) : 0), 0);
   e.done = e.children.filter(c => cat(c.status) === 'done').length;
   e.pct = e.tickets ? Math.round(e.done / e.tickets * 100) : 0;
 }
