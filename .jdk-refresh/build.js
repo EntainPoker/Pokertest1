@@ -335,6 +335,23 @@ const HEAD_TABLE = '<table><thead><tr><th>Epic</th><th>Summary</th><th>Status</t
 const openPendingTotal = openEpics.reduce((s, e) => s + (e.pendingSp > 0 ? e.pendingSp : 0), 0);
 const openChildSpTotal = openEpics.reduce((s, e) => s + (e.childSp || 0), 0);
 const openTicketsTotal = openEpics.reduce((s, e) => s + e.tickets, 0);
+
+// Pending SP by CHILD-ticket assignee: sum SP of every OPEN child ticket that has SP (the orange cells),
+// grouped by that ticket's own assignee. Scoped to the Open section epics only (excludes the Original JDK Epic).
+const pendingByAssignee = new Map();
+let pendingBreakdownTotal = 0;
+for (const e of openEpics) {
+  for (const c of e.children) {
+    const isOpen = cat(c.status) !== 'done';
+    const spNum = parseFloat(c.sp);
+    if (isOpen && !isNaN(spNum) && spNum > 0) {
+      const a = c.assignee || 'Unassigned';
+      pendingByAssignee.set(a, (pendingByAssignee.get(a) || 0) + spNum);
+      pendingBreakdownTotal += spNum;
+    }
+  }
+}
+const pendingRows = [...pendingByAssignee.entries()].sort((a, b) => b[1] - a[1]);
 const OPEN_TOTALS_ROW =
   '<tr class="totals"><td></td><td></td><td></td><td></td>' +
   '<td class="num">&mdash;</td>' +
