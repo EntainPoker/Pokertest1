@@ -342,6 +342,7 @@ const openTicketsTotal = openEpics.reduce((s, e) => s + e.tickets, 0);
 // number as the Open totals row. Excludes the Original JDK Epic (not in openEpics).
 const pendingByAssignee = new Map();
 let pendingBreakdownTotal = 0;
+const unassignedPendingTickets = []; // individual unassigned child tickets in the breakdown
 for (const e of openEpics) {
   if (!isPendingOwner(e.assignee)) continue; // same rule as the epic-level Pending SP total
   for (const c of e.children) {
@@ -351,10 +352,15 @@ for (const e of openEpics) {
       const a = c.assignee || 'Unassigned';
       pendingByAssignee.set(a, (pendingByAssignee.get(a) || 0) + spNum);
       pendingBreakdownTotal += spNum;
+      if (!c.assignee || c.assignee === 'Unassigned') {
+        unassignedPendingTickets.push({ ...c, epicKey: e.key });
+      }
     }
   }
 }
 const pendingRows = [...pendingByAssignee.entries()].sort((a, b) => b[1] - a[1]);
+unassignedPendingTickets.sort((a, b) => a.key.localeCompare(b.key, undefined, { numeric: true }));
+const unassignedPendingTotal = unassignedPendingTickets.reduce((s, c) => s + (parseFloat(c.sp) || 0), 0);
 const OPEN_TOTALS_ROW =
   '<tr class="totals"><td></td><td></td><td></td><td></td>' +
   '<td class="num">&mdash;</td>' +
