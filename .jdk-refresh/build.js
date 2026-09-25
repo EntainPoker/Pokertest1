@@ -165,8 +165,9 @@ for (const e of epics) {
   e.tickets = e.children.length;
   e.childSp = e.children.reduce((s, c) => s + (parseFloat(c.sp) || 0), 0);
   // Pending SP = sum of SP on OPEN child tickets (orange pending estimates), tallied to epic level.
-  // Only counted when the ticket is assigned to Rajendra or Lloyd.
-  e.pendingSp = e.children.reduce((s, c) => s + ((cat(c.status) !== 'done' && isPendingOwner(c.assignee)) ? (parseFloat(c.sp) || 0) : 0), 0);
+  // Only surfaced at epic level when the EPIC is assigned to Neha or Shaik.
+  const rawPending = e.children.reduce((s, c) => s + ((cat(c.status) !== 'done') ? (parseFloat(c.sp) || 0) : 0), 0);
+  e.pendingSp = isPendingOwner(e.assignee) ? rawPending : 0;
   e.done = e.children.filter(c => cat(c.status) === 'done').length;
   e.pct = e.tickets ? Math.round(e.done / e.tickets * 100) : 0;
 }
