@@ -149,6 +149,9 @@ for (const e of epics) {
   }
 }
 
+// Refresh child titles from live summaries (read-only).
+for (const e of epics) for (const c of e.children) { if (sumUpd.has(c.key)) c.summaryHtml = esc(sumUpd.get(c.key)); }
+
 const existing = new Set();
 for (const e of epics) for (const c of e.children) existing.add(c.key);
 for (const n of newKids) {
