@@ -108,6 +108,10 @@ let targetsChanged = 0;
 // history, no longer applied.
 const childUpd = new Map(psv('child-updates.psv').map(r => [r.key, r]));
 const newKids = psv('new-children.psv');
+// Live summaries (titles) for ALL tickets, so epic/child names stay current. Read-only override.
+const sumUpd = fs.existsSync(path.join(__dirname, 'summaries.psv'))
+  ? new Map(psv('summaries.psv').map(r => [r.key, r.summary]))
+  : new Map();
 
 const changed = { epics: 0, children: 0, added: 0 };
 const epicByKey = new Map(epics.map(e => [e.key, e]));
