@@ -159,8 +159,9 @@ for (const n of newKids) {
 for (const e of epics) {
   e.tickets = e.children.length;
   e.childSp = e.children.reduce((s, c) => s + (parseFloat(c.sp) || 0), 0);
-  // Pending SP = sum of SP on OPEN child tickets (the orange pending estimates), tallied to epic level.
-  e.pendingSp = e.children.reduce((s, c) => s + ((cat(c.status) !== 'done') ? (parseFloat(c.sp) || 0) : 0), 0);
+  // Pending SP = sum of SP on OPEN child tickets (orange pending estimates), tallied to epic level.
+  // Only counted when the ticket is assigned to Rajendra or Lloyd.
+  e.pendingSp = e.children.reduce((s, c) => s + ((cat(c.status) !== 'done' && isPendingOwner(c.assignee)) ? (parseFloat(c.sp) || 0) : 0), 0);
   e.done = e.children.filter(c => cat(c.status) === 'done').length;
   e.pct = e.tickets ? Math.round(e.done / e.tickets * 100) : 0;
 }
@@ -225,7 +226,7 @@ function epicRow(e, id) {
     `<td class="num tc">${e.tickets}</td>` +
     `<td><div class="bar"><span style="width:${e.pct}%"></span></div><small>${e.done}/${e.tickets}</small></td>` +
     `<td>${e.due || '-'}</td><td>${e.indEnd || '-'}</td></tr>` +
-    `<tr id="${id}" class="kidrow"><td colspan="10"><table class="kids"><thead><tr><th>Ticket</th><th>Type</th><th>Summary</th><th>Status</th><th>Assignee</th><th>SP</th><th>Pending SP</th></tr></thead><tbody>${kids}</tbody></table></td></tr>`;
+    `<tr id="${id}" class="kidrow"><td colspan="11"><table class="kids"><thead><tr><th>Ticket</th><th>Type</th><th>Summary</th><th>Status</th><th>Assignee</th><th>SP</th><th>Pending SP</th></tr></thead><tbody>${kids}</tbody></table></td></tr>`;
 }
 
 const styleM = html.match(/<style>[\s\S]*?<\/style>/);
