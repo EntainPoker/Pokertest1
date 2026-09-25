@@ -166,7 +166,7 @@ for (const e of epics) {
 const openEpics = epics.filter(e => cat(e.status) !== 'done').sort((a, b) => b.tickets - a.tickets);
 const allClosedEpics = epics.filter(e => cat(e.status) === 'done').sort((a, b) => b.tickets - a.tickets);
 // The main Phase 0-to-4 closed epics (with child work) go in their own "JDK Closed" section.
-const JDK_CLOSED_KEYS = new Set(['POK-41941','POK-42077','POK-41958','POK-41957','POK-41943','POK-41949','POK-41942','POK-41951']);
+const JDK_CLOSED_KEYS = new Set(['POK-39358','POK-35689','POK-41941','POK-42077','POK-41958','POK-41957','POK-41943','POK-41949','POK-41942','POK-41951']);
 const jdkClosedEpics = allClosedEpics.filter(e => JDK_CLOSED_KEYS.has(e.key));
 const closedEpics = allClosedEpics.filter(e => !JDK_CLOSED_KEYS.has(e.key));
 
