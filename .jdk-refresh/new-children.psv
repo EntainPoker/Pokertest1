@@ -429,21 +429,21 @@ POK-42106|POK-42061|Story|[QA8] Dev Testing — PJM — Phase 4
 POK-42107|POK-42061|Story|[Dublin DC] Production Deployment — PJM — Phase 4
 POK-42108|POK-42061|Story|[US DC] Production Deployment — PJM — Phase 4
 POK-42109|POK-42062|Story|[E7] Deployment — PGS — Phase 4
-POK-42110|POK-42062|Story|[E7] Dev Testing — PGS — Phase 4
+POK-42110|POK-42062|Story|[E7] QA Testing — PGS — Phase 4
 POK-42111|POK-42062|Story|[QA8] Deployment — PGS — Phase 4
-POK-42112|POK-42062|Story|[QA8] Dev Testing — PGS — Phase 4
+POK-42112|POK-42062|Story|[QA8] QA Testing — PGS — Phase 4
 POK-42113|POK-42062|Story|[Dublin DC] Production Deployment — PGS — Phase 4
 POK-42114|POK-42062|Story|[US DC] Production Deployment — PGS — Phase 4
 POK-42115|POK-42063|Story|[E7] Deployment — PGC — Phase 4
-POK-42116|POK-42063|Story|[E7] Dev Testing — PGC — Phase 4
+POK-42116|POK-42063|Story|[E7] QA Testing — PGC — Phase 4
 POK-42117|POK-42063|Story|[QA8] Deployment — PGC — Phase 4
-POK-42118|POK-42063|Story|[QA8] Dev Testing — PGC — Phase 4
+POK-42118|POK-42063|Story|[QA8] QA Testing — PGC — Phase 4
 POK-42119|POK-42063|Story|[Dublin DC] Production Deployment — PGC — Phase 4
 POK-42120|POK-42063|Story|[US DC] Production Deployment — PGC — Phase 4
 POK-42121|POK-42064|Story|[E7] Deployment — PMC — Phase 4
-POK-42122|POK-42064|Story|[E7] Dev Testing — PMC — Phase 4
+POK-42122|POK-42064|Story|[E7] QA Testing — PMC — Phase 4
 POK-42123|POK-42064|Story|[QA8] Deployment — PMC — Phase 4
-POK-42124|POK-42064|Story|[QA8] Dev Testing — PMC — Phase 4
+POK-42124|POK-42064|Story|[QA8] QA Testing — PMC — Phase 4
 POK-42125|POK-42064|Story|[Dublin DC] Production Deployment — PMC — Phase 4
 POK-42126|POK-42064|Story|[US DC] Production Deployment — PMC — Phase 4
 POK-42127|POK-42065|Story|[E7] Deployment — PCL — Phase 4
@@ -459,15 +459,15 @@ POK-42136|POK-42066|Story|[QA8] Dev Testing — HRC — Phase 4
 POK-42137|POK-42066|Story|[Dublin DC] Production Deployment — HRC — Phase 4
 POK-42138|POK-42066|Story|[US DC] Production Deployment — HRC — Phase 4
 POK-42139|POK-42067|Story|[E7] Deployment — LBS — Phase 4
-POK-42140|POK-42067|Story|[E7] Dev Testing — LBS — Phase 4
+POK-42140|POK-42067|Story|[E7] QA Testing — LBS — Phase 4
 POK-42141|POK-42067|Story|[QA8] Deployment — LBS — Phase 4
-POK-42142|POK-42067|Story|[QA8] Dev Testing — LBS — Phase 4
+POK-42142|POK-42067|Story|[QA8] QA Testing — LBS — Phase 4
 POK-42143|POK-42067|Story|[Dublin DC] Production Deployment — LBS — Phase 4
 POK-42144|POK-42067|Story|[US DC] Production Deployment — LBS — Phase 4
 POK-42145|POK-42068|Story|[E7] Deployment — PDS — Phase 4
-POK-42146|POK-42068|Story|[E7] Dev Testing — PDS — Phase 4
+POK-42146|POK-42068|Story|[E7] QA Testing — PDS — Phase 4
 POK-42147|POK-42068|Story|[QA8] Deployment — PDS — Phase 4
-POK-42148|POK-42068|Story|[QA8] Dev Testing — PDS — Phase 4
+POK-42148|POK-42068|Story|[QA8] QA Testing — PDS — Phase 4
 POK-42149|POK-42068|Story|[Dublin DC] Production Deployment — PDS — Phase 4
 POK-42150|POK-42068|Story|[US DC] Production Deployment — PDS — Phase 4
 POK-42151|POK-42069|Story|[E7] Deployment — PUS — Phase 4
@@ -477,9 +477,9 @@ POK-42154|POK-42069|Story|[QA8] Testing — PUS — Phase 4
 POK-42155|POK-42069|Story|[Dublin DC] Production Deployment — PUS — Phase 4
 POK-42156|POK-42069|Story|[US DC] Production Deployment — PUS — Phase 4
 POK-42157|POK-42070|Story|[E7] Deployment — PHA — Phase 4
-POK-42158|POK-42070|Story|[E7] Dev Testing — PHA — Phase 4
+POK-42158|POK-42070|Story|[E7] QA Testing — PHA — Phase 4
 POK-42159|POK-42070|Story|[QA8] Deployment — PHA — Phase 4
-POK-42160|POK-42070|Story|[QA8] Dev Testing — PHA — Phase 4
+POK-42160|POK-42070|Story|[QA8] QA Testing — PHA — Phase 4
 POK-42161|POK-42070|Story|[Dublin DC] Production Deployment — PHA — Phase 4
 POK-42162|POK-42070|Story|[US DC] Production Deployment — PHA — Phase 4
 POK-42163|POK-42071|Story|[E7] Deployment — PCM — Phase 4
@@ -495,7 +495,7 @@ POK-42178|POK-42073|Story|[QA8] Dev Testing — AVW — Phase 4
 POK-42179|POK-42073|Story|[Dublin DC] Production Deployment — AVW — Phase 4
 POK-42180|POK-42073|Story|[US DC] Production Deployment — AVW — Phase 4
 POK-42181|POK-42074|Story|[E7] Deployment — PHH — Phase 4
-POK-42182|POK-42074|Story|[E7] Dev Testing — PHH — Phase 4
+POK-42182|POK-42074|Story|[E7] QA Testing — PHH — Phase 4
 POK-42183|POK-42074|Story|[QA8] Deployment — PHH — Phase 4
 POK-42184|POK-42074|Story|[QA8] Dev Testing — PHH — Phase 4
 POK-42185|POK-42074|Story|[Dublin DC] Production Deployment — PHH — Phase 4
@@ -631,5 +631,5 @@ POK-45054|POK-41938|Bug|Both HH replayer and gametable replayer are not loading 
 POK-45105|POK-42071|Bug|Technical issue is shown when trying to create a poker club on Staging
 POK-45182|POK-41940|Story|HRC AND PHP Json files Deployment in US UDC Poker services
 POK-45290|POK-40379|Story|Java Migration POC: Upgrade one of the game server JREs from Java 7 to Java 8 and stabilise the service.
-POK-45304|POK-41938|Story|New deployment - [US DC] Production Deployment � PWF � Phase 4
-POK-45303|POK-41938|Story|New Deployment - [Dublin DC] Production Deployment � PWF � Phase 4
+POK-45303|POK-41938|Story|New Deployment - [Dublin DC] Production Deployment — PWF — Phase 4
+POK-45304|POK-41938|Story|New deployment - [US DC] Production Deployment — PWF — Phase 4

@@ -313,6 +313,18 @@ const staleNote = (Date.now() - asOf.getTime()) > 12 * 3600 * 1000
   : '';
 const HEAD_TABLE = '<table><thead><tr><th>Epic</th><th>Summary</th><th>Status</th><th>Assignee</th><th>Epic SP</th><th>Child SP</th><th>Pending SP</th><th>Tickets</th><th>Progress</th><th>Due Date</th><th>Indicative End</th></tr></thead><tbody>';
 
+// Totals row for the bottom of the Open section: sum of epic-level Pending SP + Child SP + Tickets.
+const openPendingTotal = openEpics.reduce((s, e) => s + (e.pendingSp > 0 ? e.pendingSp : 0), 0);
+const openChildSpTotal = openEpics.reduce((s, e) => s + (e.childSp || 0), 0);
+const openTicketsTotal = openEpics.reduce((s, e) => s + e.tickets, 0);
+const OPEN_TOTALS_ROW =
+  '<tr class="totals"><td></td><td></td><td></td><td></td>' +
+  '<td class="num">&mdash;</td>' +
+  `<td class="num">${openChildSpTotal}</td>` +
+  `<td class="num pendingsp">${openPendingTotal}</td>` +
+  `<td class="num tc">${openTicketsTotal}</td>` +
+  '<td></td><td></td><td></td></tr>';
+
 const out = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">

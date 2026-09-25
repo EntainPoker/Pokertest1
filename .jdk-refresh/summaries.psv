@@ -472,21 +472,21 @@ POK-42106|Story|[QA8] Dev Testing — PJM — Phase 4
 POK-42107|Story|[Dublin DC] Production Deployment — PJM — Phase 4
 POK-42108|Story|[US DC] Production Deployment — PJM — Phase 4
 POK-42109|Story|[E7] Deployment — PGS — Phase 4
-POK-42110|Story|[E7] Dev Testing — PGS — Phase 4
+POK-42110|Story|[E7] QA Testing — PGS — Phase 4
 POK-42111|Story|[QA8] Deployment — PGS — Phase 4
-POK-42112|Story|[QA8] Dev Testing — PGS — Phase 4
+POK-42112|Story|[QA8] QA Testing — PGS — Phase 4
 POK-42113|Story|[Dublin DC] Production Deployment — PGS — Phase 4
 POK-42114|Story|[US DC] Production Deployment — PGS — Phase 4
 POK-42115|Story|[E7] Deployment — PGC — Phase 4
-POK-42116|Story|[E7] Dev Testing — PGC — Phase 4
+POK-42116|Story|[E7] QA Testing — PGC — Phase 4
 POK-42117|Story|[QA8] Deployment — PGC — Phase 4
-POK-42118|Story|[QA8] Dev Testing — PGC — Phase 4
+POK-42118|Story|[QA8] QA Testing — PGC — Phase 4
 POK-42119|Story|[Dublin DC] Production Deployment — PGC — Phase 4
 POK-42120|Story|[US DC] Production Deployment — PGC — Phase 4
 POK-42121|Story|[E7] Deployment — PMC — Phase 4
-POK-42122|Story|[E7] Dev Testing — PMC — Phase 4
+POK-42122|Story|[E7] QA Testing — PMC — Phase 4
 POK-42123|Story|[QA8] Deployment — PMC — Phase 4
-POK-42124|Story|[QA8] Dev Testing — PMC — Phase 4
+POK-42124|Story|[QA8] QA Testing — PMC — Phase 4
 POK-42125|Story|[Dublin DC] Production Deployment — PMC — Phase 4
 POK-42126|Story|[US DC] Production Deployment — PMC — Phase 4
 POK-42127|Story|[E7] Deployment — PCL — Phase 4
@@ -502,15 +502,15 @@ POK-42136|Story|[QA8] Dev Testing — HRC — Phase 4
 POK-42137|Story|[Dublin DC] Production Deployment — HRC — Phase 4
 POK-42138|Story|[US DC] Production Deployment — HRC — Phase 4
 POK-42139|Story|[E7] Deployment — LBS — Phase 4
-POK-42140|Story|[E7] Dev Testing — LBS — Phase 4
+POK-42140|Story|[E7] QA Testing — LBS — Phase 4
 POK-42141|Story|[QA8] Deployment — LBS — Phase 4
-POK-42142|Story|[QA8] Dev Testing — LBS — Phase 4
+POK-42142|Story|[QA8] QA Testing — LBS — Phase 4
 POK-42143|Story|[Dublin DC] Production Deployment — LBS — Phase 4
 POK-42144|Story|[US DC] Production Deployment — LBS — Phase 4
 POK-42145|Story|[E7] Deployment — PDS — Phase 4
-POK-42146|Story|[E7] Dev Testing — PDS — Phase 4
+POK-42146|Story|[E7] QA Testing — PDS — Phase 4
 POK-42147|Story|[QA8] Deployment — PDS — Phase 4
-POK-42148|Story|[QA8] Dev Testing — PDS — Phase 4
+POK-42148|Story|[QA8] QA Testing — PDS — Phase 4
 POK-42149|Story|[Dublin DC] Production Deployment — PDS — Phase 4
 POK-42150|Story|[US DC] Production Deployment — PDS — Phase 4
 POK-42151|Story|[E7] Deployment — PUS — Phase 4
@@ -520,9 +520,9 @@ POK-42154|Story|[QA8] Testing — PUS — Phase 4
 POK-42155|Story|[Dublin DC] Production Deployment — PUS — Phase 4
 POK-42156|Story|[US DC] Production Deployment — PUS — Phase 4
 POK-42157|Story|[E7] Deployment — PHA — Phase 4
-POK-42158|Story|[E7] Dev Testing — PHA — Phase 4
+POK-42158|Story|[E7] QA Testing — PHA — Phase 4
 POK-42159|Story|[QA8] Deployment — PHA — Phase 4
-POK-42160|Story|[QA8] Dev Testing — PHA — Phase 4
+POK-42160|Story|[QA8] QA Testing — PHA — Phase 4
 POK-42161|Story|[Dublin DC] Production Deployment — PHA — Phase 4
 POK-42162|Story|[US DC] Production Deployment — PHA — Phase 4
 POK-42163|Story|[E7] Deployment — PCM — Phase 4
@@ -538,7 +538,7 @@ POK-42178|Story|[QA8] Dev Testing — AVW — Phase 4
 POK-42179|Story|[Dublin DC] Production Deployment — AVW — Phase 4
 POK-42180|Story|[US DC] Production Deployment — AVW — Phase 4
 POK-42181|Story|[E7] Deployment — PHH — Phase 4
-POK-42182|Story|[E7] Dev Testing — PHH — Phase 4
+POK-42182|Story|[E7] QA Testing — PHH — Phase 4
 POK-42183|Story|[QA8] Deployment — PHH — Phase 4
 POK-42184|Story|[QA8] Dev Testing — PHH — Phase 4
 POK-42185|Story|[Dublin DC] Production Deployment — PHH — Phase 4
@@ -714,3 +714,5 @@ POK-45054|Bug|Both HH replayer and gametable replayer are not loading in UDCLL
 POK-45105|Bug|Technical issue is shown when trying to create a poker club on Staging
 POK-45182|Story|HRC AND PHP Json files Deployment in US UDC Poker services
 POK-45290|Story|Java Migration POC: Upgrade one of the game server JREs from Java 7 to Java 8 and stabilise the service.
+POK-45303|Story|New Deployment - [Dublin DC] Production Deployment — PWF — Phase 4
+POK-45304|Story|New deployment - [US DC] Production Deployment — PWF — Phase 4
