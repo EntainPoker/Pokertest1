@@ -33,10 +33,10 @@ function cat(status) {
   if (TODO.has(status)) return 'todo';
   return 'prog';
 }
-// Pending SP is only surfaced for tickets owned by these people.
+// Epic-level Pending SP total is only surfaced for epics owned by Neha or Shaik.
 function isPendingOwner(assignee) {
   const a = String(assignee || '').toLowerCase();
-  return a.includes('rajendra') || a.includes('lloyd');
+  return a.includes('nehasree') || a.includes('neha') || a.includes('shaik') || a.includes('rajiya');
 }
 function pill(status) {
   const c = cat(status);
