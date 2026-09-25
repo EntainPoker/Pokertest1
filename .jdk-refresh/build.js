@@ -33,6 +33,11 @@ function cat(status) {
   if (TODO.has(status)) return 'todo';
   return 'prog';
 }
+// Pending SP is only surfaced for tickets owned by these people.
+function isPendingOwner(assignee) {
+  const a = String(assignee || '').toLowerCase();
+  return a.includes('rajendra') || a.includes('lloyd');
+}
 function pill(status) {
   const c = cat(status);
   const cls = c === 'done' ? 'st-closed' : (c === 'todo' ? 'st-new' : 'st-prog');
