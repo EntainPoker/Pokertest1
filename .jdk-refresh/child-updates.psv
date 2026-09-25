@@ -1,81 +1,634 @@
 key|status|assignee|sp
+POK-35622|Closed|Vithal Mavuluri|3
+POK-35690|Closed|K Kranthi Kumar|
+POK-35717|Closed|K Kranthi Kumar|
+POK-35897|Open|Unassigned|
+POK-35940|Closed|Vithal Mavuluri|3
+POK-36087|Closed|Vithal Mavuluri|3
+POK-36088|Closed|Vithal Mavuluri|2
+POK-36301|On Hold|Unassigned|3
+POK-36524|Closed|Vithal Mavuluri|3
+POK-36621|Closed|Rajendra Prasad Kathera|5
+POK-36681|Closed|Vithal Mavuluri|3
+POK-36701|Closed|Goutham Pogaku|3
+POK-36787|Open|Naupada Kishan Patnaik|3
+POK-36796|Closed|Goutham Pogaku|5
+POK-36825|Closed|Vithal Mavuluri|5
+POK-36826|Closed|Vithal Mavuluri|3
+POK-36827|Closed|Vithal Mavuluri|5
+POK-36828|Closed|Vithal Mavuluri|5
+POK-36884|Closed|Goutham Pogaku|3
+POK-36885|Open|Goutham Pogaku|3
+POK-36886|Closed|Goutham Pogaku|3
+POK-36887|Open|Goutham Pogaku|3
+POK-37070|Closed|Goutham Pogaku|3
+POK-37071|On Hold|Goutham Pogaku|5
+POK-37159|Closed|Vithal Mavuluri|1
+POK-37830|Closed|Bharani Kumar Adusumilli|5
+POK-38041|Closed|Goutham Pogaku|3
+POK-38064|Closed|Bharani Kumar Adusumilli|5
+POK-38079|Closed|Sampath Kumar Koninti|1
+POK-38091|Closed|Goutham Pogaku|2
+POK-38094|Open|Vithal Mavuluri|1
+POK-38147|Closed|Rajendra Prasad Kathera|2
+POK-38172|Closed|Bharani Kumar Adusumilli|3
+POK-38585|On Hold|Goutham Pogaku|3
+POK-38790|Open|Vithal Mavuluri|
+POK-39359|Closed|Vithal Mavuluri|2
+POK-39361|Closed|Vithal Mavuluri|2
+POK-39362|Closed|Naupada Kishan Patnaik|2
+POK-39364|Closed|Naupada Kishan Patnaik|2
+POK-39365|Closed|Naupada Kishan Patnaik|2
+POK-39366|Closed|Vithal Mavuluri|2
+POK-39367|Closed|Nilakantam Nehasree|2
+POK-39368|Closed|Vithal Mavuluri|2
+POK-39369|Closed|Vithal Mavuluri|2
+POK-39370|Closed|Vithal Mavuluri|2
+POK-39372|Closed|Naupada Kishan Patnaik|2
+POK-39373|Closed|Naupada Kishan Patnaik|2
+POK-39374|Closed|Goutham Pogaku|2
+POK-39376|Closed|Goutham Pogaku|2
+POK-39377|Closed|Goutham Pogaku|2
+POK-39378|Closed|Goutham Pogaku|2
+POK-39379|Closed|Goutham Pogaku|2
+POK-39381|Closed|Nilakantam Nehasree|2
+POK-39382|Closed|Nilakantam Nehasree|2
+POK-39383|Closed|Rajendra Prasad Kathera|5
+POK-39384|Closed|Rajendra Prasad Kathera|5
+POK-39385|Closed|Rajendra Prasad Kathera|5
+POK-39386|Closed|Naupada Kishan Patnaik|2
+POK-39387|Closed|Naupada Kishan Patnaik|2
+POK-39388|Closed|Vithal Mavuluri|2
+POK-39389|Closed|Vithal Mavuluri|2
+POK-39390|Closed|Vithal Mavuluri|2
+POK-39391|Closed|Vithal Mavuluri|2
+POK-39392|Closed|Goutham Pogaku|2
+POK-39393|Closed|Vithal Mavuluri|2
+POK-39394|Closed|Vithal Mavuluri|2
+POK-39395|Closed|Goutham Pogaku|3
+POK-39396|Closed|Goutham Pogaku|2
+POK-39397|Closed|Nilakantam Nehasree|
+POK-39398|Closed|Nilakantam Nehasree|
+POK-39399|Closed|Nilakantam Nehasree|
+POK-39400|Closed|Nilakantam Nehasree|
+POK-39401|Closed|Nilakantam Nehasree|
+POK-39402|Closed|Nilakantam Nehasree|
+POK-39403|Closed|Naupada Kishan Patnaik|
+POK-39404|Closed|Bharani Kumar Adusumilli|5
+POK-40381|Closed|Kavya Bandari|5
+POK-40386|Closed|Abhishek Bhaskaran|1
+POK-40391|Closed|Abhishek Bhaskaran|3
+POK-40396|Closed|Shiva Krishna Reddy Kamireddy|2
 POK-40401|On Hold|Michael Mcmahon|3
+POK-40406|Closed|Abhishek Bhaskaran|8
+POK-40411|Closed|Shiva Krishna Reddy Kamireddy|5
+POK-40416|Closed|Kavya Bandari|5
+POK-40421|Closed|Nilakantam Nehasree|
+POK-40426|Closed|Nilakantam Nehasree|
+POK-40431|Open|Unassigned|
+POK-40436|Open|Unassigned|
+POK-40441|Open|Unassigned|
+POK-40446|Open|Unassigned|
+POK-40451|Closed|Shaik Rajiya|
+POK-40456|Open|Unassigned|
+POK-40461|Closed|Nilakantam Nehasree|
+POK-40466|Open|Unassigned|
+POK-40471|Closed|Nilakantam Nehasree|
+POK-40476|Closed|Nilakantam Nehasree|
+POK-40486|Closed|Vithal Mavuluri|2
+POK-40491|Closed|Vithal Mavuluri|3
+POK-40496|Closed|Vithal Mavuluri|3
+POK-40511|Closed|Bharani Kumar Adusumilli|3
+POK-40526|Closed|Bharani Kumar Adusumilli|5
+POK-40551|Closed|Goutham Pogaku|2
+POK-40566|Closed|Rajendra Prasad Kathera|2
+POK-40586|Closed|Vithal Mavuluri|2
+POK-40591|Closed|Naupada Kishan Patnaik|2
+POK-40658|Closed|Unassigned|
+POK-40758|Closed|Ramesh Sriramula|
+POK-40964|Closed|Nilakantam Nehasree|3
+POK-40965|Closed|Nilakantam Nehasree|3
+POK-40970|Closed|Rajendra Prasad Kathera|8
+POK-40973|Closed|Nilakantam Nehasree|2
+POK-40974|Closed|Nilakantam Nehasree|5
+POK-41047|Closed|Vithal Mavuluri|1
+POK-41048|Closed|Vithal Mavuluri|2
+POK-41049|Open|Vithal Mavuluri|
+POK-41050|Open|Unassigned|
+POK-41051|Open|Unassigned|
+POK-41053|Closed|Shaik Rajiya|1
+POK-41054|Closed|Shaik Rajiya|2
+POK-41055|Closed|Prem Kumar Adepu|2
+POK-41056|Closed|Prem Kumar Adepu|3
+POK-41057|Closed|Prem Kumar Adepu|3
+POK-41058|Closed|Nilakantam Nehasree|3
+POK-41059|Closed|Nilakantam Nehasree|3
+POK-41060|Closed|Nilakantam Nehasree|2
+POK-41061|Closed|Nilakantam Nehasree|2
+POK-41062|Closed|Nilakantam Nehasree|3
+POK-41063|Closed|Vithal Mavuluri|1
+POK-41064|Closed|Vithal Mavuluri|2
+POK-41065|Closed|Vithal Mavuluri|2
+POK-41066|Open|Unassigned|
+POK-41067|Open|Unassigned|
+POK-41068|In Progress|Nilakantam Nehasree|1
+POK-41069|In Progress|Nilakantam Nehasree|3
+POK-41070|Open|Nilakantam Nehasree|1
+POK-41071|Closed|Nilakantam Nehasree|2
+POK-41072|Closed|Nilakantam Nehasree|3
+POK-41073|Closed|Nilakantam Nehasree|1
+POK-41074|Closed|Nilakantam Nehasree|3
+POK-41075|Closed|Nilakantam Nehasree|1
+POK-41076|Closed|Nilakantam Nehasree|3
+POK-41077|Closed|Nilakantam Nehasree|3
+POK-41080|Closed|Abhishek Bhaskaran|3
+POK-41174|Closed|Unassigned|
+POK-41175|Closed|Prem Kumar Adepu|3
+POK-41176|Closed|Prem Kumar Adepu|3
+POK-41177|Closed|Prem Kumar Adepu|2
+POK-41178|Closed|Prem Kumar Adepu|2
+POK-41179|Closed|Prem Kumar Adepu|
+POK-41180|Closed|Prem Kumar Adepu|3
+POK-41181|Closed|Prem Kumar Adepu|3
+POK-41182|Closed|Prem Kumar Adepu|2
+POK-41183|Closed|Prem Kumar Adepu|2
+POK-41184|In Progress|Nilakantam Nehasree|1
+POK-41185|In Progress|Nilakantam Nehasree|3
+POK-41186|Closed|Shaik Rajiya|5
+POK-41187|Open|Nilakantam Nehasree|2
+POK-41188|Open|Nilakantam Nehasree|3
+POK-41190|In Progress|Nilakantam Nehasree|1
+POK-41191|Closed|Shaik Rajiya|3
+POK-41192|Closed|Shaik Rajiya|1
+POK-41193|Closed|Shaik Rajiya|2
+POK-41194|Closed|Kasmitha Murari|3
+POK-41195|Closed|Prem Kumar Adepu|1
+POK-41196|Closed|Prem Kumar Adepu|1
+POK-41197|Closed|Prem Kumar Adepu|2
+POK-41198|Closed|Prem Kumar Adepu|2
+POK-41199|Closed|Prem Kumar Adepu|2
+POK-41246|Closed|Ramesh Sriramula|1
+POK-41275|Open|Priyabrata Rout|
+POK-41347|Closed|Gayathri Devi Nuggu|
+POK-41369|Closed|Vithal Mavuluri|3
+POK-41387|Closed|Vithal Mavuluri|5
+POK-41397|On Hold|Chinthalapati Sravani|3
+POK-41399|Closed|Goutham Pogaku|2
+POK-41400|Closed|Goutham Pogaku|1
+POK-41401|Closed|Goutham Pogaku|2
+POK-41402|Closed|Goutham Pogaku|2
+POK-41403|Closed|Goutham Pogaku|1
+POK-41404|Closed|Goutham Pogaku|2
+POK-41405|Closed|Pandhiri Bharath|2
+POK-41406|Closed|Goutham Pogaku|2
+POK-41407|Closed|Pandhiri Bharath|2
+POK-41415|Open|Unassigned|5
+POK-41416|Open|Unassigned|5
+POK-41417|Open|Unassigned|5
+POK-41418|Open|Unassigned|5
+POK-41419|Open|Unassigned|5
+POK-41423|Closed|Gayathri Devi Nuggu|5
 POK-41424|Closed|Vithal Mavuluri|1
+POK-41425|Closed|Vithal Mavuluri|2
+POK-41426|Closed|Vithal Mavuluri|2
+POK-41427|Closed|Vithal Mavuluri|2
+POK-41428|Open|Unassigned|2
+POK-41429|Open|Unassigned|2
+POK-41430|Closed|Vithal Mavuluri|2
+POK-41431|Closed|Vithal Mavuluri|2
+POK-41432|Closed|Vithal Mavuluri|2
+POK-41433|Open|Unassigned|2
+POK-41434|Open|Unassigned|2
+POK-41435|Closed|Vithal Mavuluri|2
+POK-41436|Closed|Vithal Mavuluri|2
+POK-41437|Closed|Vithal Mavuluri|2
+POK-41438|Open|Unassigned|2
+POK-41439|Open|Unassigned|2
+POK-41440|Open|Unassigned|2
+POK-41441|Open|Unassigned|2
+POK-41442|Open|Unassigned|2
+POK-41443|Open|Unassigned|2
+POK-41444|Open|Unassigned|2
+POK-41445|Closed|Vithal Mavuluri|2
+POK-41446|Closed|Vithal Mavuluri|2
+POK-41447|Open|Unassigned|2
 POK-41448|Closed|Vithal Mavuluri|2
+POK-41449|Open|Unassigned|2
+POK-41459|Open|Unassigned|2
+POK-41460|Open|Unassigned|2
+POK-41461|Open|Unassigned|2
+POK-41462|Closed|Vithal Mavuluri|2
+POK-41463|Closed|Vithal Mavuluri|2
 POK-41464|Closed|Vithal Mavuluri|2
+POK-41465|Open|Unassigned|2
+POK-41466|Open|Unassigned|2
+POK-41467|Closed|Vithal Mavuluri|2
+POK-41468|Closed|Vithal Mavuluri|2
+POK-41469|Closed|Vithal Mavuluri|2
+POK-41470|Closed|Vithal Mavuluri|2
+POK-41471|Closed|Vithal Mavuluri|2
+POK-41472|Open|Unassigned|2
+POK-41473|Open|Unassigned|2
+POK-41474|Closed|Vithal Mavuluri|2
+POK-41475|Closed|Vithal Mavuluri|2
+POK-41476|Closed|Vithal Mavuluri|2
+POK-41477|Open|Unassigned|2
+POK-41478|Open|Unassigned|2
+POK-41479|Closed|Vithal Mavuluri|2
+POK-41480|Closed|Vithal Mavuluri|2
+POK-41481|Closed|Vithal Mavuluri|2
+POK-41482|Open|Unassigned|2
+POK-41483|Open|Unassigned|2
+POK-41489|Closed|Naupada Kishan Patnaik|2
+POK-41490|Closed|Naupada Kishan Patnaik|2
+POK-41491|Closed|Naupada Kishan Patnaik|2
+POK-41492|Open|Unassigned|2
+POK-41493|Open|Unassigned|2
+POK-41494|Closed|Naupada Kishan Patnaik|2
+POK-41495|Closed|Naupada Kishan Patnaik|2
+POK-41496|Closed|Naupada Kishan Patnaik|2
+POK-41497|Open|Unassigned|2
+POK-41498|Open|Unassigned|2
+POK-41499|Open|Unassigned|2
+POK-41500|Open|Unassigned|2
+POK-41501|Open|Unassigned|2
+POK-41502|Open|Unassigned|2
+POK-41503|Open|Unassigned|2
+POK-41522|Closed|Vithal Mavuluri|1
+POK-41523|Closed|Gayathri Devi Nuggu|2
+POK-41524|Closed|Vithal Mavuluri|3
+POK-41525|In Progress|Vithal Mavuluri|2
+POK-41526|Open|Vithal Mavuluri|
+POK-41527|Open|Unassigned|
+POK-41529|Closed|Goutham Pogaku|2
+POK-41530|Closed|Goutham Pogaku|2
+POK-41531|Open|Unassigned|0
+POK-41532|Open|Unassigned|0
+POK-41534|Closed|Naupada Kishan Patnaik|1
+POK-41535|Closed|Naupada Kishan Patnaik|2
+POK-41536|Closed|Bharani Kumar Adusumilli|2
+POK-41537|Closed|Bharani Kumar Adusumilli|2
+POK-41539|Closed|Rajendra Prasad Kathera|3
+POK-41540|Closed|Rajendra Prasad Kathera|3
 POK-41541|Closed|Naupada Kishan Patnaik|2
-POK-41546|In Progress|Vithal Mavuluri|
-POK-41801|In Progress|Shiva Krishna Reddy Kamireddy|3
-POK-41933|Open|Unassigned|
+POK-41542|Open|Unassigned|2
+POK-41543|Closed|Vithal Mavuluri|1
+POK-41544|Closed|Vithal Mavuluri|3
+POK-41545|Closed|Vithal Mavuluri|3
+POK-41546|In Progress|Vithal Mavuluri|2
+POK-41749|Open|Nilakantam Nehasree|
+POK-41800|Closed|Kavya Bandari|5
+POK-41801|On Hold|Shiva Krishna Reddy Kamireddy|3
+POK-41802|Closed|Shiva Krishna Reddy Kamireddy|5
+POK-41803|Closed|Abhishek Bhaskaran|5
+POK-41810|Closed|Vithal Mavuluri|2
+POK-41811|Open|Vithal Mavuluri|2
+POK-41812|Closed|Vithal Mavuluri|2
+POK-41875|Closed|Vithal Mavuluri|2
+POK-41876|Closed|Vithal Mavuluri|2
+POK-41877|Open|Vithal Mavuluri|2
+POK-41878|Closed|Vithal Mavuluri|2
+POK-41879|Closed|Vithal Mavuluri|2
+POK-41880|Open|Vithal Mavuluri|2
+POK-41899|Closed|Nilakantam Nehasree|5
+POK-41911|Closed|Gayathri Devi Nuggu|
+POK-41913|Closed|Pandhiri Bharath|2
+POK-41932|Open|Goutham Pogaku|1
+POK-41933|Closed|Pandhiri Bharath|1
+POK-41934|Closed|Pandhiri Bharath|1
+POK-41935|Open|Goutham Pogaku|1
+POK-41936|In Progress|Naupada Kishan Patnaik|1
+POK-41937|Open|Naupada Kishan Patnaik|1
+POK-41944|Closed|Abhishek Bhaskaran|1
 POK-41945|Closed|Abhishek Bhaskaran|1
+POK-41946|Open|Abhishek Bhaskaran|1
+POK-41947|Closed|Abhishek Bhaskaran|1
+POK-41948|Open|Unassigned|2
+POK-41960|Open|Unassigned|2
+POK-41961|Closed|Naupada Kishan Patnaik|
+POK-41962|Closed|Naupada Kishan Patnaik|
 POK-41963|Closed|Bharani Kumar Adusumilli|
+POK-41964|Closed|Bharani Kumar Adusumilli|
+POK-41965|Closed|Naupada Kishan Patnaik|2
+POK-41966|Closed|Naupada Kishan Patnaik|2
+POK-41967|Closed|Unassigned|
 POK-41968|Closed|Unassigned|
+POK-41969|Closed|Nilakantam Nehasree|
+POK-41970|Closed|Nilakantam Nehasree|
+POK-41971|Closed|Unassigned|
+POK-41972|Closed|Nilakantam Nehasree|
+POK-41973|Closed|Goutham Pogaku|
 POK-41974|Closed|Pandhiri Bharath|
+POK-41975|Closed|Goutham Pogaku|2
+POK-41976|Closed|Pandhiri Bharath|2
+POK-41977|Closed|Goutham Pogaku|1
+POK-41978|Closed|Goutham Pogaku|1
+POK-41979|Closed|Vithal Mavuluri|
 POK-41980|Closed|Gayathri Devi Nuggu|
+POK-41981|Closed|Vithal Mavuluri|
+POK-41982|Closed|Gayathri Devi Nuggu|
+POK-41983|Closed|Vithal Mavuluri|2
+POK-41984|Closed|Vithal Mavuluri|2
+POK-41985|Closed|Nilakantam Nehasree|
 POK-41986|Closed|Nilakantam Nehasree|
+POK-41987|Closed|Nilakantam Nehasree|
+POK-41988|Closed|Nilakantam Nehasree|
+POK-41989|Closed|Nilakantam Nehasree|
+POK-41990|Closed|Nilakantam Nehasree|
+POK-41991|Closed|Goutham Pogaku|
 POK-41992|Closed|Pandhiri Bharath|
+POK-41993|Closed|Goutham Pogaku|
+POK-41994|Closed|Pandhiri Bharath|
+POK-41995|Closed|Goutham Pogaku|
+POK-41996|Closed|Goutham Pogaku|
+POK-41997|Closed|Shaik Rajiya|5
 POK-41998|Closed|Shaik Rajiya|5
-POK-42002|In Progress|Shaik Rajiya|3
+POK-41999|Closed|Shaik Rajiya|1
+POK-42000|Closed|Chinthalapati Sravani|1
+POK-42001|Closed|Shaik Rajiya|3
+POK-42002|Closed|Shaik Rajiya|3
+POK-42003|Closed|Naupada Kishan Patnaik|
 POK-42004|Closed|Naupada Kishan Patnaik|
+POK-42007|Closed|Naupada Kishan Patnaik|
+POK-42009|Closed|Shiva Krishna Reddy Kamireddy|1
 POK-42010|Open|Shiva Krishna Reddy Kamireddy|1
+POK-42011|Closed|Shiva Krishna Reddy Kamireddy|1
+POK-42012|Closed|Shiva Krishna Reddy Kamireddy|1
+POK-42013|Open|Shiva Krishna Reddy Kamireddy|2
+POK-42014|Open|Shiva Krishna Reddy Kamireddy|2
 POK-42015|Closed|Abhishek Bhaskaran|1
+POK-42016|Closed|Abhishek Bhaskaran|1
+POK-42017|Closed|Abhishek Bhaskaran|1
+POK-42018|Closed|Abhishek Bhaskaran|1
+POK-42019|Open|Unassigned|2
+POK-42020|Open|Unassigned|2
+POK-42021|Open|Shiva Krishna Reddy Kamireddy|1
 POK-42022|Open|Shiva Krishna Reddy Kamireddy|1
+POK-42023|Open|Shiva Krishna Reddy Kamireddy|1
+POK-42024|Open|Shiva Krishna Reddy Kamireddy|1
+POK-42025|Open|Shiva Krishna Reddy Kamireddy|2
+POK-42026|Open|Shiva Krishna Reddy Kamireddy|2
+POK-42027|Closed|Kavya Bandari|1
 POK-42028|Closed|Kavya Bandari|1
+POK-42029|Closed|Kavya Bandari|1
+POK-42030|Closed|Kavya Bandari|1
 POK-42031|Open|Kavya Bandari|2
 POK-42032|Open|Kavya Bandari|2
+POK-42033|Closed|Abhishek Bhaskaran|1
 POK-42034|Closed|Abhishek Bhaskaran|1
+POK-42035|Closed|Abhishek Bhaskaran|1
+POK-42036|Closed|Abhishek Bhaskaran|1
+POK-42037|Open|Abhishek Bhaskaran|2
+POK-42038|Closed|Abhishek Bhaskaran|2
+POK-42039|Closed|Prem Kumar Adepu|
 POK-42040|Closed|Prem Kumar Adepu|
+POK-42041|Closed|Prem Kumar Adepu|
+POK-42042|Closed|Prem Kumar Adepu|
+POK-42043|Closed|Prem Kumar Adepu|
+POK-42044|Closed|Prem Kumar Adepu|
+POK-42045|Closed|Prem Kumar Adepu|
 POK-42046|Closed|Prem Kumar Adepu|
+POK-42047|Closed|Prem Kumar Adepu|
+POK-42048|Closed|Prem Kumar Adepu|
+POK-42049|Closed|Prem Kumar Adepu|
+POK-42050|Closed|Prem Kumar Adepu|
+POK-42051|Closed|Shiva Krishna Reddy Kamireddy|1
 POK-42052|On Hold|Shiva Krishna Reddy Kamireddy|2
+POK-42053|Closed|Shiva Krishna Reddy Kamireddy|1
+POK-42054|Closed|Shiva Krishna Reddy Kamireddy|1
+POK-42055|Open|Shiva Krishna Reddy Kamireddy|2
+POK-42056|Open|Shiva Krishna Reddy Kamireddy|2
+POK-42079|Open|Unassigned|
 POK-42080|Open|Unassigned|
+POK-42081|Open|Unassigned|
+POK-42082|Open|Unassigned|
+POK-42083|Open|Unassigned|
+POK-42084|Open|Unassigned|
+POK-42085|Open|Unassigned|
 POK-42086|Open|Unassigned|
+POK-42087|Open|Unassigned|
+POK-42088|Open|Unassigned|
+POK-42089|Open|Unassigned|
+POK-42090|Open|Unassigned|
+POK-42091|Open|Unassigned|
 POK-42092|Open|Unassigned|
+POK-42093|Open|Unassigned|
+POK-42094|Open|Unassigned|
+POK-42095|Open|Unassigned|
+POK-42096|Open|Unassigned|
+POK-42097|Open|Unassigned|
 POK-42098|Open|Unassigned|
+POK-42099|Open|Unassigned|
+POK-42100|Open|Unassigned|
+POK-42101|Open|Unassigned|
+POK-42102|Open|Unassigned|
+POK-42103|Open|Unassigned|
 POK-42104|Open|Unassigned|
+POK-42105|Open|Unassigned|
+POK-42106|Open|Unassigned|
+POK-42107|Open|Unassigned|
+POK-42108|Open|Unassigned|
+POK-42109|Open|Unassigned|
 POK-42110|Open|Unassigned|
+POK-42111|Open|Unassigned|
+POK-42112|Open|Unassigned|
+POK-42113|Open|Unassigned|
+POK-42114|Open|Unassigned|
+POK-42115|Open|Unassigned|
 POK-42116|Open|Unassigned|
+POK-42117|Open|Unassigned|
+POK-42118|Open|Unassigned|
+POK-42119|Open|Unassigned|
+POK-42120|Open|Unassigned|
+POK-42121|Open|Unassigned|
 POK-42122|Open|Unassigned|
+POK-42123|Open|Unassigned|
+POK-42124|Open|Unassigned|
+POK-42125|Open|Unassigned|
+POK-42126|Open|Unassigned|
+POK-42127|Closed|Goutham Pogaku|2
 POK-42128|Closed|Gayathri Devi Nuggu|2
+POK-42129|Closed|Goutham Pogaku|2
+POK-42130|Closed|Gayathri Devi Nuggu|2
+POK-42131|Open|Unassigned|
+POK-42132|Open|Unassigned|
+POK-42133|Closed|Unassigned|
 POK-42134|Closed|Unassigned|
-POK-42140|Open|Unassigned|
-POK-42146|Open|Unassigned|
+POK-42135|Closed|Nilakantam Nehasree|
+POK-42136|Closed|Nilakantam Nehasree|
+POK-42137|On Hold|Nilakantam Nehasree|2
+POK-42138|Closed|Nilakantam Nehasree|
+POK-42139|Open|Naupada Kishan Patnaik|1
+POK-42140|Open|Naupada Kishan Patnaik|2
+POK-42141|Open|Naupada Kishan Patnaik|
+POK-42142|Open|Naupada Kishan Patnaik|
+POK-42143|Open|Unassigned|
+POK-42144|Open|Unassigned|
+POK-42145|Open|Naupada Kishan Patnaik|2
+POK-42146|Open|Naupada Kishan Patnaik|
+POK-42147|Open|Naupada Kishan Patnaik|
+POK-42148|Open|Naupada Kishan Patnaik|
+POK-42149|Open|Unassigned|
+POK-42150|Open|Unassigned|
+POK-42151|Closed|Vithal Mavuluri|
 POK-42152|Closed|Bharani Kumar Adusumilli|3
-POK-42001|In Progress|Shaik Rajiya|3
-POK-42000|Closed|Chinthalapati Sravani|1
-POK-43994|On Hold|Nilakantam Nehasree|3
-POK-43724|Closed|Chinthalapati Sravani|2
-POK-41183|Closed|Prem Kumar Adepu|2
-POK-41182|Closed|Prem Kumar Adepu|2
-POK-41471|In Progress|Vithal Mavuluri|2
-POK-41437|Closed|Vithal Mavuluri|2
-POK-41476|Closed|Vithal Mavuluri|2
-POK-41481|Closed|Vithal Mavuluri|2
+POK-42153|Open|Vithal Mavuluri|2
+POK-42154|Open|Bharani Kumar Adusumilli|2
+POK-42155|Closed|Vithal Mavuluri|2
+POK-42156|Open|Vithal Mavuluri|2
+POK-42157|Open|Unassigned|
 POK-42158|Open|Unassigned|
+POK-42159|Open|Unassigned|
+POK-42160|Open|Unassigned|
+POK-42161|Open|Unassigned|
+POK-42162|Open|Unassigned|
+POK-42163|Closed|Naupada Kishan Patnaik|1
 POK-42164|Open|Pandhiri Bharath|3
-POK-42176|In Progress|Shaik Rajiya|5
-POK-42180|In Progress|Shaik Rajiya|3
+POK-42165|Open|Naupada Kishan Patnaik|1
+POK-42166|Open|Unassigned|1
+POK-42167|Open|Naupada Kishan Patnaik|
+POK-42168|Open|Unassigned|
+POK-42175|Closed|Shaik Rajiya|5
+POK-42176|Closed|Shaik Rajiya|5
+POK-42177|Closed|Shaik Rajiya|3
+POK-42178|Closed|Shaik Rajiya|3
+POK-42179|Closed|Shaik Rajiya|3
+POK-42180|Closed|Shaik Rajiya|3
+POK-42181|Open|Unassigned|
 POK-42182|Open|Unassigned|
+POK-42183|Open|Unassigned|
+POK-42184|Open|Unassigned|
+POK-42185|Open|Unassigned|
+POK-42186|Open|Unassigned|
+POK-42187|Closed|Kavya Bandari|1
+POK-42188|Closed|Kavya Bandari|1
+POK-42189|Closed|Kavya Bandari|1
+POK-42190|Open|Kavya Bandari|1
 POK-42191|Closed|Kavya Bandari|2
+POK-42192|Closed|Kavya Bandari|2
+POK-42193|Open|Unassigned|
 POK-42194|Open|Unassigned|
+POK-42195|Open|Unassigned|
+POK-42196|Open|Unassigned|
+POK-42197|Open|Unassigned|
+POK-42198|Open|Unassigned|
+POK-42199|Closed|Unassigned|
+POK-42200|Closed|Unassigned|
 POK-42201|Closed|Unassigned|
+POK-42202|Closed|Unassigned|
+POK-42203|Closed|Unassigned|
+POK-42204|Closed|Unassigned|
+POK-42205|Open|Unassigned|
+POK-42206|Open|Unassigned|
 POK-42207|Open|Unassigned|
+POK-42208|Open|Unassigned|
+POK-42209|Open|Unassigned|
+POK-42210|Open|Unassigned|
+POK-42248|Closed|Unassigned|
+POK-42250|Closed|Unassigned|
+POK-42252|Closed|Unassigned|
+POK-42254|Closed|Unassigned|
+POK-42256|Closed|Unassigned|
+POK-42258|Closed|Unassigned|
+POK-42261|Closed|Unassigned|
+POK-42263|Closed|Unassigned|
+POK-42265|Closed|Unassigned|
+POK-42267|Closed|Unassigned|
+POK-42269|Closed|Unassigned|
+POK-42271|Closed|Unassigned|
+POK-42273|Closed|Unassigned|
+POK-42275|Closed|Unassigned|
+POK-42277|Closed|Unassigned|
+POK-42279|Closed|Unassigned|
+POK-42281|Closed|Unassigned|
+POK-42283|Closed|Unassigned|
+POK-42285|Closed|Unassigned|
+POK-42287|Closed|Unassigned|
+POK-42289|Closed|Unassigned|
+POK-42291|Closed|Unassigned|
+POK-42293|Closed|Unassigned|
+POK-42295|Closed|Unassigned|
+POK-42297|Closed|Unassigned|
+POK-42299|Closed|Unassigned|
+POK-42301|Closed|Unassigned|
+POK-42303|Closed|Unassigned|
+POK-42305|Closed|Unassigned|
+POK-42307|Closed|Unassigned|
+POK-42309|Closed|Unassigned|
+POK-42311|Closed|Unassigned|
+POK-42313|Closed|Unassigned|
+POK-42315|Closed|Unassigned|
+POK-42317|Closed|Unassigned|
+POK-42319|Closed|Unassigned|
+POK-42321|Closed|Unassigned|
+POK-42323|Closed|Unassigned|
+POK-42325|Closed|Unassigned|
+POK-42327|Closed|Unassigned|
+POK-42329|Closed|Unassigned|
+POK-42331|Closed|Unassigned|
+POK-42336|Ready for Testing|Anurag Gusain|
+POK-42379|Testing in Progress|Kasmitha Murari|
+POK-42400|Closed|Pandhiri Bharath|
+POK-42534|Closed|Saikrishna Muthoju|
+POK-42538|Closed|Bharani Kumar Adusumilli|
+POK-42547|Closed|Naupada Kishan Patnaik|
+POK-42648|Closed|Naupada Kishan Patnaik|
+POK-42808|Closed|Naupada Kishan Patnaik|
+POK-42809|Open|Simhadri Madhavi|
+POK-42823|Closed|Bharani Kumar Adusumilli|
+POK-42853|Closed|Pandhiri Bharath|
+POK-42942|Closed|Rajendra Prasad Kathera|2
+POK-43061|Closed|Nilakantam Nehasree|5
+POK-43120|Ready for Testing|Puneet Mehta2|
+POK-43121|Closed|Bharani Kumar Adusumilli|
+POK-43141|Closed|Pandhiri Bharath|
+POK-43145|Closed|Pandhiri Bharath|
+POK-43150|Closed|Naupada Kishan Patnaik|
+POK-43167|Open|Ramesh Sriramula|2
+POK-43253|Closed|Prem Kumar Adepu|3
+POK-43270|Closed|Nilakantam Nehasree|5
+POK-43352|Closed|Kameswara Rao Adena|
+POK-43358|Closed|Ramesh Sriramula|
+POK-43434|Closed|Kasmitha Murari|
+POK-43512|Closed|Kasmitha Murari|
+POK-43513|Open|Sivakumar Mopuri|
+POK-43514|Closed|Kasmitha Murari|
+POK-43555|Closed|Pandhiri Bharath|
+POK-43564|Open|Kavya Bandari|5
+POK-43591|Closed|Unassigned|
 POK-43716|Closed|Shaik Rajiya|8
 POK-43718|Open|Naupada Kishan Patnaik|
+POK-43719|Open|Shiva Krishna Reddy Kamireddy|
+POK-43724|Closed|Chinthalapati Sravani|2
+POK-43726|Closed|Nilakantam Nehasree|3
+POK-43844|Closed|Gayathri Devi Nuggu|
+POK-43849|Closed|Gayathri Devi Nuggu|
+POK-43851|Open|Vithal Mavuluri|
+POK-43852|Closed|Gayathri Devi Nuggu|
+POK-43853|Open|Vithal Mavuluri|
 POK-43910|Open|Shiva Krishna Reddy Kamireddy|
-POK-43996|Closed|Nilakantam Nehasree|3
-POK-44172|Closed|Shaik Rajiya|
-POK-44174|Open|Rajendra Prasad Kathera|
-POK-44379|Open|Rajendra Prasad Kathera|
-POK-44381|Closed|Gayathri Devi Nuggu|
-COR-93024|Open|Saitheja Macharla|
-POK-44387|Closed|Naupada Kishan Patnaik|1
-POK-44501|In Progress|Prem Kumar Adepu|5
-POK-44804|Open|Upender Sangam|
-POK-44850|In Progress|Prem Kumar Adepu|3
+POK-43913|Closed|Vithal Mavuluri|
+POK-43932|Closed|Vithal Mavuluri|
 POK-43955|Open|Vithal Mavuluri|2
 POK-43957|Open|Vithal Mavuluri|2
 POK-43958|Open|Vithal Mavuluri|2
 POK-43979|Open|Goutham Pogaku|2
-POK-42153|Open|Vithal Mavuluri|2
-POK-42154|Open|Bharani Kumar Adusumilli|2
-POK-42156|Open|Vithal Mavuluri|2
+POK-43994|On Hold|Nilakantam Nehasree|3
+POK-43996|Closed|Nilakantam Nehasree|3
+POK-44034|Closed|Naupada Kishan Patnaik|
+POK-44172|Closed|Shaik Rajiya|
+POK-44174|Open|Rajendra Prasad Kathera|
+POK-44175|Open|Rajendra Prasad Kathera|
+POK-44180|Open|Ramesh Sriramula|
+POK-44379|Closed|Rajendra Prasad Kathera|
+POK-44381|Closed|Gayathri Devi Nuggu|
+POK-44387|Closed|Naupada Kishan Patnaik|1
+POK-44501|On Hold|Kasmitha Murari|2
+POK-44804|Closed|Ramesh Sriramula|1
+POK-44850|Closed|Prem Kumar Adepu|3
+POK-44958|Closed|Shaik Rajiya|1
+POK-44967|Open|Prem Kumar Adepu|2
+POK-45054|Open|Banisetty Avinash|
+POK-45105|Open|Naupada Kishan Patnaik|
+POK-45182|In Progress|Nilakantam Nehasree|2
+POK-45290|Open|Vithal Mavuluri|8
