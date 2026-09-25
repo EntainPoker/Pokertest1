@@ -31,6 +31,12 @@ const ncPsv = ['key|parent|type|summary'];
 for (const c of children) ncPsv.push([c.key, c.parent, c.type, String(c.summary).replace(/\|/g, '/')].join('|'));
 fs.writeFileSync(path.join(DIR, 'new-children.psv'), ncPsv.join('\n') + '\n');
 
+// summaries.psv : key|type|summary  (live titles for ALL tickets, epics + children)
+const sanitize = s => String(s == null ? '' : s).replace(/\|/g, '/').replace(/[\r\n]+/g, ' ').trim();
+const sumPsv = ['key|type|summary'];
+for (const i of data) sumPsv.push([i.key, i.type, sanitize(i.summary)].join('|'));
+fs.writeFileSync(path.join(DIR, 'summaries.psv'), sumPsv.join('\n') + '\n');
+
 // data-as-of.txt : now (the moment of the live pull)
 fs.writeFileSync(path.join(DIR, 'data-as-of.txt'), new Date().toISOString().slice(0, 19));
 
