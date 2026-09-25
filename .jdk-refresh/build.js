@@ -325,7 +325,7 @@ ${jdkClosedEpics.map((e, i) => epicRow(e, 'j' + (i + 1))).join('\n')}
 </div>
 
 <div class="card">
-<h2 class="closed">Closed JDK Epics (${closedEpics.length})</h2>
+<h2 class="closed">Obsolete JDK (${closedEpics.length})</h2>
 ${HEAD_TABLE}
 ${closedEpics.map((e, i) => epicRow(e, 'c' + (i + 1))).join('\n')}
 </tbody></table>
