@@ -294,7 +294,7 @@ ${style}</head><body>
 </div>
 <div class="wrap">
 <div class="mbar">
-<div class="mb"><div class="v">${openEpics.length}</div><div class="l">Open Epics</div></div>
+<div class="mb"><div class="v">${openEpicsBase.length}</div><div class="l">Open Epics</div></div>
 <div class="mb"><div class="v">${closedEpics.length}</div><div class="l">Closed Epics</div></div>
 <div class="mb"><div class="v">${unassignedOpenEpics}</div><div class="l">Unassigned</div></div>
 <div class="mb"><div class="v">${totalChildren}</div><div class="l">Child Tickets</div></div>
