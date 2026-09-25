@@ -259,7 +259,10 @@ const EXTRA_CSS = CSS_MARKER +
   'table.flat a{color:#0052cc;text-decoration:none;font-weight:600}' +
   'table.flat a:hover{text-decoration:underline}' +
   'table.flat tbody tr:hover{background:#fff8f7}' +
-  'td.pendingsp{color:#e07000;font-weight:700}';
+  'td.pendingsp{color:#e07000;font-weight:700}' +
+  'tr.totals{background:#f4f5f7;border-top:2px solid #c1c7d0;font-weight:700}' +
+  'tr.totals td{padding-top:8px;padding-bottom:8px}' +
+  'tr.totals td.pendingsp{color:#e07000}';
 let style = styleM[0].includes(CSS_MARKER)
   ? styleM[0]
   : styleM[0].replace('</style>', EXTRA_CSS + '</style>');
