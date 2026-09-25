@@ -237,7 +237,8 @@ const EXTRA_CSS = CSS_MARKER +
   'table.flat tbody td{font-size:12px}' +
   'table.flat a{color:#0052cc;text-decoration:none;font-weight:600}' +
   'table.flat a:hover{text-decoration:underline}' +
-  'table.flat tbody tr:hover{background:#fff8f7}';
+  'table.flat tbody tr:hover{background:#fff8f7}' +
+  'td.pendingsp{color:#e07000;font-weight:700}';
 const style = styleM[0].includes(CSS_MARKER)
   ? styleM[0]
   : styleM[0].replace('</style>', EXTRA_CSS + '</style>');
