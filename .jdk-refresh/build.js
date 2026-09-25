@@ -270,6 +270,13 @@ let style = styleM[0].includes(CSS_MARKER)
 if (!style.includes('td.pendingsp')) {
   style = style.replace('</style>', 'td.pendingsp{color:#e07000;font-weight:700}</style>');
 }
+// Ensure the totals-row style exists even if the CSS marker was already present from an earlier build.
+if (!style.includes('tr.totals')) {
+  style = style.replace('</style>',
+    'tr.totals{background:#f4f5f7;border-top:2px solid #c1c7d0;font-weight:700}' +
+    'tr.totals td{padding-top:8px;padding-bottom:8px}' +
+    'tr.totals td.pendingsp{color:#e07000}</style>');
+}
 
 const orphanCard = orphans.length ? `
 <div class="card">
