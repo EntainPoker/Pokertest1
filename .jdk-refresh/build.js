@@ -385,6 +385,7 @@ ${style}</head><body>
 <div class="mb warn"><div class="v">${orphans.length}</div><div class="l">Open in Closed Epics</div></div>
 </div>
 
+${originalCard}
 <div class="card">
 <h2>Open JDK Epics (${openEpics.length})</h2>
 <div class="ctrl">
