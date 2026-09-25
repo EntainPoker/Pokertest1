@@ -524,7 +524,6 @@ POK-42207|POK-42078|Story|[E7] Dev Testing — CSP — Phase 4
 POK-42208|POK-42078|Story|[US DC] Production Deployment — CSP — Phase 4
 POK-42209|POK-42078|Story|[Dublin DC] Production Deployment — CSP — Phase 4
 POK-42210|POK-42078|Story|[QA8] Dev Testing — CSP — Phase 4
-POK-42248|POK-42247|Story|[Integration] Dev Environment Testing — GCS — Phase 2
 POK-42250|POK-42249|Story|[Integration] Dev Environment Testing — NCS — Phase 2
 POK-42252|POK-42251|Story|[Integration] Dev Environment Testing — PJP — Phase 2
 POK-42254|POK-42253|Story|[Integration] Dev Environment Testing — PJD — Phase 2
@@ -632,3 +631,5 @@ POK-45054|POK-41938|Bug|Both HH replayer and gametable replayer are not loading 
 POK-45105|POK-42071|Bug|Technical issue is shown when trying to create a poker club on Staging
 POK-45182|POK-41940|Story|HRC AND PHP Json files Deployment in US UDC Poker services
 POK-45290|POK-40379|Story|Java Migration POC: Upgrade one of the game server JREs from Java 7 to Java 8 and stabilise the service.
+POK-45304|POK-41938|Story|New deployment - [US DC] Production Deployment � PWF � Phase 4
+POK-45303|POK-41938|Story|New Deployment - [Dublin DC] Production Deployment � PWF � Phase 4

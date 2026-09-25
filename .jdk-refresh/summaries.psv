@@ -1,0 +1,716 @@
+key|type|summary
+POK-35012|Epic|Merge Master Changes to SASW [As part of JDK upgrade]
+POK-35622|Story|Merge Master Changes to SASW - RFR
+POK-35689|Epic|Poker JDK 17 and OL9 Upgrade
+POK-35690|Bug|Poker Services are down due to TC Issue
+POK-35717|Bug|Poker Game ActiveMQ is down
+POK-35897|Bug|Not able to register new user for pp.com in QA3 set up
+POK-35940|Story|Placeholder for JDK17 Support
+POK-36087|Story|Update remaining services for JDK Upgrade
+POK-36088|Story|Merge Code and Release for JDK Upgrade
+POK-36301|Story|JDK upgrade testing
+POK-36524|Story|JDK dependency - CEXP-4051 - Alternative API invocation required for Avatar Service API's invoked by spring remoting jar -
+POK-36621|Story|JDK17 DB diff merge between Master and SASW Branch
+POK-36681|Story|JDK - Progress monitoring
+POK-36701|Story|Eprotector services - JDK17 upgrade
+POK-36787|Story|JDK 17 upgrade - Set stability
+POK-36796|Story|Eprotector - JDK17 upgrade
+POK-36825|Story|JDK17 upgrade - Build script changes for Poker Modules
+POK-36826|Story|JDK17 upgrade - Build script changes for dependent Modules from Poker
+POK-36827|Story|JDK17 upgrade - Startup Script changes for Poker services
+POK-36828|Story|JDK17 upgrade - CI config changes
+POK-36884|Story|JDK 17 Upgrade Eprotector - Build script changes
+POK-36885|Story|JDK 17 Upgrade Eprotector - Deploy ready changes
+POK-36886|Story|JDK 17 Upgrade Eprotector - Start up script changes
+POK-36887|Story|JDK 17 Upgrade Eprotector - Runtime issue fixes
+POK-37070|Story|JDK upgrade - Eprotector CI Changes
+POK-37071|Story|JDK upgrade -  Eprotector Runtime issues
+POK-37159|Story|JDK -  Services startup and Sanity
+POK-37830|Story|Poker Test cases for JDK 17
+POK-38041|Story|Kakfa changes for eprotector - JDK
+POK-38064|Story|JDK Testing - FF and Cash Games
+POK-38079|Story|JDK 17 - client set up support
+POK-38091|Story|Package changes for Eprotector - JDK 17
+POK-38094|Story|HandHistory single branch consolidation - JDK 17
+POK-38147|Story|JDK17 DB diff merge between Master and SASW Branch - Functions
+POK-38172|Story|JDK Testing - FF and Cash Games
+POK-38585|Story|Kafka and AMQ configurations
+POK-38790|Story|placeholder Goutham Vithal  21.01.26
+POK-39358|Epic|(Q2) JDK Upgrade - Poker Services
+POK-39359|Story|Q2 JDK17 - Single codebase consolidation - PokerHHAdmin
+POK-39361|Story|Q2 JDK17 - Single codebase consolidation - Modular_Services.cs_proxy
+POK-39362|Story|Q2 JDK17 - Single codebase consolidation - HistoricalHH
+POK-39364|Story|Q2 JDK17 - Single codebase consolidation - GamingUtilityService
+POK-39365|Story|Q2 JDK17 - Single codebase consolidation - Poker Feeds
+POK-39366|Story|Q2 JDK17 - Single codebase consolidation - Modular_Services.premium_proxy
+POK-39367|Story|Q2 JDK17 - Single codebase consolidation(SASW) - PWFS
+POK-39368|Story|Q2 JDK17 - single codebase consolidation - Poker_JMSProxy
+POK-39369|Story|Q2 JDK17 - single codebase consolidation - Poker_Jboss_Default
+POK-39370|Story|Q2 JDK17 - single codebase consolidation - Poker MTCT Jboss
+POK-39372|Story|Q2 JDK17 - Single codebase consolidation - Poker.Bots_pHope
+POK-39373|Story|Q2 JDK17 - Single codebase consolidation - Bots_Play
+POK-39374|Story|Q2 - JDK17 - Single codebase consolidation - EProtectorService
+POK-39376|Story|Q2 JDK17 - Single codebase consolidation - EProtectorRuleService
+POK-39377|Story|Q2 JDK17 - Single codebase consolidation - IGNITE_EPROTECTOR_SERVICE
+POK-39378|Story|Q2 JDK17 - Single codebase consolidation - EProtectorDashboardService
+POK-39379|Story|Q2 JDK17 - Single codebase consolidation - EProtectorHandHistory
+POK-39381|Story|Q2 JDK17 - Single codebase consolidation - BotsAdminDynamic
+POK-39382|Story|Q2 JDK17 - Single codebase consolidation - BotsAdminStatic
+POK-39383|Story|delete
+POK-39384|Story|delete
+POK-39385|Story|delete
+POK-39386|Story|Q2 JDK17 - Single codebase consolidation - Poker GS
+POK-39387|Story|Q2 JDK17 - Single codebase consolidation - Poker MTCT Controller
+POK-39388|Story|Q2 JDK17 - Single codebase consolidation - poker_hhcacheservice
+POK-39389|Story|Q2 JDK17 - Single codebase consolidation - PokerLobbyService
+POK-39390|Story|Q2 JDK17 - Single codebase consolidation - Poker_HHProcessing_Agent
+POK-39391|Story|Q2 JDK17 - Single codebase consolidation - Poker Data Service
+POK-39392|Story|Q2 JDK17 - Single codebase consolidation - Poker.Bots_Detection
+POK-39393|Story|Q2 JDK17 - Single codebase consolidation(SASW) - Connection Service
+POK-39394|Story|Q2 JDK17 - Single codebase consolidation(SASW) - Connection ServiceNG
+POK-39395|Story|Q2 EProtector Services - JDK 17 - single codebase consolidation for .COM and US
+POK-39396|Story|Q2 BOT services - JDK 17 - single codebase consolidation for .COM and US
+POK-39397|Story|Q2 JDK17 - Single codebase consolidation(SASW) -PokerUtilityService
+POK-39398|Story|Q2 JDK17 - Single codebase consolidation(SASW) - PokerAdmin
+POK-39399|Story|Q2 JDK17 - Single codebase consolidation(SASW) -Poker BackOffice
+POK-39400|Story|Q2 JDK17 - Single codebase consolidation(SASW) -Poker Diamond Balance
+POK-39401|Story|Q2 JDK17 - Single codebase consolidation(SASW) -HHReplayer
+POK-39402|Story|Q2 JDK17 - Single codebase consolidation(SASW) -Pokercrmlayer and PokerClubGameservice
+POK-39403|Story|Q2 JDK17 - Single codebase consolidation - Poker GSCT
+POK-39404|Story|Q2 JDK17 Single code base pre merge poker testing on staging E7
+POK-40379|Epic|[Poker] JDK Upgrade — Java 7 to Java 8 (Phase 4 Poker Services) — Go-Live 30 Sep 2026
+POK-40381|Story|ipoker Q2 JDK - EProtectorDashboardService
+POK-40386|Story|ipoker Q2 JDK - EProtectorHandHistory
+POK-40391|Story|ipoker Q2 JDK -EProtectorRuleService
+POK-40396|Story|ipoker Q2 JDK - EProtectorService
+POK-40401|Story|ipoker Q2 JDK - IGNITE_EPROTECTOR_SERVICE
+POK-40406|Story|ipoker Q2 JDK - hhreplayer, eprotector-rule , eprotector-handhistory
+POK-40411|Story|ipoker Q2 JDK - Poker Integration Service
+POK-40416|Story|ipoker Q2 JDK - poker_mygame_service, EProtectorDashboardService
+POK-40421|Story|US Q2 JDK - AvatarServer
+POK-40426|Story|US Q2 JDK - AvatarService
+POK-40431|Story|US Q2 JDK - Bots_Play
+POK-40436|Story|US Q2 JDK - BotsAdminDynamic
+POK-40441|Story|US Q2 JDK - BotsAdminStatic
+POK-40446|Story|US Q2 JDK - Poker.Bots_Detection
+POK-40451|Story|US Q2 JDK - Poker.Bots_pHope
+POK-40456|Story|US Q2 JDK - HistoricalHH
+POK-40461|Story|US Q2 JDK - poker_hhcacheservice
+POK-40466|Story|US Q2 JDK - Poker_HHProcessing_Agent
+POK-40471|Story|US Q2 JDK - poker_hhprocservice
+POK-40476|Story|US Q2 JDK - PokerHHAdmin
+POK-40486|Story|.COM Q2 JDK - PokerAdmin - Phase 1 and 2
+POK-40491|Story|.COM Q2 JDK - poker_diamondbalance
+POK-40496|Story|.COM Q2 JDK - PokerDiamondIgnite with Phase 0
+POK-40511|Story|.COM Q2 JDK - GamingUtilityService
+POK-40526|Story|.COM Q2 JDK - Poker Feeds
+POK-40551|Story|.COM Q2 JDK - poker_crm_layer - Phase 1 and 2
+POK-40566|Story|.COM Q2 JDK - PokerClubManager - Phase 1
+POK-40586|Story|.COM Q2 JDK - PokerUtilityService - Phase 1 and 2
+POK-40591|Story|.COM Q2 JDK - PWFS - Phase 1 and 2
+POK-40658|Story|Test- Dummy
+POK-40758|Spike|Analysis for JDK 8 Upgrade – eProtector & MyGame Service
+POK-40964|Spike|Understand Kiro Powers — Phases & Capabilities
+POK-40965|Spike|Execute Sample Migration (AvatarService) — Validate & Document Issues
+POK-40970|Story|.COM Q2 JDK - completing phase-0 for JDK Upgrade
+POK-40973|Spike|Identify service dependencies across US Squad services for JDK upgrade
+POK-40974|Spike|Document service functionalities for all US Squad services targeted for JDK upgrade
+POK-41047|Story|.COM Q2 JDK - HistoricalHH - Pre-Migration Activities
+POK-41048|Story|.COM Q2 JDK - HistoricalHH - Phase 0-3 (Core Migration)
+POK-41049|Story|.COM Q2 JDK - HistoricalHH - Phase 4 (Advanced Migration)
+POK-41050|Story|US Q2 JDK - HistoricalHH - Deployment
+POK-41051|Story|US Q2 JDK - HistoricalHH - Dev Testing
+POK-41053|Story|US Q2 JDK - Poker.Bots_pHope - Pre-Migration Activities
+POK-41054|Story|US Q2 JDK - Poker.Bots_pHope - Phase 0-3 (Core Migration)
+POK-41055|Story|US Q2 JDK - Poker.Bots_pHope - Phase 4 (Advanced Migration)
+POK-41056|Story|US Q2 JDK - Poker.Bots_pHope - Deployment
+POK-41057|Story|US Q2 JDK - Poker.Bots_pHope - Dev Testing
+POK-41058|Story|US Q2 JDK - poker_hhcacheservice - Pre-Migration Activities
+POK-41059|Story|US Q2 JDK - poker_hhcacheservice - Phase 0-3 (Core Migration)
+POK-41060|Story|US Q2 JDK - poker_hhcacheservice - Phase 4 (Advanced Migration)
+POK-41061|Story|US Q2 JDK - poker_hhcacheservice - Deployment
+POK-41062|Story|US Q2 JDK - poker_hhcacheservice - Dev Testing
+POK-41063|Story|.COM Q2 JDK - Poker_HHProcessing_Agent - Pre-Migration Activities
+POK-41064|Story|.COM Q2 JDK - Poker_HHProcessing_Agent - Phase 0-3 (Core Migration)
+POK-41065|Story|.COM Q2 JDK - Poker_HHProcessing_Agent -Phase 4 — Advanced Migration & Optimization
+POK-41066|Story|US Q2 JDK - Poker_HHProcessing_Agent - Deployment
+POK-41067|Story|US Q2 JDK - Poker_HHProcessing_Agent - Dev Testing
+POK-41068|Story|US Q2 JDK - poker_hhprocservice - Pre-Migration Activities
+POK-41069|Story|US Q2 JDK - poker_hhprocservice - Phase 0-3 (Core Migration)
+POK-41070|Story|US Q2 JDK - poker_hhprocservice - Advanced Migration & Optimization
+POK-41071|Story|US Q2 JDK - poker_hhprocservice - Deployment
+POK-41072|Story|US Q2 JDK - poker_hhprocservice - Dev Testing
+POK-41073|Story|US Q2 JDK - PokerHHAdmin - Pre-Migration Activities
+POK-41074|Story|US Q2 JDK - PokerHHAdmin - Phase 0-3 (Core Migration)
+POK-41075|Story|US Q2 JDK - PokerHHAdmin - Phase 4 (Advanced Migration)
+POK-41076|Story|US Q2 JDK - PokerHHAdmin - Deployment
+POK-41077|Story|US Q2 JDK - PokerHHAdmin - Dev Testing
+POK-41080|Story|ipoker Q2 JDK -EProtectorHandHistoryService
+POK-41174|Story|US Q2 JDK - BotsAdminDynamic - Pre-Migration Activities
+POK-41175|Story|US Q2 JDK - BotsAdminDynamic - Phase 0, Phase 1, Phase 2 and Phase 3
+POK-41176|Story|US Q2 JDK - BotsAdminDynamic - Phase 4
+POK-41177|Story|US Q2 JDK - BotsAdminDynamic - Deployment
+POK-41178|Story|US Q2 JDK - BotsAdminDynamic - Dev Testing
+POK-41179|Story|US Q2 JDK - Poker.Bots_Detection - Pre-Migration Activities
+POK-41180|Story|US Q2 JDK - Poker.Bots_Detection - Phase 0, Phase 1, Phase 2 and Phase 3
+POK-41181|Story|US Q2 JDK - Poker.Bots_Detection - Phase 4
+POK-41182|Story|US Q2 JDK - Poker.Bots_Detection - Deployment
+POK-41183|Story|US Q2 JDK - Poker.Bots_Detection - Dev Testing
+POK-41184|Story|US Q2 JDK - AvatarService - Pre-Migration Activities
+POK-41185|Story|US Q2 JDK - AvatarService - Phase 0, Phase 1, Phase 2 and Phase 3 Description:
+POK-41186|Story|US Q2 JDK - AvatarService - Phase 4
+POK-41187|Story|US Q2 JDK - AvatarService - Deployment
+POK-41188|Story|US Q2 JDK - AvatarService - Dev Testing
+POK-41190|Story|US Q2 JDK - AvatarServer - Pre-Migration Activities
+POK-41191|Story|US Q2 JDK - AvatarServer - Phase 0, Phase 1, Phase 2 and Phase 3
+POK-41192|Story|US Q2 JDK - AvatarServer - Phase 4
+POK-41193|Story|US Q2 JDK - AvatarServer - Deployment
+POK-41194|Story|US Q2 JDK - AvatarServer - Dev Testing
+POK-41195|Story|: US Q2 JDK - BotsAdminStatic - Pre-Migration Activities
+POK-41196|Story|US Q2 JDK - BotsAdminStatic - Phase 0, Phase 1, Phase 2 and Phase 3
+POK-41197|Story|US Q2 JDK - BotsAdminStatic - Phase 4
+POK-41198|Story|US Q2 JDK - BotsAdminStatic - Deployment
+POK-41199|Story|US Q2 JDK - BotsAdminStatic - Dev Testing
+POK-41246|Story|ipoker Q2 JDK upgrade- Phase 0 All services
+POK-41275|Bug|PAM is displaying as blank in staging ppcom client
+POK-41347|Bug|Spin games are getting cancelled in staging ppde and bwinde brands
+POK-41369|Story|Common Modules: Phase 0
+POK-41387|Story|.COM Q2 JDK - Common Modules: Phase 1-2
+POK-41397|Story|US Q2 JDK - PokerHHAdmin -QA
+POK-41399|Story|.COM Q2 JDK  - poker_diamondbalance - Phase 1 +2
+POK-41400|Story|.COM Q2 JDK  - poker_diamondbalance - Phase 3 -
+POK-41401|Story|.COM Q2 JDK  - poker_diamondbalance - Phase 4
+POK-41402|Story|.COM Q2 JDK -PokerDiamondIgnite - Phase 1 +2
+POK-41403|Story|.COM Q2 JDK -PokerDiamondIgnite - Phase 3
+POK-41404|Story|.COM Q2 JDK -PokerDiamondIgnite - Phase 4
+POK-41405|Story|.COM Q2 JDK -PokerDiamondIgnite - US staging deployment and testing
+POK-41406|Story|.COM Q2 JDK  - poker_diamondbalance - US Staging Deployment and Testing
+POK-41407|Story|.COM Q2 JDK  - poker_diamondbalance - Dublin E7 Staging Deployment and Testing
+POK-41415|Story|.COM Q2 JDK - BackOffice - phase 1 + 2
+POK-41416|Story|.COM Q2 JDK - BackOffice - phase 3
+POK-41417|Story|.COM Q2 JDK - BackOffice - phase 4
+POK-41418|Story|.COM Q2 JDK - BackOffice - Dublin deployment support
+POK-41419|Story|.COM Q2 JDK - BackOffice - US deployment support
+POK-41423|Story|.COM Q2 JDK - PokerAdmin - Dublin E7 Staging deployment and testing
+POK-41424|Story|.COM Q2 JDK - PokerAdmin - US deployment support
+POK-41425|Story|.COM Q2 JDK - Connection Service - Phase 1+2
+POK-41426|Story|.COM Q2 JDK - Connection Service - Phase 3
+POK-41427|Story|.COM Q2 JDK - Connection Service - Phase 4
+POK-41428|Story|.COM Q2 JDK - Connection Service - US deployment support
+POK-41429|Story|.COM Q2 JDK - Connection Service - Dublin deployment support
+POK-41430|Story|.COM Q2 JDK - ConnectionServiceNG - Phase 1+2
+POK-41431|Story|.COM Q2 JDK - ConnectionServiceNG - Phase 3
+POK-41432|Story|.COM Q2 JDK - ConnectionServiceNG - Phase 4
+POK-41433|Story|.COM Q2 JDK - ConnectionServiceNG - Dublin deployment support
+POK-41434|Story|.COM Q2 JDK - ConnectionServiceNG - US deployment support
+POK-41435|Story|.COM Q2 JDK - Modular_Services.cs_proxy - Phase 3
+POK-41436|Story|.COM Q2 JDK - Modular_Services.cs_proxy - Phase 1+2
+POK-41437|Story|.COM Q2 JDK - Modular_Services.cs_proxy - Phase 4
+POK-41438|Story|.COM Q2 JDK - Modular_Services.cs_proxy - Dublin deployment support
+POK-41439|Story|.COM Q2 JDK - Modular_Services.cs_proxy - US deployment support
+POK-41440|Story|.COM Q2 JDK - Modular_Services.premium_proxy - Phase 1+2
+POK-41441|Story|.COM Q2 JDK - Modular_Services.premium_proxy - Phase 3
+POK-41442|Story|.COM Q2 JDK - Modular_Services.premium_proxy - Phase 4
+POK-41443|Story|.COM Q2 JDK - Modular_Services.premium_proxy - Dublin deployment support
+POK-41444|Story|.COM Q2 JDK - Modular_Services.premium_proxy - US deployment support
+POK-41445|Story|.COM Q2 JDK - Poker GS - Phase 3
+POK-41446|Story|.COM Q2 JDK - Poker GS - Phase 1+2
+POK-41447|Story|.COM Q2 JDK - Poker GS - Dublin deployment support
+POK-41448|Story|.COM Q2 JDK - Poker GS - Phase 4
+POK-41449|Story|.COM Q2 JDK - Poker GS - US deployment support
+POK-41459|Story|.COM Q2 JDK - Poker GSCT - Phase 4
+POK-41460|Story|.COM Q2 JDK - Poker GSCT - Dublin deployment support
+POK-41461|Story|.COM Q2 JDK - Poker GSCT - US deployment support
+POK-41462|Story|.COM Q2 JDK - Poker MTCT Controller - Phase 1+2
+POK-41463|Story|.COM Q2 JDK - Poker MTCT Controller - Phase 3
+POK-41464|Story|.COM Q2 JDK - Poker MTCT Controller - Phase 4
+POK-41465|Story|.COM Q2 JDK - Poker MTCT Controller - Dublin deployment support
+POK-41466|Story|.COM Q2 JDK - Poker MTCT Controller - US deployment support
+POK-41467|Story|.COM Q2 JDK - Poker GSCT - Phase 1+2
+POK-41468|Story|.COM Q2 JDK - Poker GSCT - Phase 3
+POK-41469|Story|.COM Q2 JDK - Poker MTCT Jboss - Phase 1+2
+POK-41470|Story|.COM Q2 JDK - Poker MTCT Jboss - Phase 3
+POK-41471|Story|.COM Q2 JDK - Poker MTCT Jboss - Phase 4
+POK-41472|Story|.COM Q2 JDK - Poker MTCT Jboss - US deployment support
+POK-41473|Story|.COM Q2 JDK - Poker MTCT Jboss - Dublin deployment support
+POK-41474|Story|.COM Q2 JDK - Poker_Jboss_Default - Phase 1+2
+POK-41475|Story|.COM Q2 JDK - Poker_Jboss_Default - Phase 3
+POK-41476|Story|.COM Q2 JDK - Poker_Jboss_Default - Phase 4
+POK-41477|Story|.COM Q2 JDK - Poker_Jboss_Default - Dublin deployment support
+POK-41478|Story|.COM Q2 JDK - Poker_Jboss_Default - US deployment support
+POK-41479|Story|.COM Q2 JDK - Poker_JMSProxy - Phase 1+2
+POK-41480|Story|.COM Q2 JDK - Poker_JMSProxy - Phase 3
+POK-41481|Story|.COM Q2 JDK - Poker_JMSProxy - Phase 4
+POK-41482|Story|.COM Q2 JDK - Poker_JMSProxy - Dublin deployment support
+POK-41483|Story|.COM Q2 JDK - Poker_JMSProxy - US deployment support
+POK-41489|Story|.COM Q2 JDK - PokerDataService - Phase 1+2
+POK-41490|Story|.COM Q2 JDK - PokerDataService - Phase 3
+POK-41491|Story|.COM Q2 JDK - PokerDataService - Phase 4
+POK-41492|Story|.COM Q2 JDK - PokerDataService - Dublin deployment support
+POK-41493|Story|.COM Q2 JDK - PokerDataService - US deployment support
+POK-41494|Story|.COM Q2 JDK - PokerLobbyService - Phase 1+2
+POK-41495|Story|.COM Q2 JDK - PokerLobbyService - Phase 3
+POK-41496|Story|.COM Q2 JDK - PokerLobbyService - Phase 4
+POK-41497|Story|.COM Q2 JDK - PokerLobbyService - Dublin deployment support
+POK-41498|Story|.COM Q2 JDK - PokerLobbyService - US deployment support
+POK-41499|Story|.COM Q2 JDK - PokerRNGService - Phase 1+2
+POK-41500|Story|.COM Q2 JDK - PokerRNGService - Phase 3
+POK-41501|Story|.COM Q2 JDK - PokerRNGService - Phase 4
+POK-41502|Story|.COM Q2 JDK - PokerRNGService - Dublin deployment support
+POK-41503|Story|.COM Q2 JDK - PokerRNGService - US deployment support
+POK-41522|Story|.COM Q2 JDK - PokerAdmin - Phase 3
+POK-41523|Story|.COM Q2 JDK - PokerAdmin - Phase 4
+POK-41524|Story|.COM Q2 JDK - Common Modules: Phase 3
+POK-41525|Story|.COM Q2 JDK - Common Modules: Phase 4
+POK-41526|Story|.COM Q2 JDK - Common Modules Dublin Deployment and Testing
+POK-41527|Story|Common Modules US Deployment and Testing
+POK-41529|Story|.COM Q2 JDK - poker_crm_layer - Phase 3
+POK-41530|Story|.COM Q2 JDK - poker_crm_layer - Phase 4
+POK-41531|Story|.COM Q2 JDK - poker_crm_layer - Dublin Deployment and Testing
+POK-41532|Story|.COM Q2 JDK - poker_crm_layer - US Deployment and Testing
+POK-41534|Story|.COM Q2 JDK - PWFS - Phase 3
+POK-41535|Story|.COM Q2 JDK - PWFS - Phase 4
+POK-41536|Story|.COM Q2 JDK - PWFS - Dublin E7 Deployment and Testing
+POK-41537|Story|.COM Q2 JDK - PWFS - US Deployment and Testing
+POK-41539|Story|.COM Q2 JDK - PokerClubManager - Phase 3
+POK-41540|Story|.COM Q2 JDK - PokerClubManager - Phase 4
+POK-41541|Story|.COM Q2 JDK - PokerClubManager - Dublin Deployment and Testing
+POK-41542|Story|.COM Q2 JDK - PokerClubManager - US Deployment and Testing
+POK-41543|Story|.COM Q2 JDK - PokerUtilityService - Phase 3
+POK-41544|Story|.COM Q2 JDK - PokerUtilityService - Phase 4
+POK-41545|Story|.COM Q2 JDK - PokerUtilityService - Dublin Deployment and Testing
+POK-41546|Story|.COM Q2 JDK - PokerUtilityService - US Deployment and Testing
+POK-41749|Bug|Hand history email has not been received in the player's registered account
+POK-41800|Story|ipoker Q2 JDK - EProtectorDashboardService E7 deployment
+POK-41801|Story|JDK - EProtectorService Staging deployment dev testing
+POK-41802|Story|JDK - EProtectorService Staging startup issue fix
+POK-41803|Story|JDK Migration- hhreplayer, eprotector-rule , eprotector-handhistory
+POK-41810|Story|.COM Q2 JDK - poker-tournament-tickets - Phase 0 to 2
+POK-41811|Story|.COM Q2 JDK - poker-tournament-tickets - Phase 4
+POK-41812|Story|.COM Q2 JDK - poker-tournament-tickets - Phase 3
+POK-41875|Story|.COM Q2 JDK - poker-registration-api - Phase 0 to 2
+POK-41876|Story|.COM Q2 JDK - poker-registration-api - Phase 3
+POK-41877|Story|.COM Q2 JDK - poker-registration-api - Phase 4
+POK-41878|Story|.COM Q2 JDK - poker-partnerservices - phase 0 to 2
+POK-41879|Story|.COM Q2 JDK - poker-partnerservices - phase 3
+POK-41880|Story|.COM Q2 JDK - poker-partnerservices - phase 4
+POK-41899|Story|Staging MongoDB Setup for hhproc and hhcache (BerkeleyDB → MongoDB Migration) - Initial Analysis
+POK-41911|Bug|On clicking Operations link tab, page is getting 500 error in poker real admin in Staging
+POK-41913|Story|.COM Q2 JDK -PokerDiamondIgnite - Dublin E7 staging deployment and testing
+POK-41931|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PDI — Go-Live 17 Sep 2026
+POK-41932|Story|[E7] Deployment — PDI — Phase 4
+POK-41933|Story|[E7] Testing — PDI — Phase 4
+POK-41934|Story|[QA8] Testing — PDI — Phase 4
+POK-41935|Story|[QA8] Deployment — PDI — Phase 4
+POK-41936|Story|[Dublin DC] Production Deployment — PDI — Phase 4
+POK-41937|Story|[US DC] Production Deployment — PDI — Phase 4
+POK-41938|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PWF — Go-Live 17 Sep 2026
+POK-41939|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — HRS — Go-Live 29 Sept 2026
+POK-41940|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PHW — Go-Live 24 Sept 2026
+POK-41941|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PDB — Go-Live 11 Aug 2026
+POK-41942|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PGA — Go-Live 5 Aug 2026
+POK-41943|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — HHA — Go-Live 23 Jun 2026
+POK-41944|Story|[E7] Deployment — HRS — Phase 4
+POK-41945|Story|[E7] Dev Testing — HRS — Phase 4
+POK-41946|Story|[QA8] Deployment — HRS — Phase 4
+POK-41947|Story|[QA8] Dev Testing — HRS — Phase 4
+POK-41948|Story|[Dublin DC] Production Deployment — HRS — Phase 4
+POK-41949|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PFE — Go-Live 01 Jul 2026
+POK-41950|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — AVS — Go-Live  31 Aug 2026
+POK-41951|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — GUS — Go-Live 15 Jun 2026
+POK-41952|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — EPS — Go-Live 30 Sept 2026
+POK-41953|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — EPR — Go-Live 30 Sept 2026
+POK-41954|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — EPI — Go-Live 30 Sept 2026
+POK-41955|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — EPD — Go-Live 30 Sept 2026
+POK-41956|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — EPH — Go-Live 30 Sept 2026
+POK-41957|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — BAD — Go-Live 16 Jul 2026
+POK-41958|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — BAS — Go-Live 16 Jul 2026
+POK-41959|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PPI — Go-Live 17 Sept 2026
+POK-41960|Story|[US DC] Production Deployment — HRS — Phase 4
+POK-41961|Story|[E7] Deployment — PWF — Phase 4
+POK-41962|Story|[QA8] Deployment — PWF — Phase 4
+POK-41963|Story|[E7] Testing — PWF — Phase 4
+POK-41964|Story|[QA8] Testing — PWF — Phase 4
+POK-41965|Story|[Dublin DC] Production Deployment — PWF — Phase 4
+POK-41966|Story|[US DC] Production Deployment — PWF — Phase 4
+POK-41967|Story|[E7] Deployment — PHW — Phase 4
+POK-41968|Story|[E7] Dev Testing — PHW — Phase 4
+POK-41969|Story|[QA8] Deployment — PHW — Phase 4
+POK-41970|Story|[QA8] Dev Testing — PHW — Phase 4
+POK-41971|Story|[Dublin DC] Production Deployment — PHW — Phase 4
+POK-41972|Story|[US DC] Production Deployment — PHW — Phase 4
+POK-41973|Story|[E7] Deployment — PDB — Phase 4
+POK-41974|Story|[E7] Dev Testing — PDB — Phase 4
+POK-41975|Story|[QA8] Deployment — PDB — Phase 4
+POK-41976|Story|[QA8] Dev Testing — PDB — Phase 4
+POK-41977|Story|[Dublin DC] Production Deployment — PDB — Phase 4
+POK-41978|Story|[US DC] Production Deployment — PDB — Phase 4
+POK-41979|Story|[E7] Deployment — PGA — Phase 4
+POK-41980|Story|[E7] Dev Testing — PGA — Phase 4
+POK-41981|Story|[QA8] Deployment — PGA — Phase 4
+POK-41982|Story|[QA8] Dev Testing — PGA — Phase 4
+POK-41983|Story|[Dublin DC] Production Deployment — PGA — Phase 4
+POK-41984|Story|[US DC] Production Deployment — PGA — Phase 4
+POK-41985|Story|[E7] Deployment — HHA — Phase 4
+POK-41986|Story|[E7] Dev Testing — HHA — Phase 4
+POK-41987|Story|[QA8] Deployment — HHA — Phase 4
+POK-41988|Story|[QA8] Dev Testing — HHA — Phase 4
+POK-41989|Story|[Dublin DC] Production Deployment — HHA — Phase 4
+POK-41990|Story|[US DC] Production Deployment — HHA — Phase 4
+POK-41991|Story|[E7] Deployment — PFE — Phase 4
+POK-41992|Story|[E7] Dev Testing — PFE — Phase 4
+POK-41993|Story|[QA8] Deployment — PFE — Phase 4
+POK-41994|Story|[QA8] Dev Testing — PFE — Phase 4
+POK-41995|Story|[Dublin DC] Production Deployment — PFE — Phase 4
+POK-41996|Story|[US DC] Production Deployment — PFE — Phase 4
+POK-41997|Story|[E7] Deployment — AVS — Phase 4
+POK-41998|Story|[E7] Dev Testing — AVS — Phase 4
+POK-41999|Story|[QA8] Deployment — AVS — Phase 4
+POK-42000|Story|[QA8] Dev Testing — AVS — Phase 4
+POK-42001|Story|[Dublin DC] Production Deployment — AVS — Phase 4
+POK-42002|Story|[US DC] Production Deployment — AVS — Phase 4
+POK-42003|Story|[E7] Deployment — GUS — Phase 4
+POK-42004|Story|[E7] Dev Testing — GUS — Phase 4
+POK-42007|Story|[Dublin DC] Production Deployment — GUS — Phase 4
+POK-42009|Story|[E7] Deployment — EPS — Phase 4
+POK-42010|Story|[E7] Dev Testing — EPS — Phase 4
+POK-42011|Story|[QA8] Deployment — EPS — Phase 4
+POK-42012|Story|[QA8] Dev Testing — EPS — Phase 4
+POK-42013|Story|[Dublin DC] Production Deployment — EPS — Phase 4
+POK-42014|Story|[US DC] Production Deployment — EPS — Phase 4
+POK-42015|Story|[E7] Deployment — EPR — Phase 4
+POK-42016|Story|[E7] Dev Testing — EPR — Phase 4
+POK-42017|Story|[QA8] Deployment — EPR — Phase 4
+POK-42018|Story|[QA8] Dev Testing — EPR — Phase 4
+POK-42019|Story|[Dublin DC] Production Deployment — EPR — Phase 4
+POK-42020|Story|[US DC] Production Deployment — EPR — Phase 4
+POK-42021|Story|[E7] Deployment — EPI — Phase 4
+POK-42022|Story|[E7] Dev Testing — EPI — Phase 4
+POK-42023|Story|[QA8] Deployment — EPI — Phase 4
+POK-42024|Story|[QA8] Dev Testing — EPI — Phase 4
+POK-42025|Story|[Dublin DC] Production Deployment — EPI — Phase 4
+POK-42026|Story|[US DC] Production Deployment — EPI — Phase 4
+POK-42027|Story|[E7] Deployment — EPD — Phase 4
+POK-42028|Story|[E7] Dev Testing — EPD — Phase 4
+POK-42029|Story|[QA8] Deployment — EPD — Phase 4
+POK-42030|Story|[QA8] Dev Testing — EPD — Phase 4
+POK-42031|Story|[Dublin DC] Production Deployment — EPD — Phase 4
+POK-42032|Story|[US DC] Production Deployment — EPD — Phase 4
+POK-42033|Story|[E7] Deployment — EPH — Phase 4
+POK-42034|Story|[E7] Dev Testing — EPH — Phase 4
+POK-42035|Story|[QA8] Deployment — EPH — Phase 4
+POK-42036|Story|[QA8] Dev Testing — EPH — Phase 4
+POK-42037|Story|[Dublin DC] Production Deployment — EPH — Phase 4
+POK-42038|Story|[US DC] Production Deployment — EPH — Phase 4
+POK-42039|Story|[E7] Deployment — BAD — Phase 4
+POK-42040|Story|[E7] Dev Testing — BAD — Phase 4
+POK-42041|Story|[QA8] Deployment — BAD — Phase 4
+POK-42042|Story|[QA8] Dev Testing — BAD — Phase 4
+POK-42043|Story|[Dublin DC] Production Deployment — BAD — Phase 4
+POK-42044|Story|[US DC] Production Deployment — BAD — Phase 4
+POK-42045|Story|[E7] Deployment — BAS — Phase 4
+POK-42046|Story|[E7] Dev Testing — BAS — Phase 4
+POK-42047|Story|[QA8] Deployment — BAS — Phase 4
+POK-42048|Story|[QA8] Dev Testing — BAS — Phase 4
+POK-42049|Story|[Dublin DC] Production Deployment — BAS — Phase 4
+POK-42050|Story|[US DC] Production Deployment — BAS — Phase 4
+POK-42051|Story|[E7] Deployment — PPI — Phase 4
+POK-42052|Story|[E7] Dev and QA Testing-ipoker Spain, France and Italy — PPI — Phase 4
+POK-42053|Story|[QA8] Deployment — PPI — Phase 4
+POK-42054|Story|[QA8] Dev Testing — PPI — Phase 4
+POK-42055|Story|[Dublin DC] Production Deployment — PPI — Phase 4
+POK-42056|Story|[US DC] Production Deployment — PPI — Phase 4
+POK-42057|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — GCS — Go-Live 30 Sep 2026
+POK-42058|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — NCS — Go-Live 30 Sept 2026
+POK-42059|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PJP — Go-Live 30 Sep 2026
+POK-42060|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PJD — Go-Live 30 Sep 2026
+POK-42061|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PJM — Go-Live 30 Sep 2026
+POK-42062|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PGS — Go-Live 30 Sep 2026
+POK-42063|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PGC — Go-Live 30 Sep 2026
+POK-42064|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PMC — Go-Live 30 Sep 2026
+POK-42065|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PCL — Go-Live 24 Sept 2026
+POK-42066|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — HRC — Go-Live 24 Sept 2026
+POK-42067|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — LBS — Go-Live 30 Sep 2026
+POK-42068|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PDS — Go-Live 30 Sep 2026
+POK-42069|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PUS — Go-Live 17 Sep 2026
+POK-42070|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PHA — Go-Live 28 Sept 2026
+POK-42071|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PCM — Go-Live 17 Sep 2026
+POK-42073|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — AVW — Go-Live 31 Aug 2026
+POK-42074|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PHH — Go-Live 28 Sept 2026
+POK-42075|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — PHP — Go-Live 30 Sept 2026
+POK-42076|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — BDS — Go-Live 03 Sept 2026
+POK-42077|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — BPH — Go-Live 18 Aug 2026
+POK-42078|Epic|[Poker] JDK Upgrade — Phase 0 to 4 — CSP — Go-Live 30 Sep 2026
+POK-42079|Story|[E7] Deployment — GCS — Phase 4
+POK-42080|Story|[E7] Dev Testing — GCS — Phase 4
+POK-42081|Story|[QA8] Deployment — GCS — Phase 4
+POK-42082|Story|[QA8] Dev Testing — GCS — Phase 4
+POK-42083|Story|[Dublin DC] Production Deployment — GCS — Phase 4
+POK-42084|Story|[US DC] Production Deployment — GCS — Phase 4
+POK-42085|Story|[E7] Deployment — NCS — Phase 4
+POK-42086|Story|[E7] Dev Testing — NCS — Phase 4
+POK-42087|Story|[QA8] Deployment — NCS — Phase 4
+POK-42088|Story|[QA8] Dev Testing — NCS — Phase 4
+POK-42089|Story|[Dublin DC] Production Deployment — NCS — Phase 4
+POK-42090|Story|[US DC] Production Deployment — NCS — Phase 4
+POK-42091|Story|[E7] Deployment — PJP — Phase 4
+POK-42092|Story|[E7] Dev Testing — PJP — Phase 4
+POK-42093|Story|[QA8] Deployment — PJP — Phase 4
+POK-42094|Story|[QA8] Dev Testing — PJP — Phase 4
+POK-42095|Story|[Dublin DC] Production Deployment — PJP — Phase 4
+POK-42096|Story|[US DC] Production Deployment — PJP — Phase 4
+POK-42097|Story|[E7] Deployment — PJD — Phase 4
+POK-42098|Story|[E7] Dev Testing — PJD — Phase 4
+POK-42099|Story|[QA8] Deployment — PJD — Phase 4
+POK-42100|Story|[QA8] Dev Testing — PJD — Phase 4
+POK-42101|Story|[Dublin DC] Production Deployment — PJD — Phase 4
+POK-42102|Story|[US DC] Production Deployment — PJD — Phase 4
+POK-42103|Story|[E7] Deployment — PJM — Phase 4
+POK-42104|Story|[E7] Dev Testing — PJM — Phase 4
+POK-42105|Story|[QA8] Deployment — PJM — Phase 4
+POK-42106|Story|[QA8] Dev Testing — PJM — Phase 4
+POK-42107|Story|[Dublin DC] Production Deployment — PJM — Phase 4
+POK-42108|Story|[US DC] Production Deployment — PJM — Phase 4
+POK-42109|Story|[E7] Deployment — PGS — Phase 4
+POK-42110|Story|[E7] Dev Testing — PGS — Phase 4
+POK-42111|Story|[QA8] Deployment — PGS — Phase 4
+POK-42112|Story|[QA8] Dev Testing — PGS — Phase 4
+POK-42113|Story|[Dublin DC] Production Deployment — PGS — Phase 4
+POK-42114|Story|[US DC] Production Deployment — PGS — Phase 4
+POK-42115|Story|[E7] Deployment — PGC — Phase 4
+POK-42116|Story|[E7] Dev Testing — PGC — Phase 4
+POK-42117|Story|[QA8] Deployment — PGC — Phase 4
+POK-42118|Story|[QA8] Dev Testing — PGC — Phase 4
+POK-42119|Story|[Dublin DC] Production Deployment — PGC — Phase 4
+POK-42120|Story|[US DC] Production Deployment — PGC — Phase 4
+POK-42121|Story|[E7] Deployment — PMC — Phase 4
+POK-42122|Story|[E7] Dev Testing — PMC — Phase 4
+POK-42123|Story|[QA8] Deployment — PMC — Phase 4
+POK-42124|Story|[QA8] Dev Testing — PMC — Phase 4
+POK-42125|Story|[Dublin DC] Production Deployment — PMC — Phase 4
+POK-42126|Story|[US DC] Production Deployment — PMC — Phase 4
+POK-42127|Story|[E7] Deployment — PCL — Phase 4
+POK-42128|Story|[E7] Testing — PCL — Phase 4
+POK-42129|Story|[QA8] Deployment — PCL — Phase 4
+POK-42130|Story|[QA8] Testing — PCL — Phase 4
+POK-42131|Story|[Dublin DC] Production Deployment — PCL — Phase 4
+POK-42132|Story|[US DC] Production Deployment — PCL — Phase 4
+POK-42133|Story|[E7] Deployment — HRC — Phase 4
+POK-42134|Story|[E7] Dev Testing — HRC — Phase 4
+POK-42135|Story|[QA8] Deployment — HRC — Phase 4
+POK-42136|Story|[QA8] Dev Testing — HRC — Phase 4
+POK-42137|Story|[Dublin DC] Production Deployment — HRC — Phase 4
+POK-42138|Story|[US DC] Production Deployment — HRC — Phase 4
+POK-42139|Story|[E7] Deployment — LBS — Phase 4
+POK-42140|Story|[E7] Dev Testing — LBS — Phase 4
+POK-42141|Story|[QA8] Deployment — LBS — Phase 4
+POK-42142|Story|[QA8] Dev Testing — LBS — Phase 4
+POK-42143|Story|[Dublin DC] Production Deployment — LBS — Phase 4
+POK-42144|Story|[US DC] Production Deployment — LBS — Phase 4
+POK-42145|Story|[E7] Deployment — PDS — Phase 4
+POK-42146|Story|[E7] Dev Testing — PDS — Phase 4
+POK-42147|Story|[QA8] Deployment — PDS — Phase 4
+POK-42148|Story|[QA8] Dev Testing — PDS — Phase 4
+POK-42149|Story|[Dublin DC] Production Deployment — PDS — Phase 4
+POK-42150|Story|[US DC] Production Deployment — PDS — Phase 4
+POK-42151|Story|[E7] Deployment — PUS — Phase 4
+POK-42152|Story|[E7] Testing — PUS — Phase 4
+POK-42153|Story|[QA8] Deployment — PUS — Phase 4
+POK-42154|Story|[QA8] Testing — PUS — Phase 4
+POK-42155|Story|[Dublin DC] Production Deployment — PUS — Phase 4
+POK-42156|Story|[US DC] Production Deployment — PUS — Phase 4
+POK-42157|Story|[E7] Deployment — PHA — Phase 4
+POK-42158|Story|[E7] Dev Testing — PHA — Phase 4
+POK-42159|Story|[QA8] Deployment — PHA — Phase 4
+POK-42160|Story|[QA8] Dev Testing — PHA — Phase 4
+POK-42161|Story|[Dublin DC] Production Deployment — PHA — Phase 4
+POK-42162|Story|[US DC] Production Deployment — PHA — Phase 4
+POK-42163|Story|[E7] Deployment — PCM — Phase 4
+POK-42164|Story|[E7] QA Testing — PCM — Phase 4
+POK-42165|Story|[QA8] Deployment — PCM — Phase 4
+POK-42166|Story|[QA8] QA Testing — PCM — Phase 4
+POK-42167|Story|[Dublin DC] Production Deployment — PCM — Phase 4
+POK-42168|Story|[US DC] Production Deployment — PCM — Phase 4
+POK-42175|Story|[E7] Deployment — AVW — Phase 4
+POK-42176|Story|[E7] Dev Testing — AVW — Phase 4
+POK-42177|Story|[QA8] Deployment — AVW — Phase 4
+POK-42178|Story|[QA8] Dev Testing — AVW — Phase 4
+POK-42179|Story|[Dublin DC] Production Deployment — AVW — Phase 4
+POK-42180|Story|[US DC] Production Deployment — AVW — Phase 4
+POK-42181|Story|[E7] Deployment — PHH — Phase 4
+POK-42182|Story|[E7] Dev Testing — PHH — Phase 4
+POK-42183|Story|[QA8] Deployment — PHH — Phase 4
+POK-42184|Story|[QA8] Dev Testing — PHH — Phase 4
+POK-42185|Story|[Dublin DC] Production Deployment — PHH — Phase 4
+POK-42186|Story|[US DC] Production Deployment — PHH — Phase 4
+POK-42187|Story|[E7] Deployment — PHP — Phase 4
+POK-42188|Story|[QA8] Deployment — PHP — Phase 4
+POK-42189|Story|[QA8] Dev Testing — PHP — Phase 4
+POK-42190|Story|[Dublin DC] Production Deployment — PHP — Phase 4
+POK-42191|Story|[E7] Dev Testing — PHP — Phase 4
+POK-42192|Story|[US DC] Production Deployment — PHP — Phase 4
+POK-42193|Story|[E7] Deployment — BDS — Phase 4
+POK-42194|Story|[E7] Dev Testing — BDS — Phase 4
+POK-42195|Story|[QA8] Deployment — BDS — Phase 4
+POK-42196|Story|[QA8] Dev Testing — BDS — Phase 4
+POK-42197|Story|[Dublin DC] Production Deployment — BDS — Phase 4
+POK-42198|Story|[US DC] Production Deployment — BDS — Phase 4
+POK-42199|Story|[QA8] Deployment — BPH — Phase 4
+POK-42200|Story|[E7] Deployment — BPH — Phase 4
+POK-42201|Story|[E7] Dev Testing — BPH — Phase 4
+POK-42202|Story|[QA8] Dev Testing — BPH — Phase 4
+POK-42203|Story|[Dublin DC] Production Deployment — BPH — Phase 4
+POK-42204|Story|[US DC] Production Deployment — BPH — Phase 4
+POK-42205|Story|[E7] Deployment — CSP — Phase 4
+POK-42206|Story|[QA8] Deployment — CSP — Phase 4
+POK-42207|Story|[E7] Dev Testing — CSP — Phase 4
+POK-42208|Story|[US DC] Production Deployment — CSP — Phase 4
+POK-42209|Story|[Dublin DC] Production Deployment — CSP — Phase 4
+POK-42210|Story|[QA8] Dev Testing — CSP — Phase 4
+POK-42249|Epic|[Poker] JDK Upgrade — Phase 2 — NCS — Integration Testing
+POK-42250|Story|[Integration] Dev Environment Testing — NCS — Phase 2
+POK-42251|Epic|[Poker] JDK Upgrade — Phase 2 — PJP — Integration Testing
+POK-42252|Story|[Integration] Dev Environment Testing — PJP — Phase 2
+POK-42253|Epic|[Poker] JDK Upgrade — Phase 2 — PJD — Integration Testing
+POK-42254|Story|[Integration] Dev Environment Testing — PJD — Phase 2
+POK-42255|Epic|[Poker] JDK Upgrade — Phase 2 — PJM — Integration Testing
+POK-42256|Story|[Integration] Dev Environment Testing — PJM — Phase 2
+POK-42257|Epic|[Poker] JDK Upgrade — Phase 2 — PGS — Integration Testing
+POK-42258|Story|[Integration] Dev Environment Testing — PGS — Phase 2
+POK-42260|Epic|[Poker] JDK Upgrade — Phase 2 — PGC — Integration Testing
+POK-42261|Story|[Integration] Dev Environment Testing — PGC — Phase 2
+POK-42262|Epic|[Poker] JDK Upgrade — Phase 2 — PMC — Integration Testing
+POK-42263|Story|[Integration] Dev Environment Testing — PMC — Phase 2
+POK-42264|Epic|[Poker] JDK Upgrade — Phase 2 — PCL — Integration Testing
+POK-42265|Story|[Integration] Dev Environment Testing — PCL — Phase 2
+POK-42266|Epic|[Poker] JDK Upgrade — Phase 2 — LBS — Integration Testing
+POK-42267|Story|[Integration] Dev Environment Testing — LBS — Phase 2
+POK-42268|Epic|[Poker] JDK Upgrade — Phase 2 — PDS — Integration Testing
+POK-42269|Story|[Integration] Dev Environment Testing — PDS — Phase 2
+POK-42270|Epic|[Poker] JDK Upgrade — Phase 2 — PUS — Integration Testing
+POK-42271|Story|[Integration] Dev Environment Testing — PUS — Phase 2
+POK-42272|Epic|[Poker] JDK Upgrade — Phase 2 — PHA — Integration Testing
+POK-42273|Story|[Integration] Dev Environment Testing — PHA — Phase 2
+POK-42274|Epic|[Poker] JDK Upgrade — Phase 2 — PCM — Integration Testing
+POK-42275|Story|[Integration] Dev Environment Testing — PCM — Phase 2
+POK-42276|Epic|[Poker] JDK Upgrade — Phase 2 — RNG — Integration Testing
+POK-42277|Story|[Integration] Dev Environment Testing — RNG — Phase 2
+POK-42278|Epic|[Poker] JDK Upgrade — Phase 2 — PHH — Integration Testing
+POK-42279|Story|[Integration] Dev Environment Testing — PHH — Phase 2
+POK-42280|Epic|[Poker] JDK Upgrade — Phase 2 — PHP — Integration Testing
+POK-42281|Story|[Integration] Dev Environment Testing — PHP — Phase 2
+POK-42282|Epic|[Poker] JDK Upgrade — Phase 2 — CSP — Integration Testing
+POK-42283|Story|[Integration] Dev Environment Testing — CSP — Phase 2
+POK-42284|Epic|[Poker] JDK Upgrade — Phase 2 — HRC — Integration Testing
+POK-42285|Story|[Integration] Dev Environment Testing — HRC — Phase 2
+POK-42286|Epic|[Poker] JDK Upgrade — Phase 2 — AVW — Integration Testing
+POK-42287|Story|[Integration] Dev Environment Testing — AVW — Phase 2
+POK-42288|Epic|[Poker] JDK Upgrade — Phase 2 — BDS — Integration Testing
+POK-42289|Story|[Integration] Dev Environment Testing — BDS — Phase 2
+POK-42290|Epic|[Poker] JDK Upgrade — Phase 2 — BPH — Integration Testing
+POK-42291|Story|[Integration] Dev Environment Testing — BPH — Phase 2
+POK-42292|Epic|[Poker] JDK Upgrade — Phase 3 — GCS — Performance Validation
+POK-42293|Story|[Validation] Performance & Regression — GCS — Phase 3
+POK-42294|Epic|[Poker] JDK Upgrade — Phase 3 — NCS — Performance Validation
+POK-42295|Story|[Validation] Performance & Regression — NCS — Phase 3
+POK-42296|Epic|[Poker] JDK Upgrade — Phase 3 — PJP — Performance Validation
+POK-42297|Story|[Validation] Performance & Regression — PJP — Phase 3
+POK-42298|Epic|[Poker] JDK Upgrade — Phase 3 — PJD — Performance Validation
+POK-42299|Story|[Validation] Performance & Regression — PJD — Phase 3
+POK-42301|Story|[Validation] Performance & Regression — PJM — Phase 3
+POK-42302|Epic|[Poker] JDK Upgrade — Phase 3 — PGS — Performance Validation
+POK-42303|Story|[Validation] Performance & Regression — PGS — Phase 3
+POK-42304|Epic|[Poker] JDK Upgrade — Phase 3 — PGC — Performance Validation
+POK-42305|Story|[Validation] Performance & Regression — PGC — Phase 3
+POK-42306|Epic|[Poker] JDK Upgrade — Phase 3 — PMC — Performance Validation
+POK-42307|Story|[Validation] Performance & Regression — PMC — Phase 3
+POK-42308|Epic|[Poker] JDK Upgrade — Phase 3 — PCL — Performance Validation
+POK-42309|Story|[Validation] Performance & Regression — PCL — Phase 3
+POK-42310|Epic|[Poker] JDK Upgrade — Phase 3 — LBS — Performance Validation
+POK-42311|Story|[Validation] Performance & Regression — LBS — Phase 3
+POK-42312|Epic|[Poker] JDK Upgrade — Phase 3 — PDS — Performance Validation
+POK-42313|Story|[Validation] Performance & Regression — PDS — Phase 3
+POK-42314|Epic|[Poker] JDK Upgrade — Phase 3 — PUS — Performance Validation
+POK-42315|Story|[Validation] Performance & Regression — PUS — Phase 3
+POK-42316|Epic|[Poker] JDK Upgrade — Phase 3 — PHA — Performance Validation
+POK-42317|Story|[Validation] Performance & Regression — PHA — Phase 3
+POK-42318|Epic|[Poker] JDK Upgrade — Phase 3 — PCM — Performance Validation
+POK-42319|Story|[Validation] Performance & Regression — PCM — Phase 3
+POK-42320|Epic|[Poker] JDK Upgrade — Phase 3 — RNG — Performance Validation
+POK-42321|Story|[Validation] Performance & Regression — RNG — Phase 3
+POK-42322|Epic|[Poker] JDK Upgrade — Phase 3 — PHH — Performance Validation
+POK-42323|Story|[Validation] Performance & Regression — PHH — Phase 3
+POK-42324|Epic|[Poker] JDK Upgrade — Phase 3 — PHP — Performance Validation
+POK-42325|Story|[Validation] Performance & Regression — PHP — Phase 3
+POK-42326|Epic|[Poker] JDK Upgrade — Phase 3 — CSP — Performance Validation
+POK-42327|Story|[Validation] Performance & Regression — CSP — Phase 3
+POK-42328|Epic|[Poker] JDK Upgrade — Phase 3 — HRC — Performance Validation
+POK-42329|Story|[Validation] Performance & Regression — HRC — Phase 3
+POK-42330|Epic|[Poker] JDK Upgrade — Phase 3 — AVW — Performance Validation
+POK-42331|Story|[Validation] Performance & Regression — AVW — Phase 3
+POK-42336|Bug|Unable to Select and Upload Custom Avatar on Mac Client
+POK-42379|Bug|Unable to Upload Custom Avatar on Windows – Error Displayed While Saving Player Image
+POK-42400|Bug|Unable to see throw and rabbit animations in new login session and only shown when criteria of no. of raked hands played to increase diamond balance is met
+POK-42534|Bug|P$ balance updations are happening only at the login
+POK-42538|Bug|Tournament lobby updates are not displayed for MTCTs during game play and for completed MTCTs
+POK-42547|Bug|Player logged out and tried to re-login to pp.com client and the active player is not immediately taken to the game table of an running MTCT
+POK-42648|Bug|STT rematch for "2" seater and replay for "6 " seater are not working once game play is completed on STT
+POK-42808|Bug|HH replayer is not working verified on Cash/FF and Tournaments
+POK-42809|Bug|My balance page is not loading in mobiles
+POK-42823|Bug|Player logged into PPNJ client and took seat on cash game table 'In play' balance is not getting updated in client MAT area on UDCLL setup
+POK-42853|Bug|Login page is not loading in both Staging and UDCLL
+POK-42942|Story|.COM Q2 JDK - PokerClubManager - Phase 2
+POK-43061|Story|Staging MongoDB Setup for hhproc and hhcache (BerkeleyDB → MongoDB Migration)
+POK-43120|Bug|Unable to take seat on Cash games and not able to register to Tournaments from Android devices for pp.nj
+POK-43121|Bug|MAT area player account balance's in not updated when player take seat on cash game and register's to tournaments
+POK-43141|Bug|When the "Show Diamond" toggle is OFF, diamond usage deducts from the DB but the UI balance is not refreshed which can be seen when toggle is made on again
+POK-43145|Bug|Diamond Balance is getting increased for STTs and MTCTs
+POK-43150|Bug|Hand Histories are not shown in the poker lobby of the client
+POK-43167|Bug|Player notes not displayed on HH-replayer
+POK-43253|Bug|Fix bots-phope Dev setup - Spring classpath wildcard and Terracotta connectivity issues
+POK-43270|Story|Staging MongoDB for hhproc and hhcache Migration(BerkeleyDB → MongoDB)
+POK-43352|Bug|Player logged into PP.com client and took seat on cash game table 'In play' balance is not getting updated in client MAT area on Staging E7 setup
+POK-43358|Bug|Hand History Replayer Does Not Open from the Hand History Page
+POK-43434|Bug|Replayer Not Loading on Android and iOS Mobile Devices in UDCLL
+POK-43512|Bug|Tournaments Not Displayed in the Tournaments Lobby
+POK-43513|Bug|Player Transaction is showing twice in 'Transaction History' page for every transaction done
+POK-43514|Bug|Poker Hand History Details Not Displayed in the Back Office
+POK-43555|Bug|Diamond Balance is not getting increased after meeting raked hands criteria
+POK-43564|Story|ipoker Q2 JDK deployments - poker_mygame_service
+POK-43591|Bug|QA81 logins are down and it is blocking the testing
+POK-43716|Story|JDK - Avatar Service & Avatar Server
+POK-43718|Bug|In pp.fr label - Player’s opted-in time limit is not displayed on the Portal page.
+POK-43719|Bug|In pp.fr label - The Welcome  Bonus amount is not added after the first deposit.
+POK-43724|Story|Verify PAM Articles Workflow Sanity – JDK 8 Upgrade on PAMService (E7/UDCLL)
+POK-43726|Story|Dev Testing - Staging MongoDB for hhproc and hhcache Migration(BerkeleyDB → MongoDB)
+POK-43844|Bug|Getting experiencing technical problem error while trying to register SNG/Spins and MTCT in coral brand in staging
+POK-43849|Bug|In Coral brand , in-play balance is not updating after player take seat and leave FF games in staging
+POK-43851|Bug|In my tickets not able to see the Ticket awarded as payout from tournament in client lobby for .com brands in staging
+POK-43852|Bug|Created tournaments are not displaying in client lobby in staging for all.com brands
+POK-43853|Bug|In ppcom brand observing each transaction is displaying twice in transaction history in staging
+POK-43910|Bug|In Bwines - Unable to take seat in cash games and session limits page is not displaying in Cash table
+POK-43913|Bug|High Value GPP mails are not getting triggered for the MTCTs.
+POK-43932|Bug|Tournaments are moving to crash pause after loading tables from BO in staging
+POK-43955|Story|COM Q2 JDK - pokerboadmin - Phase 0-2
+POK-43957|Story|.COM Q2 JDK - pokerboadmin - Phase 3
+POK-43958|Story|.COM Q2 JDK - pokerboadmin - Phase 4
+POK-43979|Story|.COM Q2 JDK - PWFS - US Deployment and Testing ( US only Revert changes / Bug fix)
+POK-43994|Story|JDK - ROW Deployment of poker_hhprocservice
+POK-43996|Story|US JDK - Mongo Migration TLS enabled code changes and dev testing in staging
+POK-44034|Story|E7 Staging: TLS Handshake Failure - Poker Client unable to connect/login (Blocker for JDK8 testing)
+POK-44172|Bug|Not able to change the tourney status in backoffice for staging setup
+POK-44174|Bug|Cash games are not reflecting in staging setup
+POK-44175|Bug|Not able to register to sit and go in staging setup
+POK-44180|Bug|Hand Histories are not shown in the poker lobby of the client
+POK-44379|Bug|[E7] JDK is blocking Avatar image upload testing because PWFS is down
+POK-44381|Bug|Unable to take seat for FF Games getting chips error and register to any games getting technical error in e7 setup
+POK-44387|Story|COM Q2 JDK - PCM Development - Phase 4
+POK-44501|Story|US Q2 JDK - Poker.Bots_Detection - QA Testing
+POK-44804|Bug|Create Club, Join Club and Open Club URLs are not loading in Staging
+POK-44850|Story|US Q2 JDK - Poker.EProtector_Core - Phase 4
+POK-44958|Story|[Dublin DC/US DC] Dev Testing and Production Deployment
+POK-44967|Story|US Q2 JDK - Dev Testing & QA Poker.EProtector_Core - Phase 4
+POK-45054|Bug|Both HH replayer and gametable replayer are not loading in UDCLL
+POK-45105|Bug|Technical issue is shown when trying to create a poker club on Staging
+POK-45182|Story|HRC AND PHP Json files Deployment in US UDC Poker services
+POK-45290|Story|Java Migration POC: Upgrade one of the game server JREs from Java 7 to Java 8 and stabilise the service.
