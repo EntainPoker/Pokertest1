@@ -380,6 +380,21 @@ ${pendingRows.map(([a, n]) => `<tr><td>${esc(a)}</td><td class="num pendingsp">$
 </tbody></table>
 </div>` : '';
 
+// Unassigned child tickets that make up the "Unassigned" row of the breakdown above.
+const unassignedTicketsCard = unassignedPendingTickets.length ? `
+<div class="card">
+<h2>Unassigned Child Tickets Pending SP (${unassignedPendingTickets.length})</h2>
+<div class="sortnote">The individual open, unassigned child tickets (with Pending SP) that make up the &ldquo;Unassigned&rdquo; row in the breakdown above.</div>
+<table class="flat"><thead><tr><th>Ticket</th><th>Summary</th><th>Status</th><th>Pending SP</th><th>Parent Epic</th></tr></thead><tbody>
+${unassignedPendingTickets.map(c =>
+  `<tr><td><a href="https://entain.atlassian.net/browse/${c.key}" target="_blank">${c.key}</a></td>` +
+  `<td>${c.summaryHtml}</td><td>${pill(c.status)}</td>` +
+  `<td class="num pendingsp">${num(c.sp)}</td>` +
+  `<td><a href="https://entain.atlassian.net/browse/${c.epicKey}" target="_blank">${c.epicKey}</a></td></tr>`).join('\n')}
+<tr class="totals"><td>Total</td><td></td><td></td><td class="num pendingsp">${unassignedPendingTotal % 1 === 0 ? unassignedPendingTotal : unassignedPendingTotal.toFixed(1)}</td><td></td></tr>
+</tbody></table>
+</div>` : '';
+
 // Original JDK Epic section (POK-40379) — sits above the Open section, excluded from Open totals + breakdown.
 const originalCard = originalEpics.length ? `
 <div class="card">
