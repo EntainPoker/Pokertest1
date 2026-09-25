@@ -187,11 +187,19 @@ const MOVE_TO_OPEN_KEYS = new Set(['POK-41941','POK-42077','POK-41958','POK-4195
 // The "JDK Closed" section holds these key completed programme epics.
 const JDK_CLOSED_KEYS = new Set(['POK-39358','POK-35689']);
 
-const openEpicsBase = epics.filter(e => cat(e.status) !== 'done').sort((a, b) => b.tickets - a.tickets);
+// POK-40379 is the original umbrella JDK epic. It sits in its own "Original JDK Epic"
+// section ABOVE the Open section and is excluded from Open totals + the Pending SP by-assignee breakdown.
+const ORIGINAL_EPIC_KEYS = new Set(['POK-40379']);
+
+const openEpicsBase = epics
+  .filter(e => cat(e.status) !== 'done' && !ORIGINAL_EPIC_KEYS.has(e.key))
+  .sort((a, b) => b.tickets - a.tickets);
 const allClosedEpics = epics.filter(e => cat(e.status) === 'done').sort((a, b) => b.tickets - a.tickets);
 const movedToOpen = allClosedEpics.filter(e => MOVE_TO_OPEN_KEYS.has(e.key));
 // Open section = genuinely-open epics first, then the moved Phase 0-4 epics at the bottom.
 const openEpics = [...openEpicsBase, ...movedToOpen];
+// Original JDK Epic section (its own group, above Open).
+const originalEpics = epics.filter(e => ORIGINAL_EPIC_KEYS.has(e.key));
 const jdkClosedEpics = allClosedEpics.filter(e => JDK_CLOSED_KEYS.has(e.key));
 const closedEpics = allClosedEpics.filter(e => !JDK_CLOSED_KEYS.has(e.key) && !MOVE_TO_OPEN_KEYS.has(e.key));
 
@@ -327,23 +335,6 @@ const HEAD_TABLE = '<table><thead><tr><th>Epic</th><th>Summary</th><th>Status</t
 const openPendingTotal = openEpics.reduce((s, e) => s + (e.pendingSp > 0 ? e.pendingSp : 0), 0);
 const openChildSpTotal = openEpics.reduce((s, e) => s + (e.childSp || 0), 0);
 const openTicketsTotal = openEpics.reduce((s, e) => s + e.tickets, 0);
-
-// Pending SP by CHILD assignee: sum SP of every OPEN child ticket that has SP (the orange cells),
-// grouped by that ticket's own assignee. Scoped to the Open section epics.
-const pendingByAssignee = new Map();
-let pendingBreakdownTotal = 0;
-for (const e of openEpics) {
-  for (const c of e.children) {
-    const isOpen = cat(c.status) !== 'done';
-    const spNum = parseFloat(c.sp);
-    if (isOpen && !isNaN(spNum) && spNum > 0) {
-      const a = c.assignee || 'Unassigned';
-      pendingByAssignee.set(a, (pendingByAssignee.get(a) || 0) + spNum);
-      pendingBreakdownTotal += spNum;
-    }
-  }
-}
-const pendingRows = [...pendingByAssignee.entries()].sort((a, b) => b[1] - a[1]);
 const OPEN_TOTALS_ROW =
   '<tr class="totals"><td></td><td></td><td></td><td></td>' +
   '<td class="num">&mdash;</td>' +
