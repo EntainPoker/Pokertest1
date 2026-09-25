@@ -2,7 +2,7 @@
 const fs = require('fs');
 const path = require('path');
 const DIR = __dirname;
-const data = JSON.parse(fs.readFileSync(path.join(DIR, '.live-pull.json'), 'utf8'));
+const data = JSON.parse(fs.readFileSync(path.join(DIR, '.live-pull.json'), 'utf8').replace(/^\uFEFF/, ''));
 
 const spVal = v => (v === null || v === undefined || v === '') ? '' : String(v).replace(/\.0$/, '');
 const isEpic = i => i.type === 'Epic';
