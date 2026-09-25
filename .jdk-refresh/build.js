@@ -211,8 +211,8 @@ function epicRow(e, id) {
   const kids = e.children.map(c => {
     const isOpen = cat(c.status) !== 'done';
     const hasSp = c.sp !== '' && c.sp != null && !isNaN(parseFloat(c.sp));
-    // Pending SP = estimate on an open ticket that still needs review (orange bold). Confirmed SP stays in the SP column.
-    const pendingCell = (isOpen && hasSp) ? `<td class="num pendingsp">${num(c.sp)}</td>` : `<td class="num">-</td>`;
+    // Pending SP = estimate on an open ticket that still needs review (orange bold), only for Rajendra/Lloyd. Confirmed SP stays in the SP column.
+    const pendingCell = (isOpen && hasSp && isPendingOwner(c.assignee)) ? `<td class="num pendingsp">${num(c.sp)}</td>` : `<td class="num">-</td>`;
     const spCell = (!isOpen && hasSp) ? `<td class="num">${num(c.sp)}</td>` : `<td class="num">-</td>`;
     return `<tr><td><a href="https://entain.atlassian.net/browse/${c.key}" target="_blank">${c.key}</a></td>` +
       `<td>${c.typeHtml}</td><td>${c.summaryHtml}</td><td>${pill(c.status)}</td>` +
