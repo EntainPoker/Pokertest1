@@ -126,6 +126,9 @@ for (const e of epics) {
   if ([e.status, e.assignee, e.epicSp].join('|') !== before) changed.epics++;
 }
 
+// Refresh epic titles from live summaries (read-only).
+for (const e of epics) { if (sumUpd.has(e.key)) e.summaryHtml = esc(sumUpd.get(e.key)); }
+
 for (const e of epics) {
   const t = targets.get(e.key);
   if (!t) { e.due = ''; e.indEnd = ''; continue; }
