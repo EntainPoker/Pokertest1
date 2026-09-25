@@ -399,6 +399,7 @@ ${openEpics.map((e, i) => epicRow(e, 'o' + (i + 1))).join('\n')}
 ${OPEN_TOTALS_ROW}
 </tbody></table>
 </div>
+${pendingBreakdownCard}
 ${orphanCard}
 <div class="side">
 <div class="card"><h2>Open Epics by Assignee</h2>
