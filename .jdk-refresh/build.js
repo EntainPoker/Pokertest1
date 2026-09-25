@@ -220,7 +220,9 @@ function epicRow(e, id) {
   return `<tr class="epic" onclick="tog('${id}')"><td><span class="caret">&#9656;</span> ` +
     `<a href="https://entain.atlassian.net/browse/${e.key}" target="_blank" onclick="event.stopPropagation()">${e.key}</a></td>` +
     `<td>${e.summaryHtml}</td><td>${pill(e.status)}</td><td>${esc(e.assignee)}</td>` +
-    `<td class="num">${num(e.epicSp)}</td><td class="num">${e.childSp || 0}</td><td class="num tc">${e.tickets}</td>` +
+    `<td class="num">${num(e.epicSp)}</td><td class="num">${e.childSp || 0}</td>` +
+    `<td class="num${e.pendingSp > 0 ? ' pendingsp' : ''}">${e.pendingSp > 0 ? e.pendingSp : '-'}</td>` +
+    `<td class="num tc">${e.tickets}</td>` +
     `<td><div class="bar"><span style="width:${e.pct}%"></span></div><small>${e.done}/${e.tickets}</small></td>` +
     `<td>${e.due || '-'}</td><td>${e.indEnd || '-'}</td></tr>` +
     `<tr id="${id}" class="kidrow"><td colspan="10"><table class="kids"><thead><tr><th>Ticket</th><th>Type</th><th>Summary</th><th>Status</th><th>Assignee</th><th>SP</th><th>Pending SP</th></tr></thead><tbody>${kids}</tbody></table></td></tr>`;
