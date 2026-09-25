@@ -163,12 +163,18 @@ for (const e of epics) {
   e.pct = e.tickets ? Math.round(e.done / e.tickets * 100) : 0;
 }
 
-const openEpics = epics.filter(e => cat(e.status) !== 'done').sort((a, b) => b.tickets - a.tickets);
+// These Phase 0-to-4 epics are technically Closed in Jira but displayed at the BOTTOM of the Open section.
+const MOVE_TO_OPEN_KEYS = new Set(['POK-41941','POK-42077','POK-41958','POK-41957','POK-41943','POK-41949','POK-41942','POK-41951']);
+// The "JDK Closed" section holds these key completed programme epics.
+const JDK_CLOSED_KEYS = new Set(['POK-39358','POK-35689']);
+
+const openEpicsBase = epics.filter(e => cat(e.status) !== 'done').sort((a, b) => b.tickets - a.tickets);
 const allClosedEpics = epics.filter(e => cat(e.status) === 'done').sort((a, b) => b.tickets - a.tickets);
-// The main Phase 0-to-4 closed epics (with child work) go in their own "JDK Closed" section.
-const JDK_CLOSED_KEYS = new Set(['POK-39358','POK-35689','POK-41941','POK-42077','POK-41958','POK-41957','POK-41943','POK-41949','POK-41942','POK-41951']);
+const movedToOpen = allClosedEpics.filter(e => MOVE_TO_OPEN_KEYS.has(e.key));
+// Open section = genuinely-open epics first, then the moved Phase 0-4 epics at the bottom.
+const openEpics = [...openEpicsBase, ...movedToOpen];
 const jdkClosedEpics = allClosedEpics.filter(e => JDK_CLOSED_KEYS.has(e.key));
-const closedEpics = allClosedEpics.filter(e => !JDK_CLOSED_KEYS.has(e.key));
+const closedEpics = allClosedEpics.filter(e => !JDK_CLOSED_KEYS.has(e.key) && !MOVE_TO_OPEN_KEYS.has(e.key));
 
 // Open child tickets sitting inside Closed epics.
 // These render inside collapsed rows in the Closed section, so they are invisible
