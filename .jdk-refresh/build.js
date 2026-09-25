@@ -317,6 +317,14 @@ ${orphanCard}
 </div>
 
 <div class="card">
+<h2 class="closed">JDK Closed (${jdkClosedEpics.length})</h2>
+<div class="sortnote">Completed Phase 0&ndash;4 JDK upgrade epics (with delivered child work).</div>
+${HEAD_TABLE}
+${jdkClosedEpics.map((e, i) => epicRow(e, 'j' + (i + 1))).join('\n')}
+</tbody></table>
+</div>
+
+<div class="card">
 <h2 class="closed">Closed JDK Epics (${closedEpics.length})</h2>
 ${HEAD_TABLE}
 ${closedEpics.map((e, i) => epicRow(e, 'c' + (i + 1))).join('\n')}
