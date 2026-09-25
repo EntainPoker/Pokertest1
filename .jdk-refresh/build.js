@@ -356,6 +356,7 @@ ${style}</head><body>
 <div class="sortnote">Sorted by ticket count &mdash; epics with the most tickets first.</div>
 ${HEAD_TABLE}
 ${openEpics.map((e, i) => epicRow(e, 'o' + (i + 1))).join('\n')}
+${OPEN_TOTALS_ROW}
 </tbody></table>
 </div>
 ${orphanCard}
