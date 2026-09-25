@@ -343,6 +343,27 @@ const OPEN_TOTALS_ROW =
   `<td class="num tc">${openTicketsTotal}</td>` +
   '<td></td><td></td><td></td></tr>';
 
+// Pending SP by child-ticket assignee (orange cells), excludes the Original JDK Epic (POK-40379).
+const pendingBreakdownCard = pendingRows.length ? `
+<div class="card">
+<h2>Pending SP by Assignee</h2>
+<div class="sortnote">Orange Pending SP from open child tickets in the Open JDK Epics section, tallied by the ticket's assignee. Excludes the Original JDK Epic.</div>
+<table class="flat"><thead><tr><th>Assignee</th><th>Pending SP</th></tr></thead><tbody>
+${pendingRows.map(([a, n]) => `<tr><td>${esc(a)}</td><td class="num pendingsp">${n % 1 === 0 ? n : n.toFixed(1)}</td></tr>`).join('\n')}
+<tr class="totals"><td>Total</td><td class="num pendingsp">${pendingBreakdownTotal % 1 === 0 ? pendingBreakdownTotal : pendingBreakdownTotal.toFixed(1)}</td></tr>
+</tbody></table>
+</div>` : '';
+
+// Original JDK Epic section (POK-40379) — sits above the Open section, excluded from Open totals + breakdown.
+const originalCard = originalEpics.length ? `
+<div class="card">
+<h2>Original JDK Epic (${originalEpics.length})</h2>
+<div class="sortnote">The original umbrella JDK epic. Its Pending SP is tracked separately and is NOT included in the Open JDK Epics totals or the Pending SP by Assignee breakdown.</div>
+${HEAD_TABLE}
+${originalEpics.map((e, i) => epicRow(e, 'orig' + (i + 1))).join('\n')}
+</tbody></table>
+</div>` : '';
+
 const out = `<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
