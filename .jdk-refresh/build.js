@@ -337,10 +337,13 @@ const openChildSpTotal = openEpics.reduce((s, e) => s + (e.childSp || 0), 0);
 const openTicketsTotal = openEpics.reduce((s, e) => s + e.tickets, 0);
 
 // Pending SP by CHILD-ticket assignee: sum SP of every OPEN child ticket that has SP (the orange cells),
-// grouped by that ticket's own assignee. Scoped to the Open section epics only (excludes the Original JDK Epic).
+// grouped by that ticket's own assignee. Only counts children inside epics that contribute to the
+// epic-level Pending SP total (owned by Lloyd or Rajendra), so this breakdown tallies to the same
+// number as the Open totals row. Excludes the Original JDK Epic (not in openEpics).
 const pendingByAssignee = new Map();
 let pendingBreakdownTotal = 0;
 for (const e of openEpics) {
+  if (!isPendingOwner(e.assignee)) continue; // same rule as the epic-level Pending SP total
   for (const c of e.children) {
     const isOpen = cat(c.status) !== 'done';
     const spNum = parseFloat(c.sp);
