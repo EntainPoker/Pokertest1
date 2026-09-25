@@ -1,0 +1,341 @@
+// Rebuilds poker-jdk-epic-dashboard.html with refreshed Jira data.
+// Preserves the original <style>, <script>, layout and Target column verbatim.
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.join(__dirname, '..');
+const SRC = path.join(ROOT, 'poker-jdk-epic-dashboard.html');
+const OUT = SRC;
+const BACKUP = path.join(__dirname, 'poker-jdk-epic-dashboard.BACKUP-18Aug.html');
+
+const html = fs.readFileSync(SRC, 'utf8');
+if (!fs.existsSync(BACKUP)) fs.writeFileSync(BACKUP, html);
+
+// ---------- helpers ----------
+const strip = s => s.replace(/<[^>]+>/g, '').trim();
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+function psv(file) {
+  const lines = fs.readFileSync(path.join(__dirname, file), 'utf8').trim().split(/\r?\n/);
+  const head = lines[0].split('|');
+  return lines.slice(1).filter(l => l.trim()).map(l => {
+    const c = l.split('|');
+    const o = {};
+    head.forEach((h, i) => o[h] = (c[i] === undefined ? '' : c[i]));
+    return o;
+  });
+}
+const DONE = new Set(['Closed']);
+const TODO = new Set(['Open', 'New', 'Ready for Sprint']);
+function cat(status) {
+  if (DONE.has(status)) return 'done';
+  if (TODO.has(status)) return 'todo';
+  return 'prog';
+}
+function pill(status) {
+  const c = cat(status);
+  const cls = c === 'done' ? 'st-closed' : (c === 'todo' ? 'st-new' : 'st-prog');
+  return `<span class="pill ${cls}">${esc(status)}</span>`;
+}
+const num = v => (v === '' || v === null || v === undefined) ? '-' : v;
+
+// ---------- 1. parse existing HTML ----------
+const blocks = html.split(/<tr class="epic"/).slice(1);
+const epics = [];
+for (const raw of blocks) {
+  const block = '<tr class="epic"' + raw;
+  const keyM = block.match(/browse\/([A-Z]+-\d+)/);
+  if (!keyM) continue;
+  const row = block.slice(0, block.indexOf('</tr>'));
+  const cells = [...row.matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map(m => m[1]);
+  const e = {
+    key: keyM[1],
+    summaryHtml: cells[1] || '',
+    status: strip(cells[2] || ''),
+    assignee: strip(cells[3] || ''),
+    epicSp: strip(cells[4] || ''),
+    target: strip(cells[8] || ''),   // preserved verbatim
+    children: []
+  };
+  const ks = block.indexOf('<table class="kids">');
+  if (ks !== -1) {
+    const kids = block.slice(ks, block.indexOf('</table>', ks));
+    const body = kids.slice(kids.indexOf('<tbody>'));
+    for (const m of body.matchAll(/<tr>([\s\S]*?)<\/tr>/g)) {
+      const c = [...m[1].matchAll(/<td[^>]*>([\s\S]*?)<\/td>/g)].map(x => x[1]);
+      if (c.length < 6) continue;
+      const ck = (c[0].match(/browse\/([A-Z]+-\d+)/) || [])[1];
+      if (!ck) continue;
+      e.children.push({
+        key: ck,
+        typeHtml: c[1],
+        summaryHtml: c[2],
+        status: strip(c[3]),
+        assignee: strip(c[4]),
+        sp: strip(c[5]) === '-' ? '' : strip(c[5])
+      });
+    }
+  }
+  epics.push(e);
+}
+
+// ---------- 2. apply refreshed data ----------
+const epicUpd = new Map(psv('epics.psv').map(r => [r.key, r]));
+
+// Target column = Indicative End Date (customfield_10452), formatted dd-MMM-yy
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function fmtTarget(iso) {
+  if (!iso) return '';
+  const m = iso.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return '';
+  return `${m[3]}-${MON[parseInt(m[2], 10) - 1]}-${m[1].slice(2)}`;
+}
+const targets = new Map(psv('targets.psv').map(r => [r.key, {
+  due: fmtTarget(r.dueDate),
+  indEnd: fmtTarget(r.indicativeEnd)
+}]));
+let targetsChanged = 0;
+
+// children-full-A.psv was the 24 Aug 13:00 authoritative re-pull of POK-40379's
+// children. It has since been baked into the HTML, so the HTML is now the newer
+// baseline and re-applying that file only churns rows backwards. Kept on disk for
+// history, no longer applied.
+const childUpd = new Map(psv('child-updates.psv').map(r => [r.key, r]));
+const newKids = psv('new-children.psv');
+
+const changed = { epics: 0, children: 0, added: 0 };
+const epicByKey = new Map(epics.map(e => [e.key, e]));
+
+for (const e of epics) {
+  const u = epicUpd.get(e.key);
+  if (!u) continue;
+  const before = [e.status, e.assignee, e.epicSp].join('|');
+  e.status = u.status || e.status;
+  e.assignee = u.assignee || e.assignee;
+  e.epicSp = u.sp || '';
+  if ([e.status, e.assignee, e.epicSp].join('|') !== before) changed.epics++;
+}
+
+for (const e of epics) {
+  const t = targets.get(e.key);
+  if (!t) { e.due = ''; e.indEnd = ''; continue; }
+  if (t.indEnd !== e.target) targetsChanged++;
+  e.due = t.due;
+  e.indEnd = t.indEnd;
+}
+
+for (const e of epics) {
+  for (const c of e.children) {
+    const u = childUpd.get(c.key);
+    if (!u) continue;
+    const before = [c.status, c.assignee, c.sp].join('|');
+    c.status = u.status || c.status;
+    c.assignee = u.assignee || c.assignee;
+    c.sp = u.sp || '';
+    if ([c.status, c.assignee, c.sp].join('|') !== before) changed.children++;
+  }
+}
+
+const existing = new Set();
+for (const e of epics) for (const c of e.children) existing.add(c.key);
+for (const n of newKids) {
+  if (existing.has(n.key)) continue;
+  const parent = epicByKey.get(n.parent);
+  if (!parent) { console.warn('WARN new child parent not found:', n.key, n.parent); continue; }
+  const u = childUpd.get(n.key) || { status: 'Open', assignee: 'Unassigned', sp: '' };
+  parent.children.push({
+    key: n.key,
+    typeHtml: n.type,
+    summaryHtml: esc(n.summary),
+    status: u.status,
+    assignee: u.assignee,
+    sp: u.sp || ''
+  });
+  changed.added++;
+}
+
+// ---------- 3. recompute rollups ----------
+for (const e of epics) {
+  e.tickets = e.children.length;
+  e.childSp = e.children.reduce((s, c) => s + (parseFloat(c.sp) || 0), 0);
+  e.done = e.children.filter(c => cat(c.status) === 'done').length;
+  e.pct = e.tickets ? Math.round(e.done / e.tickets * 100) : 0;
+}
+
+const openEpics = epics.filter(e => cat(e.status) !== 'done').sort((a, b) => b.tickets - a.tickets);
+const allClosedEpics = epics.filter(e => cat(e.status) === 'done').sort((a, b) => b.tickets - a.tickets);
+// The main Phase 0-to-4 closed epics (with child work) go in their own "JDK Closed" section.
+const JDK_CLOSED_KEYS = new Set(['POK-41941','POK-42077','POK-41958','POK-41957','POK-41943','POK-41949','POK-41942','POK-41951']);
+const jdkClosedEpics = allClosedEpics.filter(e => JDK_CLOSED_KEYS.has(e.key));
+const closedEpics = allClosedEpics.filter(e => !JDK_CLOSED_KEYS.has(e.key));
+
+// Open child tickets sitting inside Closed epics.
+// These render inside collapsed rows in the Closed section, so they are invisible
+// to the eye and to browser find (display:none). Surface them at top level.
+const orphans = [];
+for (const e of closedEpics) {
+  for (const c of e.children) {
+    if (cat(c.status) === 'done') continue;
+    orphans.push({ ...c, epicKey: e.key, epicStatus: e.status });
+  }
+}
+orphans.sort((a, b) =>
+  a.epicKey.localeCompare(b.epicKey, undefined, { numeric: true }) ||
+  a.key.localeCompare(b.key, undefined, { numeric: true }));
+const orphanEpicCount = new Set(orphans.map(o => o.epicKey)).size;
+
+const totalChildren = epics.reduce((s, e) => s + e.tickets, 0);
+const totalOpenTickets = epics.reduce((s, e) => s + e.children.filter(c => cat(c.status) !== 'done').length, 0);
+const totalSp = epics.reduce((s, e) => s + e.childSp, 0);
+
+const byAssignee = new Map();
+for (const e of openEpics) {
+  const a = e.assignee || 'Unassigned';
+  byAssignee.set(a, (byAssignee.get(a) || 0) + 1);
+}
+const assigneeRows = [...byAssignee.entries()].sort((a, b) => b[1] - a[1]);
+const unassignedOpenEpics = byAssignee.get('Unassigned') || 0;
+
+// ---------- 4. emit ----------
+function epicRow(e, id) {
+  const kids = e.children.map(c =>
+    `<tr><td><a href="https://entain.atlassian.net/browse/${c.key}" target="_blank">${c.key}</a></td>` +
+    `<td>${c.typeHtml}</td><td>${c.summaryHtml}</td><td>${pill(c.status)}</td>` +
+    `<td>${esc(c.assignee)}</td><td class="num">${num(c.sp)}</td></tr>`
+  ).join('');
+  return `<tr class="epic" onclick="tog('${id}')"><td><span class="caret">&#9656;</span> ` +
+    `<a href="https://entain.atlassian.net/browse/${e.key}" target="_blank" onclick="event.stopPropagation()">${e.key}</a></td>` +
+    `<td>${e.summaryHtml}</td><td>${pill(e.status)}</td><td>${esc(e.assignee)}</td>` +
+    `<td class="num">${num(e.epicSp)}</td><td class="num">${e.childSp || 0}</td><td class="num tc">${e.tickets}</td>` +
+    `<td><div class="bar"><span style="width:${e.pct}%"></span></div><small>${e.done}/${e.tickets}</small></td>` +
+    `<td>${e.due || '-'}</td><td>${e.indEnd || '-'}</td></tr>` +
+    `<tr id="${id}" class="kidrow"><td colspan="10"><table class="kids"><thead><tr><th>Ticket</th><th>Type</th><th>Summary</th><th>Status</th><th>Assignee</th><th>SP</th></tr></thead><tbody>${kids}</tbody></table></td></tr>`;
+}
+
+const styleM = html.match(/<style>[\s\S]*?<\/style>/);
+const scriptM = html.match(/<script>[\s\S]*?<\/script>/);
+
+// Extra CSS for the "open tickets in closed epics" panel.
+// Guarded by a marker so repeated rebuilds don't append it twice.
+const CSS_MARKER = '/*orphan-panel*/';
+const EXTRA_CSS = CSS_MARKER +
+  '.card h2.warn{color:#bf2600;border-bottom-color:#bf2600}' +
+  '.mb.warn .v{color:#bf2600}' +
+  '.warnnote{font-size:11px;color:#5e6c84;margin-bottom:10px;line-height:1.5}' +
+  'table.flat tbody td{font-size:12px}' +
+  'table.flat a{color:#0052cc;text-decoration:none;font-weight:600}' +
+  'table.flat a:hover{text-decoration:underline}' +
+  'table.flat tbody tr:hover{background:#fff8f7}';
+const style = styleM[0].includes(CSS_MARKER)
+  ? styleM[0]
+  : styleM[0].replace('</style>', EXTRA_CSS + '</style>');
+
+const orphanCard = orphans.length ? `
+<div class="card">
+<h2 class="warn">Open Tickets Inside Closed Epics (${orphans.length})</h2>
+<div class="warnnote">
+These ${orphans.length} tickets are still open, but their parent epic has been closed &mdash; spread across ${orphanEpicCount} closed epics.
+Because the parent is closed they sit in collapsed rows in the Closed section below, which also makes them invisible to browser search (Ctrl+F).
+Either the work is genuinely outstanding and the epic was closed early, or the work is done and these were never closed.
+</div>
+<table class="flat"><thead><tr><th>Ticket</th><th>Summary</th><th>Status</th><th>Assignee</th><th>SP</th><th>Parent Epic</th><th>Parent Status</th></tr></thead><tbody>
+${orphans.map(o =>
+  `<tr><td><a href="https://entain.atlassian.net/browse/${o.key}" target="_blank">${o.key}</a></td>` +
+  `<td>${o.summaryHtml}</td><td>${pill(o.status)}</td><td>${esc(o.assignee)}</td>` +
+  `<td class="num">${num(o.sp)}</td>` +
+  `<td><a href="https://entain.atlassian.net/browse/${o.epicKey}" target="_blank">${o.epicKey}</a></td>` +
+  `<td>${pill(o.epicStatus)}</td></tr>`).join('\n')}
+</tbody></table>
+</div>` : '';
+
+const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June',
+                'July', 'August', 'September', 'October', 'November', 'December'];
+const pad = n => String(n).padStart(2, '0');
+function fmtStamp(d) {
+  return `${DAYS[d.getDay()]}, ${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}` +
+         ` at ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+}
+
+// "Jira data as of" must reflect when the data was actually pulled from Jira,
+// NOT when this file was last rebuilt. Rebuilding without a fresh Jira pull
+// (e.g. a layout change, or Jira unreachable) must not advance this date.
+// Update data-as-of.txt only when a real Jira pull happens.
+const AS_OF_FILE = path.join(__dirname, 'data-as-of.txt');
+if (!fs.existsSync(AS_OF_FILE)) {
+  throw new Error('Missing .jdk-refresh/data-as-of.txt - set it to the ISO timestamp of the last Jira pull');
+}
+const asOfRaw = fs.readFileSync(AS_OF_FILE, 'utf8').trim();
+const asOf = new Date(asOfRaw);
+if (isNaN(asOf)) throw new Error('data-as-of.txt is not a parseable date: ' + asOfRaw);
+const STAMP = fmtStamp(asOf);
+const BUILT = fmtStamp(new Date());
+const staleNote = (Date.now() - asOf.getTime()) > 12 * 3600 * 1000
+  ? ` &middot; <strong>Jira data is ${Math.floor((Date.now() - asOf.getTime()) / 3600000)}h old</strong>`
+  : '';
+const HEAD_TABLE = '<table><thead><tr><th>Epic</th><th>Summary</th><th>Status</th><th>Assignee</th><th>Epic SP</th><th>Child SP</th><th>Tickets</th><th>Progress</th><th>Due Date</th><th>Indicative End</th></tr></thead><tbody>';
+
+const out = `<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Poker JDK Upgrade - Epic Dashboard</title>
+${style}</head><body>
+<div class="hdr">
+<h1>Poker JDK Upgrade &mdash; Epic Dashboard</h1>
+<p>POK Project &mdash; JDK / Java Migration Epics</p>
+<p class="dt">Jira data as of ${STAMP}${staleNote}</p>
+</div>
+<div class="wrap">
+<div class="mbar">
+<div class="mb"><div class="v">${openEpics.length}</div><div class="l">Open Epics</div></div>
+<div class="mb"><div class="v">${closedEpics.length}</div><div class="l">Closed Epics</div></div>
+<div class="mb"><div class="v">${unassignedOpenEpics}</div><div class="l">Unassigned</div></div>
+<div class="mb"><div class="v">${totalChildren}</div><div class="l">Child Tickets</div></div>
+<div class="mb"><div class="v">${totalOpenTickets}</div><div class="l">Open Tickets</div></div>
+<div class="mb"><div class="v">${totalSp}</div><div class="l">Story Points</div></div>
+<div class="mb warn"><div class="v">${orphans.length}</div><div class="l">Open in Closed Epics</div></div>
+</div>
+
+<div class="card">
+<h2>Open JDK Epics (${openEpics.length})</h2>
+<div class="ctrl">
+<button id="toggleBtn" class="btn" onclick="toggleAll()">&#9654;&nbsp;&nbsp;Expand all epics</button>
+<button class="btn sec" onclick="setAll(false)">Collapse all</button>
+<span class="hint">Click any epic row to show the tickets inside it</span>
+</div>
+<div class="sortnote">Sorted by ticket count &mdash; epics with the most tickets first.</div>
+${HEAD_TABLE}
+${openEpics.map((e, i) => epicRow(e, 'o' + (i + 1))).join('\n')}
+</tbody></table>
+</div>
+${orphanCard}
+<div class="side">
+<div class="card"><h2>Open Epics by Assignee</h2>
+<table><thead><tr><th>Assignee</th><th>Epics</th></tr></thead><tbody>${assigneeRows.map(([a, n]) => `<tr><td>${esc(a)}</td><td class="num">${n}</td></tr>`).join('')}</tbody></table>
+</div>
+</div>
+
+<div class="card">
+<h2 class="closed">Closed JDK Epics (${closedEpics.length})</h2>
+${HEAD_TABLE}
+${closedEpics.map((e, i) => epicRow(e, 'c' + (i + 1))).join('\n')}
+</tbody></table>
+</div>
+
+<div class="ft">Jira data as of ${STAMP} &middot; page rebuilt ${BUILT} &middot; Source: Jira POK project (read-only) &middot; Epic SP = points on the epic; Child SP = sum of points on its tickets &middot; Due Date = Jira due date; Indicative End = Indicative End Date field</div>
+</div>
+${scriptM[0]}
+</body></html>
+`;
+
+fs.writeFileSync(OUT, out);
+
+console.log('epics            :', epics.length, '(open', openEpics.length + ', closed', closedEpics.length + ')');
+console.log('epic rows changed:', changed.epics);
+console.log('child rows chgd  :', changed.children);
+console.log('children added   :', changed.added);
+console.log('child tickets    :', totalChildren, '(open', totalOpenTickets + ')');
+console.log('story points     :', totalSp);
+console.log('unassigned open  :', unassignedOpenEpics);
+console.log('backup           :', fs.existsSync(BACKUP) ? 'kept' : 'none');

@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Auto-commit on file edit",
+      "description": "Automatically stages and commits all file changes after the agent edits files, so the user only needs to run 'git push origin main' to deploy.",
+      "trigger": "PostFileSave",
+      "matcher": "(.*[^/]*\\.ts$|.*[^/]*\\.tsx$|.*[^/]*\\.js$|.*[^/]*\\.json$)",
+      "action": {
+        "type": "command",
+        "command": "git add -A && git commit -m \"Update from Kiro\" --allow-empty"
+      },
+      "enabled": true
+    }
+  ]
+}

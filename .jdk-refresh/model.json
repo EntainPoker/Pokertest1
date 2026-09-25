@@ -1,0 +1,3765 @@
+{
+ "epics": [
+  {
+   "key": "POK-40379",
+   "summary": "[Poker] JDK Upgrade — Java 7 to Java 8 (Phase 4 Poker Services) — Go-Live 31 Aug 2026",
+   "epicSp": "3",
+   "target": "31-Aug-26",
+   "children": [
+    {
+     "key": "COR-90769",
+     "type": "Bug",
+     "summary": "Player logged into PP.com and PP.NJ client and took seat on cash game table 'In play' balance is not getting updated in client MAT area on Staging E7 and UDCLL setup"
+    },
+    {
+     "key": "POK-40381",
+     "type": "Story",
+     "summary": "ipoker Q2 JDK - EProtectorDashboardService"
+    },
+    {
+     "key": "POK-40386",
+     "type": "Story",
+     "summary": "ipoker Q2 JDK - EProtectorHandHistory"
+    },
+    {
+     "key": "POK-40391",
+     "type": "Story",
+     "summary": "ipoker Q2 JDK -EProtectorRuleService"
+    },
+    {
+     "key": "POK-40396",
+     "type": "Story",
+     "summary": "ipoker Q2 JDK - EProtectorService"
+    },
+    {
+     "key": "POK-40401",
+     "type": "Story",
+     "summary": "ipoker Q2 JDK - IGNITE_EPROTECTOR_SERVICE"
+    },
+    {
+     "key": "POK-40406",
+     "type": "Story",
+     "summary": "ipoker Q2 JDK - hhreplayer, eprotector-rule , eprotector-handhistory"
+    },
+    {
+     "key": "POK-40411",
+     "type": "Story",
+     "summary": "ipoker Q2 JDK - Poker Integration Service"
+    },
+    {
+     "key": "POK-40416",
+     "type": "Story",
+     "summary": "ipoker Q2 JDK - poker_mygame_service, EProtectorDashboardService"
+    },
+    {
+     "key": "POK-40421",
+     "type": "Story",
+     "summary": "US Q2 JDK - AvatarServer"
+    },
+    {
+     "key": "POK-40426",
+     "type": "Story",
+     "summary": "US Q2 JDK - AvatarService"
+    },
+    {
+     "key": "POK-40431",
+     "type": "Story",
+     "summary": "US Q2 JDK - Bots_Play"
+    },
+    {
+     "key": "POK-40436",
+     "type": "Story",
+     "summary": "US Q2 JDK - BotsAdminDynamic"
+    },
+    {
+     "key": "POK-40441",
+     "type": "Story",
+     "summary": "US Q2 JDK - BotsAdminStatic"
+    },
+    {
+     "key": "POK-40446",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker.Bots_Detection"
+    },
+    {
+     "key": "POK-40451",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker.Bots_pHope"
+    },
+    {
+     "key": "POK-40456",
+     "type": "Story",
+     "summary": "US Q2 JDK - HistoricalHH"
+    },
+    {
+     "key": "POK-40461",
+     "type": "Story",
+     "summary": "US Q2 JDK - poker_hhcacheservice"
+    },
+    {
+     "key": "POK-40466",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker_HHProcessing_Agent"
+    },
+    {
+     "key": "POK-40471",
+     "type": "Story",
+     "summary": "US Q2 JDK - poker_hhprocservice"
+    },
+    {
+     "key": "POK-40476",
+     "type": "Story",
+     "summary": "US Q2 JDK - PokerHHAdmin"
+    },
+    {
+     "key": "POK-40486",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerAdmin - Phase 1 and 2"
+    },
+    {
+     "key": "POK-40491",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker_diamondbalance"
+    },
+    {
+     "key": "POK-40496",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerDiamondIgnite with Phase 0"
+    },
+    {
+     "key": "POK-40511",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - GamingUtilityService"
+    },
+    {
+     "key": "POK-40526",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker Feeds"
+    },
+    {
+     "key": "POK-40551",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker_crm_layer - Phase 1 and 2"
+    },
+    {
+     "key": "POK-40566",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerClubManager - Phase 1"
+    },
+    {
+     "key": "POK-40586",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerUtilityService - Phase 1 and 2"
+    },
+    {
+     "key": "POK-40591",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PWFS - Phase 1 and 2"
+    },
+    {
+     "key": "POK-40758",
+     "type": "Spike",
+     "summary": "Analysis for JDK 8 Upgrade – eProtector & MyGame Service"
+    },
+    {
+     "key": "POK-40964",
+     "type": "Spike",
+     "summary": "Understand Kiro Powers — Phases & Capabilities"
+    },
+    {
+     "key": "POK-40965",
+     "type": "Spike",
+     "summary": "Execute Sample Migration (AvatarService) — Validate & Document Issues"
+    },
+    {
+     "key": "POK-40970",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - completing phase-0 for JDK Upgrade"
+    },
+    {
+     "key": "POK-40973",
+     "type": "Spike",
+     "summary": "Identify service dependencies across US Squad services for JDK upgrade"
+    },
+    {
+     "key": "POK-40974",
+     "type": "Spike",
+     "summary": "Document service functionalities for all US Squad services targeted for JDK upgrade"
+    },
+    {
+     "key": "POK-41047",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - HistoricalHH - Pre-Migration Activities"
+    },
+    {
+     "key": "POK-41048",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - HistoricalHH - Phase 0-3 (Core Migration)"
+    },
+    {
+     "key": "POK-41049",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - HistoricalHH - Phase 4 (Advanced Migration)"
+    },
+    {
+     "key": "POK-41050",
+     "type": "Story",
+     "summary": "US Q2 JDK - HistoricalHH - Deployment"
+    },
+    {
+     "key": "POK-41051",
+     "type": "Story",
+     "summary": "US Q2 JDK - HistoricalHH - Dev Testing"
+    },
+    {
+     "key": "POK-41053",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker.Bots_pHope - Pre-Migration Activities"
+    },
+    {
+     "key": "POK-41054",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker.Bots_pHope - Phase 0-3 (Core Migration)"
+    },
+    {
+     "key": "POK-41055",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker.Bots_pHope - Phase 4 (Advanced Migration)"
+    },
+    {
+     "key": "POK-41056",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker.Bots_pHope - Deployment"
+    },
+    {
+     "key": "POK-41057",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker.Bots_pHope - Dev Testing"
+    },
+    {
+     "key": "POK-41058",
+     "type": "Story",
+     "summary": "US Q2 JDK - poker_hhcacheservice - Pre-Migration Activities"
+    },
+    {
+     "key": "POK-41059",
+     "type": "Story",
+     "summary": "US Q2 JDK - poker_hhcacheservice - Phase 0-3 (Core Migration)"
+    },
+    {
+     "key": "POK-41060",
+     "type": "Story",
+     "summary": "US Q2 JDK - poker_hhcacheservice - Phase 4 (Advanced Migration)"
+    },
+    {
+     "key": "POK-41061",
+     "type": "Story",
+     "summary": "US Q2 JDK - poker_hhcacheservice - Deployment"
+    },
+    {
+     "key": "POK-41062",
+     "type": "Story",
+     "summary": "US Q2 JDK - poker_hhcacheservice - Dev Testing"
+    },
+    {
+     "key": "POK-41063",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker_HHProcessing_Agent - Pre-Migration Activities"
+    },
+    {
+     "key": "POK-41064",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker_HHProcessing_Agent - Phase 0-3 (Core Migration)"
+    },
+    {
+     "key": "POK-41065",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker_HHProcessing_Agent -Phase 4 — Advanced Migration & Optimization"
+    },
+    {
+     "key": "POK-41066",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker_HHProcessing_Agent - Deployment"
+    },
+    {
+     "key": "POK-41067",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker_HHProcessing_Agent - Dev Testing"
+    },
+    {
+     "key": "POK-41068",
+     "type": "Story",
+     "summary": "US Q2 JDK - poker_hhprocservice - Pre-Migration Activities"
+    },
+    {
+     "key": "POK-41069",
+     "type": "Story",
+     "summary": "US Q2 JDK - poker_hhprocservice - Phase 0-3 (Core Migration)"
+    },
+    {
+     "key": "POK-41070",
+     "type": "Story",
+     "summary": "US Q2 JDK - poker_hhprocservice - Advanced Migration & Optimization"
+    },
+    {
+     "key": "POK-41071",
+     "type": "Story",
+     "summary": "US Q2 JDK - poker_hhprocservice - Deployment"
+    },
+    {
+     "key": "POK-41072",
+     "type": "Story",
+     "summary": "US Q2 JDK - poker_hhprocservice - Dev Testing"
+    },
+    {
+     "key": "POK-41073",
+     "type": "Story",
+     "summary": "US Q2 JDK - PokerHHAdmin - Pre-Migration Activities"
+    },
+    {
+     "key": "POK-41074",
+     "type": "Story",
+     "summary": "US Q2 JDK - PokerHHAdmin - Phase 0-3 (Core Migration)"
+    },
+    {
+     "key": "POK-41075",
+     "type": "Story",
+     "summary": "US Q2 JDK - PokerHHAdmin - Phase 4 (Advanced Migration)"
+    },
+    {
+     "key": "POK-41076",
+     "type": "Story",
+     "summary": "US Q2 JDK - PokerHHAdmin - Deployment"
+    },
+    {
+     "key": "POK-41077",
+     "type": "Story",
+     "summary": "US Q2 JDK - PokerHHAdmin - Dev Testing"
+    },
+    {
+     "key": "POK-41080",
+     "type": "Story",
+     "summary": "ipoker Q2 JDK -EProtectorHandHistoryService"
+    },
+    {
+     "key": "POK-41174",
+     "type": "Story",
+     "summary": "US Q2 JDK - BotsAdminDynamic - Pre-Migration Activities"
+    },
+    {
+     "key": "POK-41175",
+     "type": "Story",
+     "summary": "US Q2 JDK - BotsAdminDynamic - Phase 0, Phase 1, Phase 2 and Phase 3"
+    },
+    {
+     "key": "POK-41176",
+     "type": "Story",
+     "summary": "US Q2 JDK - BotsAdminDynamic - Phase 4"
+    },
+    {
+     "key": "POK-41177",
+     "type": "Story",
+     "summary": "US Q2 JDK - BotsAdminDynamic - Deployment"
+    },
+    {
+     "key": "POK-41178",
+     "type": "Story",
+     "summary": "US Q2 JDK - BotsAdminDynamic - Dev Testing"
+    },
+    {
+     "key": "POK-41179",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker.Bots_Detection - Pre-Migration Activities"
+    },
+    {
+     "key": "POK-41180",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker.Bots_Detection - Phase 0, Phase 1, Phase 2 and Phase 3"
+    },
+    {
+     "key": "POK-41181",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker.Bots_Detection - Phase 4"
+    },
+    {
+     "key": "POK-41182",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker.Bots_Detection - Deployment"
+    },
+    {
+     "key": "POK-41183",
+     "type": "Story",
+     "summary": "US Q2 JDK - Poker.Bots_Detection - Dev Testing"
+    },
+    {
+     "key": "POK-41184",
+     "type": "Story",
+     "summary": "US Q2 JDK - AvatarService - Pre-Migration Activities"
+    },
+    {
+     "key": "POK-41185",
+     "type": "Story",
+     "summary": "US Q2 JDK - AvatarService - Phase 0, Phase 1, Phase 2 and Phase 3 Description:"
+    },
+    {
+     "key": "POK-41186",
+     "type": "Story",
+     "summary": "US Q2 JDK - AvatarService - Phase 4"
+    },
+    {
+     "key": "POK-41187",
+     "type": "Story",
+     "summary": "US Q2 JDK - AvatarService - Deployment"
+    },
+    {
+     "key": "POK-41188",
+     "type": "Story",
+     "summary": "US Q2 JDK - AvatarService - Dev Testing"
+    },
+    {
+     "key": "POK-41190",
+     "type": "Story",
+     "summary": "US Q2 JDK - AvatarServer - Pre-Migration Activities"
+    },
+    {
+     "key": "POK-41191",
+     "type": "Story",
+     "summary": "US Q2 JDK - AvatarServer - Phase 0, Phase 1, Phase 2 and Phase 3"
+    },
+    {
+     "key": "POK-41192",
+     "type": "Story",
+     "summary": "US Q2 JDK - AvatarServer - Phase 4"
+    },
+    {
+     "key": "POK-41193",
+     "type": "Story",
+     "summary": "US Q2 JDK - AvatarServer - Deployment"
+    },
+    {
+     "key": "POK-41194",
+     "type": "Story",
+     "summary": "US Q2 JDK - AvatarServer - Dev Testing"
+    },
+    {
+     "key": "POK-41195",
+     "type": "Story",
+     "summary": ": US Q2 JDK - BotsAdminStatic - Pre-Migration Activities"
+    },
+    {
+     "key": "POK-41196",
+     "type": "Story",
+     "summary": "US Q2 JDK - BotsAdminStatic - Phase 0, Phase 1, Phase 2 and Phase 3"
+    },
+    {
+     "key": "POK-41197",
+     "type": "Story",
+     "summary": "US Q2 JDK - BotsAdminStatic - Phase 4"
+    },
+    {
+     "key": "POK-41198",
+     "type": "Story",
+     "summary": "US Q2 JDK - BotsAdminStatic - Deployment"
+    },
+    {
+     "key": "POK-41199",
+     "type": "Story",
+     "summary": "US Q2 JDK - BotsAdminStatic - Dev Testing"
+    },
+    {
+     "key": "POK-41246",
+     "type": "Story",
+     "summary": "ipoker Q2 JDK upgrade- Phase 0 All services"
+    },
+    {
+     "key": "POK-41275",
+     "type": "Bug",
+     "summary": "PAM is displaying as blank in staging ppcom client"
+    },
+    {
+     "key": "POK-41347",
+     "type": "Bug",
+     "summary": "Spin games are getting cancelled in staging ppde and bwinde brands"
+    },
+    {
+     "key": "POK-41369",
+     "type": "Story",
+     "summary": "Common Modules: Phase 0"
+    },
+    {
+     "key": "POK-41387",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Common Modules: Phase 1-2"
+    },
+    {
+     "key": "POK-41397",
+     "type": "Story",
+     "summary": "US Q2 JDK - PokerHHAdmin -QA"
+    },
+    {
+     "key": "POK-41399",
+     "type": "Story",
+     "summary": ".COM Q2 JDK  - poker_diamondbalance - Phase 1 +2"
+    },
+    {
+     "key": "POK-41400",
+     "type": "Story",
+     "summary": ".COM Q2 JDK  - poker_diamondbalance - Phase 3 -"
+    },
+    {
+     "key": "POK-41401",
+     "type": "Story",
+     "summary": ".COM Q2 JDK  - poker_diamondbalance - Phase 4"
+    },
+    {
+     "key": "POK-41402",
+     "type": "Story",
+     "summary": ".COM Q2 JDK -PokerDiamondIgnite - Phase 1 +2"
+    },
+    {
+     "key": "POK-41403",
+     "type": "Story",
+     "summary": ".COM Q2 JDK -PokerDiamondIgnite - Phase 3"
+    },
+    {
+     "key": "POK-41404",
+     "type": "Story",
+     "summary": ".COM Q2 JDK -PokerDiamondIgnite - Phase 4"
+    },
+    {
+     "key": "POK-41405",
+     "type": "Story",
+     "summary": ".COM Q2 JDK -PokerDiamondIgnite - US staging deployment and testing"
+    },
+    {
+     "key": "POK-41406",
+     "type": "Story",
+     "summary": ".COM Q2 JDK  - poker_diamondbalance - US Staging Deployment and Testing"
+    },
+    {
+     "key": "POK-41407",
+     "type": "Story",
+     "summary": ".COM Q2 JDK  - poker_diamondbalance - Dublin E7 Staging Deployment and Testing"
+    },
+    {
+     "key": "POK-41415",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - BackOffice - phase 1 + 2"
+    },
+    {
+     "key": "POK-41416",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - BackOffice - phase 3"
+    },
+    {
+     "key": "POK-41417",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - BackOffice - phase 4"
+    },
+    {
+     "key": "POK-41418",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - BackOffice - Dublin deployment support"
+    },
+    {
+     "key": "POK-41419",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - BackOffice - US deployment support"
+    },
+    {
+     "key": "POK-41423",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerAdmin - Dublin E7 Staging deployment and testing"
+    },
+    {
+     "key": "POK-41424",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerAdmin - US deployment support"
+    },
+    {
+     "key": "POK-41425",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Connection Service - Phase 1+2"
+    },
+    {
+     "key": "POK-41426",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Connection Service - Phase 3"
+    },
+    {
+     "key": "POK-41427",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Connection Service - Phase 4"
+    },
+    {
+     "key": "POK-41428",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Connection Service - US deployment support"
+    },
+    {
+     "key": "POK-41429",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Connection Service - Dublin deployment support"
+    },
+    {
+     "key": "POK-41430",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - ConnectionServiceNG - Phase 1+2"
+    },
+    {
+     "key": "POK-41431",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - ConnectionServiceNG - Phase 3"
+    },
+    {
+     "key": "POK-41432",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - ConnectionServiceNG - Phase 4"
+    },
+    {
+     "key": "POK-41433",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - ConnectionServiceNG - Dublin deployment support"
+    },
+    {
+     "key": "POK-41434",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - ConnectionServiceNG - US deployment support"
+    },
+    {
+     "key": "POK-41435",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Modular_Services.cs_proxy - Phase 3"
+    },
+    {
+     "key": "POK-41436",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Modular_Services.cs_proxy - Phase 1+2"
+    },
+    {
+     "key": "POK-41437",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Modular_Services.cs_proxy - Phase 4"
+    },
+    {
+     "key": "POK-41438",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Modular_Services.cs_proxy - Dublin deployment support"
+    },
+    {
+     "key": "POK-41439",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Modular_Services.cs_proxy - US deployment support"
+    },
+    {
+     "key": "POK-41440",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Modular_Services.premium_proxy - Phase 1+2"
+    },
+    {
+     "key": "POK-41441",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Modular_Services.premium_proxy - Phase 3"
+    },
+    {
+     "key": "POK-41442",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Modular_Services.premium_proxy - Phase 4"
+    },
+    {
+     "key": "POK-41443",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Modular_Services.premium_proxy - Dublin deployment support"
+    },
+    {
+     "key": "POK-41444",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Modular_Services.premium_proxy - US deployment support"
+    },
+    {
+     "key": "POK-41445",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker GS - Phase 3"
+    },
+    {
+     "key": "POK-41446",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker GS - Phase 1+2"
+    },
+    {
+     "key": "POK-41447",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker GS - Dublin deployment support"
+    },
+    {
+     "key": "POK-41448",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker GS - Phase 4"
+    },
+    {
+     "key": "POK-41449",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker GS - US deployment support"
+    },
+    {
+     "key": "POK-41459",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker GSCT - Phase 4"
+    },
+    {
+     "key": "POK-41460",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker GSCT - Dublin deployment support"
+    },
+    {
+     "key": "POK-41461",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker GSCT - US deployment support"
+    },
+    {
+     "key": "POK-41462",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker MTCT Controller - Phase 1+2"
+    },
+    {
+     "key": "POK-41463",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker MTCT Controller - Phase 3"
+    },
+    {
+     "key": "POK-41464",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker MTCT Controller - Phase 4"
+    },
+    {
+     "key": "POK-41465",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker MTCT Controller - Dublin deployment support"
+    },
+    {
+     "key": "POK-41466",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker MTCT Controller - US deployment support"
+    },
+    {
+     "key": "POK-41467",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker GSCT - Phase 1+2"
+    },
+    {
+     "key": "POK-41468",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker GSCT - Phase 3"
+    },
+    {
+     "key": "POK-41469",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker MTCT Jboss - Phase 1+2"
+    },
+    {
+     "key": "POK-41470",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker MTCT Jboss - Phase 3"
+    },
+    {
+     "key": "POK-41471",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker MTCT Jboss - Phase 4"
+    },
+    {
+     "key": "POK-41472",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker MTCT Jboss - US deployment support"
+    },
+    {
+     "key": "POK-41473",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker MTCT Jboss - Dublin deployment support"
+    },
+    {
+     "key": "POK-41474",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker_Jboss_Default - Phase 1+2"
+    },
+    {
+     "key": "POK-41475",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker_Jboss_Default - Phase 3"
+    },
+    {
+     "key": "POK-41476",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker_Jboss_Default - Phase 4"
+    },
+    {
+     "key": "POK-41477",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker_Jboss_Default - Dublin deployment support"
+    },
+    {
+     "key": "POK-41478",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker_Jboss_Default - US deployment support"
+    },
+    {
+     "key": "POK-41479",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker_JMSProxy - Phase 1+2"
+    },
+    {
+     "key": "POK-41480",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker_JMSProxy - Phase 3"
+    },
+    {
+     "key": "POK-41481",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker_JMSProxy - Phase 4"
+    },
+    {
+     "key": "POK-41482",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker_JMSProxy - Dublin deployment support"
+    },
+    {
+     "key": "POK-41483",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Poker_JMSProxy - US deployment support"
+    },
+    {
+     "key": "POK-41489",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerDataService - Phase 1+2"
+    },
+    {
+     "key": "POK-41490",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerDataService - Phase 3"
+    },
+    {
+     "key": "POK-41491",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerDataService - Phase 4"
+    },
+    {
+     "key": "POK-41492",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerDataService - Dublin deployment support"
+    },
+    {
+     "key": "POK-41493",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerDataService - US deployment support"
+    },
+    {
+     "key": "POK-41494",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerLobbyService - Phase 1+2"
+    },
+    {
+     "key": "POK-41495",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerLobbyService - Phase 3"
+    },
+    {
+     "key": "POK-41496",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerLobbyService - Phase 4"
+    },
+    {
+     "key": "POK-41497",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerLobbyService - Dublin deployment support"
+    },
+    {
+     "key": "POK-41498",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerLobbyService - US deployment support"
+    },
+    {
+     "key": "POK-41499",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerRNGService - Phase 1+2"
+    },
+    {
+     "key": "POK-41500",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerRNGService - Phase 3"
+    },
+    {
+     "key": "POK-41501",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerRNGService - Phase 4"
+    },
+    {
+     "key": "POK-41502",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerRNGService - Dublin deployment support"
+    },
+    {
+     "key": "POK-41503",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerRNGService - US deployment support"
+    },
+    {
+     "key": "POK-41522",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerAdmin - Phase 3"
+    },
+    {
+     "key": "POK-41523",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerAdmin - Phase 4"
+    },
+    {
+     "key": "POK-41524",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Common Modules: Phase 3"
+    },
+    {
+     "key": "POK-41525",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Common Modules: Phase 4"
+    },
+    {
+     "key": "POK-41526",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - Common Modules Dublin Deployment and Testing"
+    },
+    {
+     "key": "POK-41527",
+     "type": "Story",
+     "summary": "Common Modules US Deployment and Testing"
+    },
+    {
+     "key": "POK-41529",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker_crm_layer - Phase 3"
+    },
+    {
+     "key": "POK-41530",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker_crm_layer - Phase 4"
+    },
+    {
+     "key": "POK-41531",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker_crm_layer - Dublin Deployment and Testing"
+    },
+    {
+     "key": "POK-41532",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker_crm_layer - US Deployment and Testing"
+    },
+    {
+     "key": "POK-41534",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PWFS - Phase 3"
+    },
+    {
+     "key": "POK-41535",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PWFS - Phase 4"
+    },
+    {
+     "key": "POK-41536",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PWFS - Dublin E7 Deployment and Testing"
+    },
+    {
+     "key": "POK-41537",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PWFS - US Deployment and Testing"
+    },
+    {
+     "key": "POK-41539",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerClubManager - Phase 3"
+    },
+    {
+     "key": "POK-41540",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerClubManager - Phase 4"
+    },
+    {
+     "key": "POK-41541",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerClubManager - Dublin Deployment and Testing"
+    },
+    {
+     "key": "POK-41542",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerClubManager - US Deployment and Testing"
+    },
+    {
+     "key": "POK-41543",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerUtilityService - Phase 3"
+    },
+    {
+     "key": "POK-41544",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerUtilityService - Phase 4"
+    },
+    {
+     "key": "POK-41545",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerUtilityService - Dublin Deployment and Testing"
+    },
+    {
+     "key": "POK-41546",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerUtilityService - US Deployment and Testing"
+    },
+    {
+     "key": "POK-41749",
+     "type": "Bug",
+     "summary": "Hand history email has not been received in the player's registered account"
+    },
+    {
+     "key": "POK-41800",
+     "type": "Story",
+     "summary": "ipoker Q2 JDK - EProtectorDashboardService E7 deployment"
+    },
+    {
+     "key": "POK-41801",
+     "type": "Story",
+     "summary": "JDK - EProtectorService Staging deployment dev testing"
+    },
+    {
+     "key": "POK-41802",
+     "type": "Story",
+     "summary": "JDK - EProtectorService Staging startup issue fix"
+    },
+    {
+     "key": "POK-41803",
+     "type": "Story",
+     "summary": "JDK Migration- hhreplayer, eprotector-rule , eprotector-handhistory"
+    },
+    {
+     "key": "POK-41810",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker-tournament-tickets - Phase 0 to 2"
+    },
+    {
+     "key": "POK-41811",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker-tournament-tickets - Phase 4"
+    },
+    {
+     "key": "POK-41812",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker-tournament-tickets - Phase 3"
+    },
+    {
+     "key": "POK-41875",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker-registration-api - Phase 0 to 2"
+    },
+    {
+     "key": "POK-41876",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker-registration-api - Phase 3"
+    },
+    {
+     "key": "POK-41877",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker-registration-api - Phase 4"
+    },
+    {
+     "key": "POK-41878",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker-partnerservices - phase 0 to 2"
+    },
+    {
+     "key": "POK-41879",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker-partnerservices - phase 3"
+    },
+    {
+     "key": "POK-41880",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - poker-partnerservices - phase 4"
+    },
+    {
+     "key": "POK-41899",
+     "type": "Story",
+     "summary": "Staging MongoDB Setup for hhproc and hhcache (BerkeleyDB → MongoDB Migration) - Initial Analysis"
+    },
+    {
+     "key": "POK-41911",
+     "type": "Bug",
+     "summary": "On clicking Operations link tab, page is getting 500 error in poker real admin in Staging"
+    },
+    {
+     "key": "POK-41913",
+     "type": "Story",
+     "summary": ".COM Q2 JDK -PokerDiamondIgnite - Dublin E7 staging deployment and testing"
+    },
+    {
+     "key": "POK-42336",
+     "type": "Bug",
+     "summary": "Unable to Select and Upload Custom Avatar on Mac Client"
+    },
+    {
+     "key": "POK-42379",
+     "type": "Bug",
+     "summary": "Unable to Upload Custom Avatar on Windows – Error Displayed While Saving Player Image"
+    },
+    {
+     "key": "POK-42400",
+     "type": "Bug",
+     "summary": "Unable to see throw and rabbit animations in new login session and only shown when criteria of no. of raked hands played to increase diamond balance is met"
+    },
+    {
+     "key": "POK-42534",
+     "type": "Bug",
+     "summary": "P$ balance updations are happening only at the login"
+    },
+    {
+     "key": "POK-42538",
+     "type": "Bug",
+     "summary": "Tournament lobby updates are not displayed for MTCTs during game play and for completed MTCTs"
+    },
+    {
+     "key": "POK-42547",
+     "type": "Bug",
+     "summary": "Player logged out and tried to re-login to pp.com client and the active player is not immediately taken to the game table of an running MTCT"
+    },
+    {
+     "key": "POK-42648",
+     "type": "Bug",
+     "summary": "STT rematch for \"2\" seater and replay for \"6 \" seater are not working once game play is completed on STT"
+    },
+    {
+     "key": "POK-42808",
+     "type": "Bug",
+     "summary": "HH replayer is not working verified on Cash/FF and Tournaments"
+    },
+    {
+     "key": "POK-42809",
+     "type": "Bug",
+     "summary": "My balance page is not loading in mobiles"
+    },
+    {
+     "key": "POK-42823",
+     "type": "Bug",
+     "summary": "Player logged into PPNJ client and took seat on cash game table 'In play' balance is not getting updated in client MAT area on UDCLL setup"
+    },
+    {
+     "key": "POK-42853",
+     "type": "Bug",
+     "summary": "Login page is not loading in both Staging and UDCLL"
+    },
+    {
+     "key": "POK-42942",
+     "type": "Story",
+     "summary": ".COM Q2 JDK - PokerClubManager - Phase 2"
+    },
+    {
+     "key": "POK-43061",
+     "type": "Story",
+     "summary": "Staging MongoDB Setup for hhproc and hhcache (BerkeleyDB → MongoDB Migration)"
+    },
+    {
+     "key": "POK-43120",
+     "type": "Bug",
+     "summary": "Unable to take seat on Cash games and not able to register to Tournaments from Android devices for pp.nj"
+    },
+    {
+     "key": "POK-43121",
+     "type": "Bug",
+     "summary": "MAT area player account balance's in not updated when player take seat on cash game and register's to tournaments"
+    },
+    {
+     "key": "POK-43141",
+     "type": "Bug",
+     "summary": "When the \"Show Diamond\" toggle is OFF, diamond usage deducts from the DB but the UI balance is not refreshed which can be seen when toggle is made on again"
+    },
+    {
+     "key": "POK-43145",
+     "type": "Bug",
+     "summary": "Diamond Balance is getting increased for STTs and MTCTs"
+    },
+    {
+     "key": "POK-43150",
+     "type": "Bug",
+     "summary": "Hand Histories are not shown in the poker lobby of the client"
+    },
+    {
+     "key": "POK-43167",
+     "type": "Bug",
+     "summary": "Player notes not displayed on HH-replayer"
+    },
+    {
+     "key": "POK-43253",
+     "type": "Bug",
+     "summary": "Fix bots-phope Dev setup - Spring classpath wildcard and Terracotta connectivity issues"
+    },
+    {
+     "key": "POK-43270",
+     "type": "Story",
+     "summary": "Staging MongoDB for hhproc and hhcache Migration(BerkeleyDB → MongoDB)"
+    },
+    {
+     "key": "POK-43352",
+     "type": "Bug",
+     "summary": "Player logged into PP.com client and took seat on cash game table 'In play' balance is not getting updated in client MAT area on Staging E7 setup"
+    },
+    {
+     "key": "POK-43358",
+     "type": "Bug",
+     "summary": "Hand History Replayer Does Not Open from the Hand History Page"
+    },
+    {
+     "key": "POK-43434",
+     "type": "Bug",
+     "summary": "Replayer Not Loading on Android and iOS Mobile Devices in UDCLL"
+    },
+    {
+     "key": "POK-43512",
+     "type": "Bug",
+     "summary": "Tournaments Not Displayed in the Tournaments Lobby"
+    },
+    {
+     "key": "POK-43513",
+     "type": "Bug",
+     "summary": "Player Transaction is showing twice in 'Transaction History' page for every transaction done"
+    },
+    {
+     "key": "POK-43514",
+     "type": "Bug",
+     "summary": "Poker Hand History Details Not Displayed in the Back Office"
+    },
+    {
+     "key": "POK-43564",
+     "type": "Story",
+     "summary": "ipoker Q2 JDK deployments - poker_mygame_service"
+    },
+    {
+     "key": "POK-43716",
+     "type": "Story",
+     "summary": "JDK - Avatar Server"
+    },
+    {
+     "key": "POK-43724",
+     "type": "Story",
+     "summary": "Verify PAM Articles Workflow Sanity – JDK 8 Upgrade on PAMService (E7/UDCLL)"
+    },
+    {
+     "key": "POK-43726",
+     "type": "Story",
+     "summary": "Dev Testing - Staging MongoDB for hhproc and hhcache Migration(BerkeleyDB → MongoDB)"
+    }
+   ]
+  },
+  {
+   "key": "POK-42069",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PUS — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "16-Jul-26",
+   "children": [
+    {
+     "key": "POK-42151",
+     "type": "Story",
+     "summary": "[E7] Deployment — PUS — Phase 4"
+    },
+    {
+     "key": "POK-42152",
+     "type": "Story",
+     "summary": "[E7] Testing — PUS — Phase 4"
+    },
+    {
+     "key": "POK-42153",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PUS — Phase 4"
+    },
+    {
+     "key": "POK-42154",
+     "type": "Story",
+     "summary": "[QA8] Testing — PUS — Phase 4"
+    },
+    {
+     "key": "POK-42155",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PUS — Phase 4"
+    },
+    {
+     "key": "POK-42156",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PUS — Phase 4"
+    },
+    {
+     "key": "POK-43844",
+     "type": "Bug",
+     "summary": "Getting experiencing technical problem error while trying to register SNG/Spins and MTCT in coral brand in staging"
+    },
+    {
+     "key": "POK-43849",
+     "type": "Bug",
+     "summary": "In Coral brand , in-play balance is not updating after player take seat and leave FF games in staging"
+    },
+    {
+     "key": "POK-43851",
+     "type": "Bug",
+     "summary": "In my tickets not able to see the Ticket awarded as payout from tournament in client lobby for .com brands in staging"
+    },
+    {
+     "key": "POK-43852",
+     "type": "Bug",
+     "summary": "Created tournaments are not displaying in client lobby in staging for all.com brands"
+    },
+    {
+     "key": "POK-43853",
+     "type": "Bug",
+     "summary": "In ppcom brand observing each transaction is displaying twice in transaction history in staging"
+    },
+    {
+     "key": "POK-43913",
+     "type": "Bug",
+     "summary": "High Value GPP mails are not getting triggered for the MTCTs."
+    }
+   ]
+  },
+  {
+   "key": "POK-41939",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — HRS — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-41944",
+     "type": "Story",
+     "summary": "[E7] Deployment — HRS — Phase 4"
+    },
+    {
+     "key": "POK-41945",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — HRS — Phase 4"
+    },
+    {
+     "key": "POK-41946",
+     "type": "Story",
+     "summary": "[QA8] Deployment — HRS — Phase 4"
+    },
+    {
+     "key": "POK-41947",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — HRS — Phase 4"
+    },
+    {
+     "key": "POK-41948",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — HRS — Phase 4"
+    },
+    {
+     "key": "POK-41960",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — HRS — Phase 4"
+    },
+    {
+     "key": "POK-43718",
+     "type": "Bug",
+     "summary": "In pp.fr label - Player’s opted-in time limit is not displayed on the Portal page."
+    },
+    {
+     "key": "POK-43719",
+     "type": "Bug",
+     "summary": "In pp.fr label - The Welcome  Bonus amount is not added after the first deposit."
+    },
+    {
+     "key": "POK-43910",
+     "type": "Bug",
+     "summary": "In Bwines - Unable to take seat in cash games and session limits page is not displaying in Cash table"
+    }
+   ]
+  },
+  {
+   "key": "POK-42065",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PCL — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42127",
+     "type": "Story",
+     "summary": "[E7] Deployment — PCL — Phase 4"
+    },
+    {
+     "key": "POK-42128",
+     "type": "Story",
+     "summary": "[E7] Testing — PCL — Phase 4"
+    },
+    {
+     "key": "POK-42129",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PCL — Phase 4"
+    },
+    {
+     "key": "POK-42130",
+     "type": "Story",
+     "summary": "[QA8] Testing — PCL — Phase 4"
+    },
+    {
+     "key": "POK-42131",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PCL — Phase 4"
+    },
+    {
+     "key": "POK-42132",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PCL — Phase 4"
+    },
+    {
+     "key": "POK-43932",
+     "type": "Bug",
+     "summary": "Tournaments are moving to crash pause after loading tables from BO in staging"
+    }
+   ]
+  },
+  {
+   "key": "POK-42078",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — CSP — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42205",
+     "type": "Story",
+     "summary": "[E7] Deployment — CSP — Phase 4"
+    },
+    {
+     "key": "POK-42206",
+     "type": "Story",
+     "summary": "[QA8] Deployment — CSP — Phase 4"
+    },
+    {
+     "key": "POK-42207",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — CSP — Phase 4"
+    },
+    {
+     "key": "POK-42208",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — CSP — Phase 4"
+    },
+    {
+     "key": "POK-42209",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — CSP — Phase 4"
+    },
+    {
+     "key": "POK-42210",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — CSP — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42077",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — BPH — Go-Live 03 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42199",
+     "type": "Story",
+     "summary": "[QA8] Deployment — BPH — Phase 4"
+    },
+    {
+     "key": "POK-42200",
+     "type": "Story",
+     "summary": "[E7] Deployment — BPH — Phase 4"
+    },
+    {
+     "key": "POK-42201",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — BPH — Phase 4"
+    },
+    {
+     "key": "POK-42202",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — BPH — Phase 4"
+    },
+    {
+     "key": "POK-42203",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — BPH — Phase 4"
+    },
+    {
+     "key": "POK-42204",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — BPH — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42076",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — BDS — Go-Live 20 Jul 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42193",
+     "type": "Story",
+     "summary": "[E7] Deployment — BDS — Phase 4"
+    },
+    {
+     "key": "POK-42194",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — BDS — Phase 4"
+    },
+    {
+     "key": "POK-42195",
+     "type": "Story",
+     "summary": "[QA8] Deployment — BDS — Phase 4"
+    },
+    {
+     "key": "POK-42196",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — BDS — Phase 4"
+    },
+    {
+     "key": "POK-42197",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — BDS — Phase 4"
+    },
+    {
+     "key": "POK-42198",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — BDS — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42075",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PHP — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42187",
+     "type": "Story",
+     "summary": "[E7] Deployment — PHP — Phase 4"
+    },
+    {
+     "key": "POK-42188",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PHP — Phase 4"
+    },
+    {
+     "key": "POK-42189",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PHP — Phase 4"
+    },
+    {
+     "key": "POK-42190",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PHP — Phase 4"
+    },
+    {
+     "key": "POK-42191",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PHP — Phase 4"
+    },
+    {
+     "key": "POK-42192",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PHP — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42074",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PHH — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42181",
+     "type": "Story",
+     "summary": "[E7] Deployment — PHH — Phase 4"
+    },
+    {
+     "key": "POK-42182",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PHH — Phase 4"
+    },
+    {
+     "key": "POK-42183",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PHH — Phase 4"
+    },
+    {
+     "key": "POK-42184",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PHH — Phase 4"
+    },
+    {
+     "key": "POK-42185",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PHH — Phase 4"
+    },
+    {
+     "key": "POK-42186",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PHH — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42073",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — AVW — Go-Live 27 Jul 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42175",
+     "type": "Story",
+     "summary": "[E7] Deployment — AVW — Phase 4"
+    },
+    {
+     "key": "POK-42176",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — AVW — Phase 4"
+    },
+    {
+     "key": "POK-42177",
+     "type": "Story",
+     "summary": "[QA8] Deployment — AVW — Phase 4"
+    },
+    {
+     "key": "POK-42178",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — AVW — Phase 4"
+    },
+    {
+     "key": "POK-42179",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — AVW — Phase 4"
+    },
+    {
+     "key": "POK-42180",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — AVW — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42071",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PCM — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42163",
+     "type": "Story",
+     "summary": "[E7] Deployment — PCM — Phase 4"
+    },
+    {
+     "key": "POK-42164",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PCM — Phase 4"
+    },
+    {
+     "key": "POK-42165",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PCM — Phase 4"
+    },
+    {
+     "key": "POK-42166",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PCM — Phase 4"
+    },
+    {
+     "key": "POK-42167",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PCM — Phase 4"
+    },
+    {
+     "key": "POK-42168",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PCM — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42070",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PHA — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42157",
+     "type": "Story",
+     "summary": "[E7] Deployment — PHA — Phase 4"
+    },
+    {
+     "key": "POK-42158",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PHA — Phase 4"
+    },
+    {
+     "key": "POK-42159",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PHA — Phase 4"
+    },
+    {
+     "key": "POK-42160",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PHA — Phase 4"
+    },
+    {
+     "key": "POK-42161",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PHA — Phase 4"
+    },
+    {
+     "key": "POK-42162",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PHA — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42068",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PDS — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42145",
+     "type": "Story",
+     "summary": "[E7] Deployment — PDS — Phase 4"
+    },
+    {
+     "key": "POK-42146",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PDS — Phase 4"
+    },
+    {
+     "key": "POK-42147",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PDS — Phase 4"
+    },
+    {
+     "key": "POK-42148",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PDS — Phase 4"
+    },
+    {
+     "key": "POK-42149",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PDS — Phase 4"
+    },
+    {
+     "key": "POK-42150",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PDS — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42067",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — LBS — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42139",
+     "type": "Story",
+     "summary": "[E7] Deployment — LBS — Phase 4"
+    },
+    {
+     "key": "POK-42140",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — LBS — Phase 4"
+    },
+    {
+     "key": "POK-42141",
+     "type": "Story",
+     "summary": "[QA8] Deployment — LBS — Phase 4"
+    },
+    {
+     "key": "POK-42142",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — LBS — Phase 4"
+    },
+    {
+     "key": "POK-42143",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — LBS — Phase 4"
+    },
+    {
+     "key": "POK-42144",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — LBS — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42066",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — HRC — Go-Live 13 Jul 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42133",
+     "type": "Story",
+     "summary": "[E7] Deployment — HRC — Phase 4"
+    },
+    {
+     "key": "POK-42134",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — HRC — Phase 4"
+    },
+    {
+     "key": "POK-42135",
+     "type": "Story",
+     "summary": "[QA8] Deployment — HRC — Phase 4"
+    },
+    {
+     "key": "POK-42136",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — HRC — Phase 4"
+    },
+    {
+     "key": "POK-42137",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — HRC — Phase 4"
+    },
+    {
+     "key": "POK-42138",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — HRC — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42064",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PMC — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42121",
+     "type": "Story",
+     "summary": "[E7] Deployment — PMC — Phase 4"
+    },
+    {
+     "key": "POK-42122",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PMC — Phase 4"
+    },
+    {
+     "key": "POK-42123",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PMC — Phase 4"
+    },
+    {
+     "key": "POK-42124",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PMC — Phase 4"
+    },
+    {
+     "key": "POK-42125",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PMC — Phase 4"
+    },
+    {
+     "key": "POK-42126",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PMC — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42063",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PGC — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42115",
+     "type": "Story",
+     "summary": "[E7] Deployment — PGC — Phase 4"
+    },
+    {
+     "key": "POK-42116",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PGC — Phase 4"
+    },
+    {
+     "key": "POK-42117",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PGC — Phase 4"
+    },
+    {
+     "key": "POK-42118",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PGC — Phase 4"
+    },
+    {
+     "key": "POK-42119",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PGC — Phase 4"
+    },
+    {
+     "key": "POK-42120",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PGC — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42062",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PGS — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42109",
+     "type": "Story",
+     "summary": "[E7] Deployment — PGS — Phase 4"
+    },
+    {
+     "key": "POK-42110",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PGS — Phase 4"
+    },
+    {
+     "key": "POK-42111",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PGS — Phase 4"
+    },
+    {
+     "key": "POK-42112",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PGS — Phase 4"
+    },
+    {
+     "key": "POK-42113",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PGS — Phase 4"
+    },
+    {
+     "key": "POK-42114",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PGS — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42061",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PJM — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42103",
+     "type": "Story",
+     "summary": "[E7] Deployment — PJM — Phase 4"
+    },
+    {
+     "key": "POK-42104",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PJM — Phase 4"
+    },
+    {
+     "key": "POK-42105",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PJM — Phase 4"
+    },
+    {
+     "key": "POK-42106",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PJM — Phase 4"
+    },
+    {
+     "key": "POK-42107",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PJM — Phase 4"
+    },
+    {
+     "key": "POK-42108",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PJM — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42060",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PJD — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42097",
+     "type": "Story",
+     "summary": "[E7] Deployment — PJD — Phase 4"
+    },
+    {
+     "key": "POK-42098",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PJD — Phase 4"
+    },
+    {
+     "key": "POK-42099",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PJD — Phase 4"
+    },
+    {
+     "key": "POK-42100",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PJD — Phase 4"
+    },
+    {
+     "key": "POK-42101",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PJD — Phase 4"
+    },
+    {
+     "key": "POK-42102",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PJD — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42059",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PJP — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42091",
+     "type": "Story",
+     "summary": "[E7] Deployment — PJP — Phase 4"
+    },
+    {
+     "key": "POK-42092",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PJP — Phase 4"
+    },
+    {
+     "key": "POK-42093",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PJP — Phase 4"
+    },
+    {
+     "key": "POK-42094",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PJP — Phase 4"
+    },
+    {
+     "key": "POK-42095",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PJP — Phase 4"
+    },
+    {
+     "key": "POK-42096",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PJP — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42058",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — NCS — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42085",
+     "type": "Story",
+     "summary": "[E7] Deployment — NCS — Phase 4"
+    },
+    {
+     "key": "POK-42086",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — NCS — Phase 4"
+    },
+    {
+     "key": "POK-42087",
+     "type": "Story",
+     "summary": "[QA8] Deployment — NCS — Phase 4"
+    },
+    {
+     "key": "POK-42088",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — NCS — Phase 4"
+    },
+    {
+     "key": "POK-42089",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — NCS — Phase 4"
+    },
+    {
+     "key": "POK-42090",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — NCS — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42057",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — GCS — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42079",
+     "type": "Story",
+     "summary": "[E7] Deployment — GCS — Phase 4"
+    },
+    {
+     "key": "POK-42080",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — GCS — Phase 4"
+    },
+    {
+     "key": "POK-42081",
+     "type": "Story",
+     "summary": "[QA8] Deployment — GCS — Phase 4"
+    },
+    {
+     "key": "POK-42082",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — GCS — Phase 4"
+    },
+    {
+     "key": "POK-42083",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — GCS — Phase 4"
+    },
+    {
+     "key": "POK-42084",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — GCS — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41959",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PPI — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42051",
+     "type": "Story",
+     "summary": "[E7] Deployment — PPI — Phase 4"
+    },
+    {
+     "key": "POK-42052",
+     "type": "Story",
+     "summary": "[E7] Dev and QA Testing-ipoker spain, fransh and italy — PPI — Phase 4"
+    },
+    {
+     "key": "POK-42053",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PPI — Phase 4"
+    },
+    {
+     "key": "POK-42054",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PPI — Phase 4"
+    },
+    {
+     "key": "POK-42055",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PPI — Phase 4"
+    },
+    {
+     "key": "POK-42056",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PPI — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41958",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — BAS — Go-Live 02 Jul 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42045",
+     "type": "Story",
+     "summary": "[E7] Deployment — BAS — Phase 4"
+    },
+    {
+     "key": "POK-42046",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — BAS — Phase 4"
+    },
+    {
+     "key": "POK-42047",
+     "type": "Story",
+     "summary": "[QA8] Deployment — BAS — Phase 4"
+    },
+    {
+     "key": "POK-42048",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — BAS — Phase 4"
+    },
+    {
+     "key": "POK-42049",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — BAS — Phase 4"
+    },
+    {
+     "key": "POK-42050",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — BAS — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41957",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — BAD — Go-Live 02 Jul 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42039",
+     "type": "Story",
+     "summary": "[E7] Deployment — BAD — Phase 4"
+    },
+    {
+     "key": "POK-42040",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — BAD — Phase 4"
+    },
+    {
+     "key": "POK-42041",
+     "type": "Story",
+     "summary": "[QA8] Deployment — BAD — Phase 4"
+    },
+    {
+     "key": "POK-42042",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — BAD — Phase 4"
+    },
+    {
+     "key": "POK-42043",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — BAD — Phase 4"
+    },
+    {
+     "key": "POK-42044",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — BAD — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41956",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — EPH — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42033",
+     "type": "Story",
+     "summary": "[E7] Deployment — EPH — Phase 4"
+    },
+    {
+     "key": "POK-42034",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — EPH — Phase 4"
+    },
+    {
+     "key": "POK-42035",
+     "type": "Story",
+     "summary": "[QA8] Deployment — EPH — Phase 4"
+    },
+    {
+     "key": "POK-42036",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — EPH — Phase 4"
+    },
+    {
+     "key": "POK-42037",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — EPH — Phase 4"
+    },
+    {
+     "key": "POK-42038",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — EPH — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41955",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — EPD — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42027",
+     "type": "Story",
+     "summary": "[E7] Deployment — EPD — Phase 4"
+    },
+    {
+     "key": "POK-42028",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — EPD — Phase 4"
+    },
+    {
+     "key": "POK-42029",
+     "type": "Story",
+     "summary": "[QA8] Deployment — EPD — Phase 4"
+    },
+    {
+     "key": "POK-42030",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — EPD — Phase 4"
+    },
+    {
+     "key": "POK-42031",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — EPD — Phase 4"
+    },
+    {
+     "key": "POK-42032",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — EPD — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41954",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — EPI — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42021",
+     "type": "Story",
+     "summary": "[E7] Deployment — EPI — Phase 4"
+    },
+    {
+     "key": "POK-42022",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — EPI — Phase 4"
+    },
+    {
+     "key": "POK-42023",
+     "type": "Story",
+     "summary": "[QA8] Deployment — EPI — Phase 4"
+    },
+    {
+     "key": "POK-42024",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — EPI — Phase 4"
+    },
+    {
+     "key": "POK-42025",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — EPI — Phase 4"
+    },
+    {
+     "key": "POK-42026",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — EPI — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41953",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — EPR — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42015",
+     "type": "Story",
+     "summary": "[E7] Deployment — EPR — Phase 4"
+    },
+    {
+     "key": "POK-42016",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — EPR — Phase 4"
+    },
+    {
+     "key": "POK-42017",
+     "type": "Story",
+     "summary": "[QA8] Deployment — EPR — Phase 4"
+    },
+    {
+     "key": "POK-42018",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — EPR — Phase 4"
+    },
+    {
+     "key": "POK-42019",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — EPR — Phase 4"
+    },
+    {
+     "key": "POK-42020",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — EPR — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41952",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — EPS — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42009",
+     "type": "Story",
+     "summary": "[E7] Deployment — EPS — Phase 4"
+    },
+    {
+     "key": "POK-42010",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — EPS — Phase 4"
+    },
+    {
+     "key": "POK-42011",
+     "type": "Story",
+     "summary": "[QA8] Deployment — EPS — Phase 4"
+    },
+    {
+     "key": "POK-42012",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — EPS — Phase 4"
+    },
+    {
+     "key": "POK-42013",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — EPS — Phase 4"
+    },
+    {
+     "key": "POK-42014",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — EPS — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41950",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — AVS — Go-Live 06 Jul 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-41997",
+     "type": "Story",
+     "summary": "[E7] Deployment — AVS — Phase 4"
+    },
+    {
+     "key": "POK-41998",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — AVS — Phase 4"
+    },
+    {
+     "key": "POK-41999",
+     "type": "Story",
+     "summary": "[QA8] Deployment — AVS — Phase 4"
+    },
+    {
+     "key": "POK-42000",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — AVS — Phase 4"
+    },
+    {
+     "key": "POK-42001",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — AVS — Phase 4"
+    },
+    {
+     "key": "POK-42002",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — AVS — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41943",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — HHA — Go-Live 23 Jun 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-41985",
+     "type": "Story",
+     "summary": "[E7] Deployment — HHA — Phase 4"
+    },
+    {
+     "key": "POK-41986",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — HHA — Phase 4"
+    },
+    {
+     "key": "POK-41987",
+     "type": "Story",
+     "summary": "[QA8] Deployment — HHA — Phase 4"
+    },
+    {
+     "key": "POK-41988",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — HHA — Phase 4"
+    },
+    {
+     "key": "POK-41989",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — HHA — Phase 4"
+    },
+    {
+     "key": "POK-41990",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — HHA — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41940",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PHW — Go-Live 03 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-41967",
+     "type": "Story",
+     "summary": "[E7] Deployment — PHW — Phase 4"
+    },
+    {
+     "key": "POK-41968",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PHW — Phase 4"
+    },
+    {
+     "key": "POK-41969",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PHW — Phase 4"
+    },
+    {
+     "key": "POK-41970",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PHW — Phase 4"
+    },
+    {
+     "key": "POK-41971",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PHW — Phase 4"
+    },
+    {
+     "key": "POK-41972",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PHW — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41938",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PWF — Go-Live 19 Aug 2026",
+   "epicSp": "-",
+   "target": "27-Aug-26",
+   "children": [
+    {
+     "key": "POK-41961",
+     "type": "Story",
+     "summary": "[E7] Deployment — PWF — Phase 4"
+    },
+    {
+     "key": "POK-41962",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PWF — Phase 4"
+    },
+    {
+     "key": "POK-41963",
+     "type": "Story",
+     "summary": "[E7] Testing — PWF — Phase 4"
+    },
+    {
+     "key": "POK-41964",
+     "type": "Story",
+     "summary": "[QA8] Testing — PWF — Phase 4"
+    },
+    {
+     "key": "POK-41965",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PWF — Phase 4"
+    },
+    {
+     "key": "POK-41966",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PWF — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41931",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PDI — Go-Live 27 Aug 2026",
+   "epicSp": "-",
+   "target": "27-Aug-26",
+   "children": [
+    {
+     "key": "POK-41932",
+     "type": "Story",
+     "summary": "[E7] Deployment — PDI — Phase 4"
+    },
+    {
+     "key": "POK-41933",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PDI — Phase 4"
+    },
+    {
+     "key": "POK-41934",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PDI — Phase 4"
+    },
+    {
+     "key": "POK-41935",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PDI — Phase 4"
+    },
+    {
+     "key": "POK-41936",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PDI — Phase 4"
+    },
+    {
+     "key": "POK-41937",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PDI — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-42334",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — BPH — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42335",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — BPH — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42332",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — BDS — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42333",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — BDS — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42330",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — AVW — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42331",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — AVW — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42328",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — HRC — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42329",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — HRC — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42326",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — CSP — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42327",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — CSP — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42324",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — PHP — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42325",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — PHP — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42322",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — PHH — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42323",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — PHH — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42320",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — RNG — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42321",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — RNG — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42318",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — PCM — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42319",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — PCM — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42316",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — PHA — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42317",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — PHA — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42314",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — PUS — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42315",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — PUS — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42312",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — PDS — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42313",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — PDS — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42310",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — LBS — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42311",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — LBS — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42308",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — PCL — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42309",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — PCL — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42306",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — PMC — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42307",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — PMC — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42304",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — PGC — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42305",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — PGC — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42302",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — PGS — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42303",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — PGS — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42300",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — PJM — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42301",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — PJM — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42298",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — PJD — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42299",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — PJD — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42296",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — PJP — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42297",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — PJP — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42294",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — NCS — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42295",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — NCS — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42292",
+   "summary": "[Poker] JDK Upgrade — Phase 3 — GCS — Performance Validation",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42293",
+     "type": "Story",
+     "summary": "[Validation] Performance & Regression — GCS — Phase 3"
+    }
+   ]
+  },
+  {
+   "key": "POK-42290",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — BPH — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42291",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — BPH — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42288",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — BDS — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42289",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — BDS — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42286",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — AVW — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42287",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — AVW — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42284",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — HRC — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42285",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — HRC — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42282",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — CSP — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42283",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — CSP — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42280",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — PHP — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42281",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — PHP — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42278",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — PHH — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42279",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — PHH — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42276",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — RNG — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42277",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — RNG — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42274",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — PCM — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42275",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — PCM — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42272",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — PHA — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42273",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — PHA — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42270",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — PUS — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42271",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — PUS — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42268",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — PDS — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42269",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — PDS — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42266",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — LBS — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42267",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — LBS — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42264",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — PCL — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42265",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — PCL — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42262",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — PMC — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42263",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — PMC — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42260",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — PGC — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42261",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — PGC — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42257",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — PGS — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42258",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — PGS — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42255",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — PJM — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42256",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — PJM — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42253",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — PJD — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42254",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — PJD — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42251",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — PJP — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42252",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — PJP — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42249",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — NCS — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42250",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — NCS — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-42247",
+   "summary": "[Poker] JDK Upgrade — Phase 2 — GCS — Integration Testing",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42248",
+     "type": "Story",
+     "summary": "[Integration] Dev Environment Testing — GCS — Phase 2"
+    }
+   ]
+  },
+  {
+   "key": "POK-39358",
+   "summary": "(Q2) JDK Upgrade - Poker Services",
+   "epicSp": "-",
+   "target": "28-May-26",
+   "children": [
+    {
+     "key": "POK-39359",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - PokerHHAdmin"
+    },
+    {
+     "key": "POK-39361",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - Modular_Services.cs_proxy"
+    },
+    {
+     "key": "POK-39362",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - HistoricalHH"
+    },
+    {
+     "key": "POK-39364",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - GamingUtilityService"
+    },
+    {
+     "key": "POK-39365",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - Poker Feeds"
+    },
+    {
+     "key": "POK-39366",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - Modular_Services.premium_proxy"
+    },
+    {
+     "key": "POK-39367",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation(SASW) - PWFS"
+    },
+    {
+     "key": "POK-39368",
+     "type": "Story",
+     "summary": "Q2 JDK17 - single codebase consolidation - Poker_JMSProxy"
+    },
+    {
+     "key": "POK-39369",
+     "type": "Story",
+     "summary": "Q2 JDK17 - single codebase consolidation - Poker_Jboss_Default"
+    },
+    {
+     "key": "POK-39370",
+     "type": "Story",
+     "summary": "Q2 JDK17 - single codebase consolidation - Poker MTCT Jboss"
+    },
+    {
+     "key": "POK-39372",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - Poker.Bots_pHope"
+    },
+    {
+     "key": "POK-39373",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - Bots_Play"
+    },
+    {
+     "key": "POK-39374",
+     "type": "Story",
+     "summary": "Q2 - JDK17 - Single codebase consolidation - EProtectorService"
+    },
+    {
+     "key": "POK-39376",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - EProtectorRuleService"
+    },
+    {
+     "key": "POK-39377",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - IGNITE_EPROTECTOR_SERVICE"
+    },
+    {
+     "key": "POK-39378",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - EProtectorDashboardService"
+    },
+    {
+     "key": "POK-39379",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - EProtectorHandHistory"
+    },
+    {
+     "key": "POK-39381",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - BotsAdminDynamic"
+    },
+    {
+     "key": "POK-39382",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - BotsAdminStatic"
+    },
+    {
+     "key": "POK-39383",
+     "type": "Story",
+     "summary": "delete"
+    },
+    {
+     "key": "POK-39384",
+     "type": "Story",
+     "summary": "delete"
+    },
+    {
+     "key": "POK-39385",
+     "type": "Story",
+     "summary": "delete"
+    },
+    {
+     "key": "POK-39386",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - Poker GS"
+    },
+    {
+     "key": "POK-39387",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - Poker MTCT Controller"
+    },
+    {
+     "key": "POK-39388",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - poker_hhcacheservice"
+    },
+    {
+     "key": "POK-39389",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - PokerLobbyService"
+    },
+    {
+     "key": "POK-39390",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - Poker_HHProcessing_Agent"
+    },
+    {
+     "key": "POK-39391",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - Poker Data Service"
+    },
+    {
+     "key": "POK-39392",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - Poker.Bots_Detection"
+    },
+    {
+     "key": "POK-39393",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation(SASW) - Connection Service"
+    },
+    {
+     "key": "POK-39394",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation(SASW) - Connection ServiceNG"
+    },
+    {
+     "key": "POK-39395",
+     "type": "Story",
+     "summary": "Q2 EProtector Services - JDK 17 - single codebase consolidation for .COM and US"
+    },
+    {
+     "key": "POK-39396",
+     "type": "Story",
+     "summary": "Q2 BOT services - JDK 17 - single codebase consolidation for .COM and US"
+    },
+    {
+     "key": "POK-39397",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation(SASW) -PokerUtilityService"
+    },
+    {
+     "key": "POK-39398",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation(SASW) - PokerAdmin"
+    },
+    {
+     "key": "POK-39399",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation(SASW) -Poker BackOffice"
+    },
+    {
+     "key": "POK-39400",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation(SASW) -Poker Diamond Balance"
+    },
+    {
+     "key": "POK-39401",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation(SASW) -HHReplayer"
+    },
+    {
+     "key": "POK-39402",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation(SASW) -Pokercrmlayer and PokerClubGameservice"
+    },
+    {
+     "key": "POK-39403",
+     "type": "Story",
+     "summary": "Q2 JDK17 - Single codebase consolidation - Poker GSCT"
+    },
+    {
+     "key": "POK-39404",
+     "type": "Story",
+     "summary": "Q2 JDK17 Single code base pre merge poker testing on staging E7"
+    },
+    {
+     "key": "POK-40658",
+     "type": "Story",
+     "summary": "Test- Dummy"
+    }
+   ]
+  },
+  {
+   "key": "POK-35689",
+   "summary": "Poker JDK 17 and OL9 Upgrade",
+   "epicSp": "-",
+   "target": "27-Jun-26",
+   "children": [
+    {
+     "key": "POK-35690",
+     "type": "Bug",
+     "summary": "Poker Services are down due to TC Issue"
+    },
+    {
+     "key": "POK-35717",
+     "type": "Bug",
+     "summary": "Poker Game ActiveMQ is down"
+    },
+    {
+     "key": "POK-35897",
+     "type": "Bug",
+     "summary": "Not able to register new user for pp.com in QA3 set up"
+    },
+    {
+     "key": "POK-35940",
+     "type": "Story",
+     "summary": "Placeholder for JDK17 Support"
+    },
+    {
+     "key": "POK-36087",
+     "type": "Story",
+     "summary": "Update remaining services for JDK Upgrade"
+    },
+    {
+     "key": "POK-36088",
+     "type": "Story",
+     "summary": "Merge Code and Release for JDK Upgrade"
+    },
+    {
+     "key": "POK-36301",
+     "type": "Story",
+     "summary": "JDK upgrade testing"
+    },
+    {
+     "key": "POK-36524",
+     "type": "Story",
+     "summary": "JDK dependency - CEXP-4051 - Alternative API invocation required for Avatar Service API's invoked by spring remoting jar -"
+    },
+    {
+     "key": "POK-36621",
+     "type": "Story",
+     "summary": "JDK17 DB diff merge between Master and SASW Branch"
+    },
+    {
+     "key": "POK-36681",
+     "type": "Story",
+     "summary": "JDK - Progress monitoring"
+    },
+    {
+     "key": "POK-36701",
+     "type": "Story",
+     "summary": "Eprotector services - JDK17 upgrade"
+    },
+    {
+     "key": "POK-36787",
+     "type": "Story",
+     "summary": "JDK 17 upgrade - Set stability"
+    },
+    {
+     "key": "POK-36796",
+     "type": "Story",
+     "summary": "Eprotector - JDK17 upgrade"
+    },
+    {
+     "key": "POK-36825",
+     "type": "Story",
+     "summary": "JDK17 upgrade - Build script changes for Poker Modules"
+    },
+    {
+     "key": "POK-36826",
+     "type": "Story",
+     "summary": "JDK17 upgrade - Build script changes for dependent Modules from Poker"
+    },
+    {
+     "key": "POK-36827",
+     "type": "Story",
+     "summary": "JDK17 upgrade - Startup Script changes for Poker services"
+    },
+    {
+     "key": "POK-36828",
+     "type": "Story",
+     "summary": "JDK17 upgrade - CI config changes"
+    },
+    {
+     "key": "POK-36884",
+     "type": "Story",
+     "summary": "JDK 17 Upgrade Eprotector - Build script changes"
+    },
+    {
+     "key": "POK-36885",
+     "type": "Story",
+     "summary": "JDK 17 Upgrade Eprotector - Deploy ready changes"
+    },
+    {
+     "key": "POK-36886",
+     "type": "Story",
+     "summary": "JDK 17 Upgrade Eprotector - Start up script changes"
+    },
+    {
+     "key": "POK-36887",
+     "type": "Story",
+     "summary": "JDK 17 Upgrade Eprotector - Runtime issue fixes"
+    },
+    {
+     "key": "POK-37070",
+     "type": "Story",
+     "summary": "JDK upgrade - Eprotector CI Changes"
+    },
+    {
+     "key": "POK-37071",
+     "type": "Story",
+     "summary": "JDK upgrade -  Eprotector Runtime issues"
+    },
+    {
+     "key": "POK-37159",
+     "type": "Story",
+     "summary": "JDK -  Services startup and Sanity"
+    },
+    {
+     "key": "POK-37830",
+     "type": "Story",
+     "summary": "Poker Test cases for JDK 17"
+    },
+    {
+     "key": "POK-38041",
+     "type": "Story",
+     "summary": "Kakfa changes for eprotector - JDK"
+    },
+    {
+     "key": "POK-38064",
+     "type": "Story",
+     "summary": "JDK Testing - FF and Cash Games"
+    },
+    {
+     "key": "POK-38079",
+     "type": "Story",
+     "summary": "JDK 17 - client set up support"
+    },
+    {
+     "key": "POK-38091",
+     "type": "Story",
+     "summary": "Package changes for Eprotector - JDK 17"
+    },
+    {
+     "key": "POK-38147",
+     "type": "Story",
+     "summary": "JDK17 DB diff merge between Master and SASW Branch - Functions"
+    },
+    {
+     "key": "POK-38172",
+     "type": "Story",
+     "summary": "JDK Testing - FF and Cash Games"
+    },
+    {
+     "key": "POK-38585",
+     "type": "Story",
+     "summary": "Kafka and AMQ configurations"
+    },
+    {
+     "key": "POK-38790",
+     "type": "Story",
+     "summary": "placeholder Goutham Vithal  21.01.26"
+    }
+   ]
+  },
+  {
+   "key": "POK-41941",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PDB — Go-Live 11 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-41973",
+     "type": "Story",
+     "summary": "[E7] Deployment — PDB — Phase 4"
+    },
+    {
+     "key": "POK-41974",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PDB — Phase 4"
+    },
+    {
+     "key": "POK-41975",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PDB — Phase 4"
+    },
+    {
+     "key": "POK-41976",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PDB — Phase 4"
+    },
+    {
+     "key": "POK-41977",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PDB — Phase 4"
+    },
+    {
+     "key": "POK-41978",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PDB — Phase 4"
+    },
+    {
+     "key": "POK-43555",
+     "type": "Bug",
+     "summary": "Diamond Balance is not getting increased after meeting raked hands criteria"
+    },
+    {
+     "key": "POK-43591",
+     "type": "Bug",
+     "summary": "QA81 logins are down and it is blocking the testing"
+    }
+   ]
+  },
+  {
+   "key": "POK-41949",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PFE — Go-Live 01 Jul 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-41991",
+     "type": "Story",
+     "summary": "[E7] Deployment — PFE — Phase 4"
+    },
+    {
+     "key": "POK-41992",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PFE — Phase 4"
+    },
+    {
+     "key": "POK-41993",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PFE — Phase 4"
+    },
+    {
+     "key": "POK-41994",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PFE — Phase 4"
+    },
+    {
+     "key": "POK-41995",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PFE — Phase 4"
+    },
+    {
+     "key": "POK-41996",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PFE — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41942",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — PGA — Go-Live 5 Aug 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-41979",
+     "type": "Story",
+     "summary": "[E7] Deployment — PGA — Phase 4"
+    },
+    {
+     "key": "POK-41980",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — PGA — Phase 4"
+    },
+    {
+     "key": "POK-41981",
+     "type": "Story",
+     "summary": "[QA8] Deployment — PGA — Phase 4"
+    },
+    {
+     "key": "POK-41982",
+     "type": "Story",
+     "summary": "[QA8] Dev Testing — PGA — Phase 4"
+    },
+    {
+     "key": "POK-41983",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — PGA — Phase 4"
+    },
+    {
+     "key": "POK-41984",
+     "type": "Story",
+     "summary": "[US DC] Production Deployment — PGA — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-41951",
+   "summary": "[Poker] JDK Upgrade — Phase 0 to 4 — GUS — Go-Live 15 Jun 2026",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-42003",
+     "type": "Story",
+     "summary": "[E7] Deployment — GUS — Phase 4"
+    },
+    {
+     "key": "POK-42004",
+     "type": "Story",
+     "summary": "[E7] Dev Testing — GUS — Phase 4"
+    },
+    {
+     "key": "POK-42007",
+     "type": "Story",
+     "summary": "[Dublin DC] Production Deployment — GUS — Phase 4"
+    }
+   ]
+  },
+  {
+   "key": "POK-35012",
+   "summary": "Merge Master Changes to SASW [As part of JDK upgrade]",
+   "epicSp": "-",
+   "target": "-",
+   "children": [
+    {
+     "key": "POK-35622",
+     "type": "Story",
+     "summary": "Merge Master Changes to SASW - RFR"
+    },
+    {
+     "key": "POK-38094",
+     "type": "Story",
+     "summary": "HandHistory single branch consolidation - JDK 17"
+    }
+   ]
+  }
+ ]
+}

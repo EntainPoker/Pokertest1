@@ -1,0 +1,32 @@
+key|status|assignee|sp|summary
+POK-43981|Open|Bharani Kumar Adusumilli|2|iOS Coral Mobile lobby 1.5 - QA Validation post release
+POK-43968|Ready for Rollout|Gayathri Devi Nuggu|1|Remove Micro Series Promo Tab - VC
+POK-39784|On Hold|Goutham Pogaku|1|INC2377155 - P16 - Moderate - Singe Player Issue: Player experiencing poker cash game freeze
+POK-40962|New|Goutham Pogaku|1|INC2402944 - P16 - Moderate - Tourney Pause Issue: Mystery Bounty Tournament Game Play Error
+POK-41359|New|Goutham Pogaku|1|INC2421455 - P4 - Tournament check user pp_JordzQc
+POK-43283|In Progress|Goutham Pogaku|3|Poker Hand Replayer for Optibet - issue
+POK-43665|In Progress|Goutham Pogaku|1|cash game tables are not displaying in lobby in staging in ppontario and ppcom brands
+POK-43979|Open|Goutham Pogaku|2|.COM Q2 JDK - PWFS - US Deployment and Testing ( US only Revert changes / Bug fix)
+POK-43984|Open|Goutham Pogaku|1|INC2318759 - Cash Game Issue: Real Name Cash Game Tables 200 NL Missing (Server)
+POK-43684|On Hold|Naupada Kishan Patnaik|2|QA2 Setup stability - Connection Service
+POK-43961|Open|Naupada Kishan Patnaik|1|INC2465646 - Partypoker.com users unable to view tournaments in their accounts
+POK-43971|In Progress|Naupada Kishan Patnaik|3|INC2470013 - not able to use P$ for the registration - error
+POK-43980|Open|Naupada Kishan Patnaik|3|QA2 Setup stability - Generic services
+POK-43986|Open|Naupada Kishan Patnaik|1|Ontario DWS Deployment support
+POK-43678|Testing in Progress|Pandhiri Bharath|5|Ladbrokes lobby 1.5 QA Testing
+POK-43842|Testing in Progress|Pandhiri Bharath|2|PPCOM client is crashing when kept at casino game lobby and doing any background activity by going to home and coming back to application from recent apps
+POK-43654|Testing in Progress|Saikrishna Muthoju|2|[Mac] QA — Verify All Brand Targets Produce Universal Binaries - .COM
+POK-43657|Open|Saikrishna Muthoju|3|[Mac] QA — End-to-End Gameplay Smoke Test on Apple Silicon - .COM
+POK-38097|Open|Sampath Kumar Koninti|3|Single Player Sit Out Issue: Players software unable to return after sitting out - INC2277161
+POK-43964|In Progress|Sampath Kumar Koninti|3|VC - Update Partypoker tour tab configs - Remove London , Glasgow , and ADD Castellon - October 2026 Cork - November 2026 Murcia - November 2026 London - December 2026
+POK-43983|In Progress|Simhadri Madhavi|5|Ladbrokes Poker lobby 1,5 AN
+POK-41427|Closed|Vithal Mavuluri|2|.COM Q2 JDK - Connection Service - Phase 4
+POK-41432|Closed|Vithal Mavuluri|2|.COM Q2 JDK - ConnectionServiceNG - Phase 4
+POK-41474|Closed|Vithal Mavuluri|2|.COM Q2 JDK - Poker_Jboss_Default - Phase 1+2
+POK-41475|Closed|Vithal Mavuluri|2|.COM Q2 JDK - Poker_Jboss_Default - Phase 3
+POK-41479|Closed|Vithal Mavuluri|2|.COM Q2 JDK - Poker_JMSProxy - Phase 1+2
+POK-41480|Closed|Vithal Mavuluri|2|.COM Q2 JDK - Poker_JMSProxy - Phase 3
+POK-41525|In Progress|Vithal Mavuluri|2|.COM Q2 JDK - Common Modules: Phase 4
+POK-41545|Closed|Vithal Mavuluri|3|.COM Q2 JDK - PokerUtilityService - Dublin Deployment and Testing
+POK-41546|Open|Vithal Mavuluri||.COM Q2 JDK - PokerUtilityService - US Deployment and Testing
+POK-41879|Closed|Vithal Mavuluri|2|.COM Q2 JDK - poker-partnerservices - phase 3

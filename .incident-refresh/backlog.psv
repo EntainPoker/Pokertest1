@@ -1,0 +1,95 @@
+key|status|assignee|team|sp|created|summary
+POK-44240|New|Naupada Kishan Patnaik|POK>.com Poker||2026-08-26|INC2470013 - P4 - not able to use P$ for the registration - error
+POK-44178|New|Unassigned|||2026-08-25|INC2476200 - P4 - UN:cl_jwkingdom unable to log into their Poker Client
+POK-44169|New|Unassigned|||2026-08-25|INC2465099 - P4 - Promotions not Visible to Stakeholders on bwin.de
+POK-44168|New|Unassigned|||2026-08-24|INC2475474 - P4 - The share bet button pops up error message when selected
+POK-44020|New|Unassigned|||2026-08-21|INC2473645 - P4 - Customer br_dellinho7 not able to login on poker client - bwin.gr
+POK-44018|New|Unassigned|||2026-08-21|INC2473542 - P4 - Android Users Stuck At the Borgata Splash Screen On The Casino Tab (Borgata Poker-NJ)
+POK-43978|New|Unassigned|||2026-08-19|INC2471498 - P4 - bz_IlltAketIt / Bwin.com / Tournament queries
+POK-43935|New|Unassigned|||2026-08-18|INC2466429 - P4 - oy_tgibbins chat block issues
+POK-43925|New|Unassigned|||2026-08-17|INC2470259 - P4 - Watch out | Poker items appearing in Promo Hub
+POK-43906|New|Unassigned|||2026-08-16|INC2469672 - P4 - 422161509 - frozen table
+POK-43848|New|Unassigned|||2026-08-13|INC2467254 - P4 - sbgreece CUSTOMER_ACCOUNT_TRAN XML Validation Failure - Missing Payment Provider Fields
+POK-43743|New|Unassigned|||2026-08-11|INC2466181 - P4 - iPoker/Portal: Partypoker.fr / fr_Mr.Liu / Technical issue - "Session not validated" error {IN1341529}
+POK-43737|New|Rajendra Prasad Kathera|||2026-08-11|INC2465652 - P4 - PEG Alerts - PEG-ALERT::R0018::ALERT ::POKER REAL : Issues in Tourns for Synchronized Break. Gibops please check lobby::MTCTS::call PEGAPPS::15
+POK-43736|New|Unassigned|||2026-08-10|INC2465626 - P4 - Observed drop in overall poker hands
+POK-43735|New|Goutham Pogaku|||2026-08-10|INC2457293 - P4 - Issue: ol_iaPH61CkEA reported that accounts that have been marked with a flag and notes lose the notes and flag
+POK-43907|New|Unassigned|POK>iPoker|2|2026-08-10|INC2465449 - P4 - Issue with Teaser Images on Ladbrokes Poker Site
+POK-43674|New|Rajendra Prasad Kathera|||2026-08-04|INC2461558 - P4 - TECH ISSUE: Stuck FF tables after outage
+POK-43664|New|Goutham Pogaku|||2026-08-04|INC2460480 - P4 - Poker hand histories are missing
+POK-43561|New|Unassigned|||2026-07-28|INC2456734 - P4 - iPoker/Portal: Session issues in iPoker / fr_Voodoomamajujuu {IN1342349}
+POK-43442|New|Rajendra Prasad Kathera|||2026-07-26|INC2455287 - P4 - Single customer issue: Cards not dealt in poker
+POK-43702|New|Banisetty Avinash|||2026-07-24|INC2386870 - P4 - Single player issue br_Luckyme_069288
+POK-43359|New|Unassigned|||2026-07-23|INC2453591 - P4 - SSO misconfiguration
+POK-43258|New|Simhadri Madhavi|||2026-07-21|INC2451783 - P4 - VAPT Findings - Ladbrokes Poker Mobile Application (com.ladbrokes.poker.dev) - 1 Critical, 3 High, 5 Medium
+POK-43257|New|Simhadri Madhavi|||2026-07-21|INC2451782 - P4 - VAPT Findings - Ladbrokes Poker Mobile Application (com.ladbrokes.poker.dev) - 1 Critical, 3 High, 5 Medium
+POK-43173|New|Ramesh Sriramula|||2026-07-16|INC2448957 - P4 - iPoker/Portal: pe_peVTdh050893 cannot login on the Poker App
+POK-43168|New|Goutham Pogaku|||2026-07-15|INC2448313 - P4 - MTCT 421448826 Prize Structure Failure
+POK-43156|New|Shiva Krishna Reddy Kamireddy|||2026-07-14|INC2427616 - P4 - FR Poker Regulation messages not being processed - Kafka TimeoutException on francereportingevents topic
+POK-43122|New|Goutham Pogaku|||2026-07-10|INC2443872 - P4 - Player ov_EsbPlF8fVe suspended in 2021, but still accessed gameplay
+POK-43091|New|Shaik Rajiya|||2026-07-09|INC2444249 - P4 - Poker Software Vulnerability Concern/Bot Usage Claim
+POK-43057|New|Shaik Rajiya|||2026-07-09|INC2443901 - P4 - T_MTCT_TRANSACTION_LOG Records with Zero F_FXRATE_SNAPSHOT_ID
+POK-42917|New|Banisetty Avinash|||2026-07-08|INC2442729 - P4 - Casino Tab Does Not Function on NJ BetMGM Poker App (iOS)
+POK-42856|New|Mahesh Eerla|||2026-07-07|INC2442300 - P4 - iPoker/Portal: Google poker feed issue
+POK-42812|New|Mahesh Eerla|||2026-07-06|INC2441426 - P4 - iPoker/Portal: We have received multiple complaints from players who have been unable to download their HH from My Game
+POK-42807|New|Shiva Krishna Reddy Kamireddy|||2026-07-05|INC2440955 - P4 - iPoker/Portal: [0001][POBILAN] Bonus avant négatifs - For France Safe reports The ANJ has identified several hundred POBILAN events containing negative amounts
+POK-42806|New|Abhishek Bhaskaran|||2026-07-05|INC2440924 - P4 - US-PPNJ no poker hands
+POK-42412|New|Mohammad Shaidhoom|||2026-07-01|INC2438190 - P4 - Users Facing Issue Logging into BetMGM ON Poker - Logs User into Sports
+POK-42403|New|Mahesh Eerla|||2026-07-01|INC2437045 - P4 - iPoker/Portal: POKER ISSUE: VIP player pp_Guibonini2 unable to download Hand History
+POK-42401|New|Ashish Beerelli|||2026-06-30|INC2436710 - P4 - Party cases issue
+POK-42259|New|Anurag Gusain|||2026-06-28|INC2435279 - P4 - SINGLE PLAYER ISSUE: pd_Miles334 unable to play on poker software on Mac
+POK-41923|New|Simhadri Madhavi|POK>.com Poker||2026-06-26|INC2433820 - P4 - Single player issue: сr_2010384 unable to log in due to unable to log into the poker application
+POK-41656|On Hold|Srujana Ganga|||2026-06-16|INC2427095 - P4 - Player pp_Timppppp can't see Party Cases
+POK-41618|New|Devi Abhigna Amarraju|POK>US Poker||2026-06-15|INC2424791 - P4 - US Single Player App crash IOS- MI Poker App Player Disconnects
+POK-41365|New|Ramesh Sriramula|POK>iPoker||2026-06-08|INC2421956 - P4 - iPoker/Portal: Apple Pay Mobile Issue – Deposit CTA not opening cashier on Partypoker App
+POK-41359|New|Goutham Pogaku|POK>.com Poker|1|2026-06-08|INC2421455 - P4 - Tournament check user pp_JordzQc
+POK-41355|New|Routhu Ramulu|POK>US Poker||2026-06-05|INC2420442 - P4 - Balance Incorrectly Displayed in the Poker App
+POK-41344|In Assessment|Ravi Shankar Chiruvolu|POK>US Poker|2|2026-06-04|INC2419002 - P4 - US Monthly Report Issue: Betmgm Poker Shared Liquidity Monthly Aggregations Report
+POK-41775|On Hold|Kandukuri Manjusha|||2026-06-04|INC2418972 - P4 - Observed overall drop in P1 and P5 cluster
+POK-41324|New|Ramesh Sriramula|POK>iPoker||2026-06-03|INC2417938 - P4 - iPoker/Portal: Catchpoint Blank Page Issue-BlankPage_poker.casinoladbrokes.be_poker.clb.be
+POK-41317|New|Ramesh Sriramula|POK>iPoker||2026-06-02|INC2418290 - P4 - iPoker/Portal: Single Player Geo location Issue(iPoker Portal): Player is unable to log into the Poker Client due to a Geo Block message
+POK-41243|New|Unassigned|||2026-05-28|INC2414689 - P4 - SINGLE PLAYER ISSUE: sg_Mrsweets92 unable to log in on Windows poker client
+POK-41167|New|Naupada Kishan Patnaik|POK>.com Poker||2026-05-23|INC2411310 - P4 - Single Player Client Issue: cr_107362 - Unable to register for poker tournaments
+POK-41164|On Hold|Deepali Joshi|CYBER>Vulnerability Management||2026-05-22|INC2410393 - P4 - Vulnerability Integration: Disabled SSL Pinning code for Ladbrokes Poker IOS application penetration
+POK-41036|New|Devi Abhigna Amarraju|POK>US Poker||2026-05-19|INC2408415 - P4 - Single Player Cards Issue: Player Shown An Incorrect Turn and River Card Before It Was Dealt
+POK-40995|New|Ramesh Sriramula|POK>iPoker||2026-05-17|INC2406650 - P4 - Single Player Login issue: User pp_Gomium cannot login from his PC
+POK-40968|New|Naupada Kishan Patnaik|POK>.com Poker||2026-05-13|INC2402960 - P120 - Low - Single Player Client Popup Issue: Re-Enter tournament pop-up is not working
+POK-40966|New|Goutham Pogaku|POK>.com Poker||2026-05-12|INC2403118 - P16 - Moderate - Transaction Investigation Request: Mystery Transaction on oe_XqapJ4DxcU
+POK-40962|New|Goutham Pogaku|POK>.com Poker|1|2026-05-12|INC2402944 - P16 - Moderate - Tourney Pause Issue: Mystery Bounty Tournament Game Play Error
+POK-40927|New|Simhadri Madhavi|POK>.com Poker||2026-05-11|INC2375771 - P16 - Moderate - Single Player Issue: Player ov_xHwOsEcSbI can't register for any tournament from his phone
+POK-40906|On Hold|Naupada Kishan Patnaik|POK>.com Poker||2026-05-10|INC2401416 - P4 - Single Player Geolocation Issue: oe_SJHFZUHUlZ IP issue
+POK-40889|New|Ramesh Sriramula|POK>iPoker||2026-05-07|INC2398992 - P4 - iPoker/Portal: Promotions Display Issue: User is not able to see the pick a boxes received from a player activity promotion
+POK-40777|New|Ashish Beerelli|||2026-05-01|INC2395303 - P16 - Moderate - BetMGM ON Player Activity PAT Not Rewarding
+POK-40737|New|Banisetty Avinash|POK>US Poker||2026-04-27|INC2392251 - P16 - Moderate - US Android Pop up Issue: BetMGM PA Poker Displays User With Blank Popup Intermittently
+POK-40736|New|Banisetty Avinash|POK>US Poker||2026-04-27|INC2392253 - P16 - Moderate - T$ Display Issue: T$ Amount in Poker Lobby Does Not Update After Registering for a Valid Poker Table
+POK-40704|New|Ramesh Sriramula|POK>.com Poker||2026-04-27|INC2392140 - P4 - iPoker/Portal: Poker Page Loading Issue- Poker pages not loading when navigating in Greek labels
+POK-40380|New|Unassigned|||2026-04-23|INC2388740 - P16 - Moderate - Bwin.fr players are unable to login via desktop client
+POK-40192|New|Nikolay Vasilev Spasov|||2026-04-19|INC2386192 - P4 - PartyPoker.com Tournament 420090454 Cancelled but settled
+POK-40188|New|Shaik Rajiya|POK>US Poker||2026-04-17|INC2385105 - P16 - Moderate - US Balance Display Issue: Unexpected PlayMoney BalanceType Causing Timeouts in Digital Wallet Service
+POK-40171|New|Ramesh Sriramula|POK>.com Poker||2026-04-17|INC2384928 - P4 - iPoker/Portal: Vulnerability Issue: XSS leads to 1-cick ATO
+POK-39815|On Hold|Naupada Kishan Patnaik|POK>.com Poker|5|2026-04-09|INC2379299 - P5 - Multiple Player Client Issue: Technical issue in cash poker table
+POK-39788|On Hold|Vithal Mavuluri|POK>.com Poker||2026-04-07|INC2377760 - P120 - Low - Backoffice Issue: Poker NCO Tournament Package Not Reflecting in Back Office or Jarvis
+POK-39784|On Hold|Goutham Pogaku|POK>.com Poker|1|2026-04-06|INC2377155 - P16 - Moderate - Singe Player Issue: Player experiencing poker cash game freeze
+POK-39467|New|Ramesh Sriramula|||2026-03-23|INC2367668 - P4 - iPoker/Portal: Vulnerability Integration- Misconfigured Content Security Policy header
+POK-39466|New|Ramesh Sriramula|||2026-03-23|INC2367657 - P4 - iPoker/Portal: Vulnerability Integration- Server Banner grabbing
+POK-39462|New|Ramesh Sriramula|||2026-03-23|INC2367619 - P4 - iPoker/Portal: Vulnerability Integration- Error page disclosed the stack trace information
+POK-39406|New|Unassigned|||2026-03-17|INC2363448 - P16 - Moderate - Bpremium.de ry_Benni88888 is unable to use winnings from Poker in slots after 24 hours
+POK-39357|New|Kanakaraju Ravinuthala|||2026-03-16|INC2360272 - P16 - Moderate - Non Player Impacting: Incorrect data in financial breakdown reports
+POK-39352|New|Ramesh Sriramula|POK>.com Poker||2026-03-13|INC2360831 - P4 - iPoker/Portal: Database Issue: Non production and production environment share the same database
+POK-39301|New|Shaik Rajiya|POK>US Poker||2026-03-09|INC2357696 - P120 - Low - US Eprotector Issue: US eProtector The 'Association alerts' Page Does Not Display Cleared Alerts When The 'Show Cleared' Box Is Ticked
+POK-39299|New|Ramesh Sriramula|POK>.com Poker||2026-03-09|INC2287160 - P4 - iPoker/Portal: Country Block Error: www.partypoker.com
+POK-39292|New|Vithal Mavuluri|POK>.com Poker|2|2026-03-06|INC2355368 - P120 - Low - Rake Discrepancy Issue: Discrepancy in Total Bet and Total Win Amounts for cash and FF for Ontario Games
+POK-39295|On Hold|Ramesh Sriramula|POK>.com Poker||2026-03-05|INC2354541 - P4 - iPoker/Portal: Non Player Impacting: Feed issue
+POK-39170|Fix Applied|Mahesh Eerla|POK>iPoker|3|2026-02-23|INC2344391 - P4 - iPoker/Portal: My Game Issue: Players are unable to download their hand histories on my game
+POK-39044|New|Upender Sangam|POK>iPoker||2026-02-09|INC2333349 - P4 - iPoker/Portal: Leaderboards Display Issue: Optibet.lv leaderboard cannot be seen on the website
+POK-39008|New|Ramesh Sriramula|POK>.com Poker||2026-02-04|INC2328920 - P4 - iPoker/Portal: Responsible Gaming link Issue: Responsible Gaming Link Directing to Broken Page/ PP.COM
+POK-38931|New|Abhishek Bhaskaran|POK>iPoker||2026-01-29|INC2237129 - P4 - iPoker Location Issue (Server)- be_befS54753959 - IP Missmatch
+POK-38890|On Hold|Banisetty Avinash|POK>US Poker||2026-01-23|INC2304956 - P16 - Moderate - PA Reality Check Issue: User Is Displayed With A Delayed Second Reality Check After Backgrounding The App During Their First Reality Check
+POK-38879|New|Vithal Mavuluri|POK>.com Poker||2026-01-22|INC2217154 - P120 - Low - INTPR2025PT: SSL Version  3 Protocol Detection
+POK-38876|New|Naupada Kishan Patnaik|POK>.com Poker||2026-01-22|INC2243941 - P120 - Low - Tournament Wrong payout : MTCT Instance ID 416751319
+POK-38875|New|Naupada Kishan Patnaik|POK>.com Poker||2026-01-22|INC2243131 - P16 - Moderate - Non Player Impacting: TID 415535233 paused after late reg
+POK-38866|New|Sampath Kumar Koninti|POK>.com Poker||2026-01-22|INC2185335 - P120 - Low - SECURITY INCIDENT: VC poker client uses weak encryption
+POK-38864|New|Upender Sangam|POK>iPoker|1|2026-01-22|INC2251607 - P5 - iPoker/Portal: Tease Carousel Issue: bwin.it AND Gioco Digitale Teaser carousel Issue
+POK-38857|On Hold|Patel Sravya|POK>US Poker|2|2026-01-22|[High Priority] Sitting out Issue (Server): Showing "Sitting Out" But Still Playing In Hand - INC2319696
+POK-38856|New|Vithal Mavuluri|POK>.com Poker||2026-01-22|INC2316979 - P16 - Moderate - PEG Alerts - PEG-ALERT::R0018::ALERT ::POKER REAL (Server) : Issues in Tourns for Synchronized Break. Gibops please check lobby::MTCTS::call PEGAPPS::15
+POK-38853|New|Naupada Kishan Patnaik|POK>.com Poker||2026-01-22|INC2304477 - P16 - Moderate - Loss Limit Issue (Server): pd_Hoodedroar unable to register for poker tournaments/tables due to loss limit issue

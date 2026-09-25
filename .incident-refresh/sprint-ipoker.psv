@@ -1,0 +1,103 @@
+key|status|assignee|sp|summary
+POK-41948|Open|Abhishek Bhaskaran|2|[Dublin DC] Production Deployment — HRS — Phase 4
+POK-41960|Open|Abhishek Bhaskaran|2|[US DC] Production Deployment — HRS — Phase 4
+POK-42019|Open|Abhishek Bhaskaran|2|[Dublin DC] Production Deployment — EPR — Phase 4
+POK-42020|Open|Abhishek Bhaskaran|2|[US DC] Production Deployment — EPR — Phase 4
+POK-42037|Open|Abhishek Bhaskaran|2|[Dublin DC] Production Deployment — EPH — Phase 4
+POK-43976|In Progress|Abhishek Bhaskaran|3|Retry Scenarios Implementation
+POK-43854|In Progress|Gannu Vamshi Krishna Reddy|2|[QA4] Deposits are not working for Card payment method in sb.gr and Bwin.gr label
+POK-41520|In Progress|James Byrne|0|Spike: GetExternalUrl — Requirements Gathering for Casino Side Games Tab
+POK-41692|In Progress|Kavya Bandari|3|Player's poker balance updates automatically after making a deposit on the operator site
+POK-41780|In Progress|Kavya Bandari|5|Migration page for Greek Windows desktop clients
+POK-42190|Open|Kavya Bandari|1|[Dublin DC] Production Deployment — PHP — Phase 4
+POK-42191|Open|Kavya Bandari|2|[E7] Dev Testing — PHP — Phase 4
+POK-38561|Ready for Rollout|Lakshmi Devi Addepalli||Environment status update- Staging Logins
+POK-38562|Ready for Rollout|Lakshmi Devi Addepalli||Environment status update- Audit QA4 Logins
+POK-38563|Ready for Rollout|Lakshmi Devi Addepalli||Environment status update- Production
+POK-40077|Testing in Progress|Lakshmi Devi Addepalli|2|Player receives partial refund when tournament is cancelled mid-play
+POK-43101|Open|Lakshmi Devi Addepalli||Greece - SBGR - VC - UI - Sub-Test Execution for POK-40077
+POK-43425|Open|Lakshmi Devi Addepalli||Greece - SBGR - VC - UI - Sub-Test Execution for POK-42407
+POK-43483|Open|Lakshmi Devi Addepalli||Greece - SBGR - VC - UI - Sub-Test Execution for POK-39908
+POK-43495|Blocked|Lakshmi Devi Addepalli||Greece - SBGR - VC - UI - Sub-Test Execution for POK-39923
+POK-43556|In Progress|Lakshmi Devi Addepalli|1|QA4 - Leave table description is displaying for cash game rebuy reversal amount (partial rebuy case)
+POK-43567|Ready for review|Lakshmi Devi Addepalli|1|QA4 – Incorrect Description Displayed for Tournament Refund Transaction in Transaction History
+POK-43643|Blocked|Lakshmi Devi Addepalli||Greece - SBGR - VC - UI - Sub-Test Execution for POK-41692
+POK-43982|Testing in Progress|Lakshmi Devi Addepalli|2|New French Decree addition for French brands
+POK-44226|Blocked|Lakshmi Devi Addepalli||Greece - SBGR - VC - UI - Sub-Test Execution for POK-44182
+POK-39170|Fix Applied|Mahesh Eerla|3|INC2344391 - P4 - iPoker/Portal: My Game Issue: Players are unable to download their hand histories on my game
+POK-43690|In Progress|Mahesh Eerla|5|Recover missing hand history data for July 1, 2026 (~3.5M records)
+POK-43938|In Progress|Mahesh Eerla|3|Checkmarx analysis and integration for poker portal
+POK-43910|Open|Prajmi Maddu||In Bwines - Unable to take seat in cash games and session limits page is not displaying in Cash table
+POK-43102|Open|Praneet Kumar Kuna||Greece - VBGR - MAC - UI - Sub-Test Execution for POK-40077
+POK-43426|Open|Praneet Kumar Kuna||Greece - VBGR - MAC - UI - Sub-Test Execution for POK-42407
+POK-43484|Open|Praneet Kumar Kuna||Greece - VBGR - MAC - UI - Sub-Test Execution for POK-39908
+POK-43496|Blocked|Praneet Kumar Kuna||Greece - VBGR - MAC - UI - Sub-Test Execution for POK-39923
+POK-43644|Blocked|Praneet Kumar Kuna||Greece - VBGR - MAC - UI - Sub-Test Execution for POK-41692
+POK-44182|Blocked|Praneet Kumar Kuna|3|Sanity testing for Greece labels in Test/ Staging setup
+POK-44227|Blocked|Praneet Kumar Kuna||Greece - VBGR - MAC - UI - Sub-Test Execution for POK-44182
+POK-43974|In Progress|Prateeti Kumar|3|Greece SAFE Reporting — end-to-end slice: PUS method calls iPokerLink report API and returns data
+POK-42930|Blocked|Preeti Saini|3|UI Automation - Enable GitLab CI Execution for Windows Platform
+POK-43701|In Progress|Preeti Saini|3|Enable DB, transaction history endpoint, and Kafka validation in API E2E test framework
+POK-43967|Open|Preeti Saini|5|Add API Automated test coverage for the identified blocked stories
+POK-41693|Open|Ramesh Sriramula|3|Player's poker balance updates automatically after making a withdrawal on the operator site
+POK-41900|Blocked|Ramesh Sriramula|1|QA4 - Vistabet - VC - Login window - Remember Email functionality is not working
+POK-43624|Open|Ramesh Sriramula|1|PROFILE_CATEGORY_CHANGE self-exclusion logout not enforced (NoClassDefFoundError in ProfileUpdateListener)
+POK-43937|In Progress|Ramesh Sriramula|1|AWS deployment for poker-api preview setup for all US labels
+POK-43999|In Progress|Ramesh Sriramula|1|E7 - buyins and registrations are not working in staging setup for greece labels.
+POK-40401|In Progress|Shiva Krishna Reddy Kamireddy|3|ipoker Q2 JDK - IGNITE_EPROTECTOR_SERVICE
+POK-42010|Open|Shiva Krishna Reddy Kamireddy|1|[E7] Dev Testing — EPS — Phase 4
+POK-42013|Open|Shiva Krishna Reddy Kamireddy|2|[Dublin DC] Production Deployment — EPS — Phase 4
+POK-42014|Open|Shiva Krishna Reddy Kamireddy|2|[US DC] Production Deployment — EPS — Phase 4
+POK-42056|Open|Shiva Krishna Reddy Kamireddy|2|[US DC] Production Deployment — PPI — Phase 4
+POK-43140|Open|Shiva Krishna Reddy Kamireddy|1|QA4- Custom params data is not populating in wallet request or response for credit cases
+POK-43357|Open|Shiva Krishna Reddy Kamireddy|1|QA4 set up - Player is not unregistered from future tournaments if account is frozen or changed to any invalid category
+POK-43718|Open|Shiva Krishna Reddy Kamireddy||In pp.fr label - Player's opted-in time limit is not displayed on the Portal page.
+POK-43719|Open|Shiva Krishna Reddy Kamireddy||In pp.fr label - The Welcome Bonus amount is not added after the first deposit.
+POK-43959|In Progress|Shiva Krishna Reddy Kamireddy|5|QA4 Stabilization for Audit & Certification Readiness (Bwin/GD IT)
+POK-43962|In Progress|Shiva Krishna Reddy Kamireddy|8|Implement New Regulatory Reporting Data Points- PACG
+POK-39908|On Hold|Sirtaj Kang|3|Player logs out while a chip purchase is still processing
+POK-39923|Open|Sirtaj Kang|3|Player activates self-exclusion and is immediately logged out
+POK-41139|In Progress|Sirtaj Kang||Operational flags, observability, and documentation
+POK-43997|In Progress|Sirtaj Kang|3|Production provisioning request package — platform asks routed via Gaming SRE
+POK-44000|Testing in Progress|Sushmitha Meda|3|Weekly Single Domain Sanity Testing – Poker (All Labels)
+POK-44001|In Progress|Sushmitha Meda|5|Poker E2E: Introduce TimeoutConfig, eliminate waitForTimeout synchronization, and fix locale-dependent locators
+POK-42052|On Hold|Tejaswi Vankadara|2|[E7] Dev and QA Testing-ipoker spain, fransh and italy — PPI — Phase 4
+POK-43103|Open|Tejaswi Vankadara||Greece - VBGR - IOS - UI - Sub-Test Execution for POK-40077
+POK-43104|Open|Tejaswi Vankadara||Greece - BWINGR - AN - UI - Sub-Test Execution for POK-40077
+POK-43427|Open|Tejaswi Vankadara||Greece - VBGR - IOS - UI - Sub-Test Execution for POK-42407
+POK-43428|Open|Tejaswi Vankadara||Greece - BWINGR - AN - UI - Sub-Test Execution for POK-42407
+POK-43485|Open|Tejaswi Vankadara||Greece - VBGR - IOS - UI - Sub-Test Execution for POK-39908
+POK-43486|Open|Tejaswi Vankadara||Greece - BWINGR - AN - UI - Sub-Test Execution for POK-39908
+POK-43497|Blocked|Tejaswi Vankadara||Greece - VBGR - IOS - UI - Sub-Test Execution for POK-39923
+POK-43498|Blocked|Tejaswi Vankadara||Greece - BWINGR - AN - UI - Sub-Test Execution for POK-39923
+POK-43645|Blocked|Tejaswi Vankadara||Greece - VBGR - IOS - UI - Sub-Test Execution for POK-41692
+POK-43646|Blocked|Tejaswi Vankadara||Greece - BWINGR - AN - UI - Sub-Test Execution for POK-41692
+POK-43933|On Hold|Tejaswi Vankadara||PPI Testing- Sub-Test Execution for POK-42052
+POK-44228|Blocked|Tejaswi Vankadara||Greece - VBGR - IOS - UI - Sub-Test Execution for POK-44182
+POK-44229|Blocked|Tejaswi Vankadara||Greece - BWINGR - AN - UI - Sub-Test Execution for POK-44182
+POK-42411|In Progress|Upender Sangam|3|Add a carousel for cycling through MTTs on the poker portal page
+POK-39909|Open|Unassigned||Development - Logout with pending transaction
+POK-39910|Open|Unassigned||Code Review - Logout with pending transaction
+POK-39911|Open|Unassigned||Testing - Logout with pending transaction
+POK-39912|Open|Unassigned||Deployment - Logout with pending transaction
+POK-39924|Open|Unassigned||Development - Logout with self-exclusion activation
+POK-39925|Open|Unassigned||Code Review - Logout with self-exclusion activation
+POK-39926|Open|Unassigned||Testing - Logout with self-exclusion activation
+POK-39927|Open|Unassigned||Deployment - Logout with self-exclusion activation
+POK-40085|Open|Unassigned||Development - Partial refund for tournament with partial play
+POK-40088|Open|Unassigned||Code Review - Partial refund for tournament with partial play
+POK-40091|Open|Unassigned||Testing - Partial refund for tournament with partial play
+POK-40094|Open|Unassigned||Deployment - Partial refund for tournament with partial play
+POK-40402|Open|Unassigned||Development - Q2 JDK - IGNITE_EPROTECTOR_SERVICE
+POK-40403|Open|Unassigned||Code Review - Q2 JDK - IGNITE_EPROTECTOR_SERVICE
+POK-40404|Open|Unassigned||Testing - Q2 JDK - IGNITE_EPROTECTOR_SERVICE
+POK-40405|Open|Unassigned||Deployment - Q2 JDK - IGNITE_EPROTECTOR_SERVICE
+POK-41781|Open|Unassigned|5|Migration page for Greek Mac desktop clients
+POK-41782|Open|Unassigned|5|Migration page for Greek mobile clients
+POK-42407|Open|Unassigned|1|Player sees bonus credit in Greek account history
+POK-43907|New|Unassigned|2|INC2465449 - P4 - Issue with Teaser Images on Ladbrokes Poker Site
+POK-42038|Closed|Abhishek Bhaskaran|2|[US DC] Production Deployment — EPH — Phase 4
+POK-42192|Closed|Kavya Bandari|2|[US DC] Production Deployment — PHP — Phase 4
+POK-43689|Closed|Mahesh Eerla|3|Handle Host App Weekly Release Activity – 26.33.0
+POK-43287|Closed|Prateeti Kumar||Sub-Test Execution for POK-40077
+POK-43939|Closed|Ramesh Sriramula|2|bwin.com AWS deployment and support, targeted date 20th August

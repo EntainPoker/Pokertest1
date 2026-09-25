@@ -1,0 +1,12 @@
+key|parent|type|summary
+POK-44379|POK-42073|&mdash;|[E7] JDK is blocking Avatar image upload testing because PWFS is down
+POK-44381|POK-40379|&mdash;|Unable to take seat for FF Games getting chips error and register to any games getting technical error in e7 setup
+COR-93024|POK-40379|&mdash;|Unable to take seat for FF Games getting chips error and register to any games getting technical error in e7 setup
+POK-44387|POK-42071|&mdash;|COM Q2 JDK - PCM Development - Phase 4
+POK-44501|POK-40379|&mdash;|US Q2 JDK - Poker.Bots_Detection - QA Testing
+POK-44804|POK-42071|&mdash;|Create Club, Join Club and Open Club URLs are not loading in Staging
+POK-44850|POK-40379|&mdash;|US Q2 JDK - Poker.EProtector_Core - Phase 4
+POK-43955|POK-40379|&mdash;|COM Q2 JDK - pokerboadmin - Phase 0-2
+POK-43957|POK-40379|&mdash;|.COM Q2 JDK - pokerboadmin - Phase 3
+POK-43958|POK-40379|&mdash;|.COM Q2 JDK - pokerboadmin - Phase 4
+POK-43979|POK-40379|&mdash;|.COM Q2 JDK - PWFS - US Deployment and Testing ( US only Revert changes / Bug fix)

@@ -1,0 +1,94 @@
+key|status|assignee|team|lastUpdated|summary
+POK-44179|Cancelled|Unassigned||2026-08-26|INC2476344 - P4 - Poker tournaments not dissapearing
+POK-43926|Cancelled|Unassigned||2026-08-24|INC2470370 - P4 - Unintended white bar blocks off Transaction History
+POK-44002|Cancelled|Unassigned||2026-08-24|INC2472424 - P4 - pp_Olhapr4trass - Stuck Fast Foward table (Poker)
+POK-44021|Cancelled|Unassigned||2026-08-24|INC2473695 - P4 - BetMGM PA and Borgata PA Poker Applications Have Duplicate RG Limit Pages
+POK-42915|Cancelled|Banisetty Avinash||2026-08-18|INC2442733 - P4 - Detached Bet Bar in Sports Tab in BetMGM Poker Applications
+POK-43928|Cancelled|Unassigned||2026-08-18|INC2470379 - P4 - iOS BetMGM And Borgata Poker Apps Cannot Scroll Full List Of Tournaments And Sit & Go's
+POK-43929|Cancelled|Unassigned||2026-08-18|INC2470411 - P4 - Error Message Displayed After Entering OTP For MFA On BetMGM MI Poker App
+POK-43930|Cancelled|Unassigned||2026-08-18|INC2470428 - P4 - 'More Info' under BetMGM Tournaments Information Tab Leads to "Page Not Found"
+POK-43927|Cancelled|Unassigned||2026-08-18|INC2470376 - P4 - Poker Apps - Cashier Page Opens Behind An Open Casino Game Via Promotions Tab
+POK-43924|Cancelled|Unassigned||2026-08-17|INC2470167 - P3 - Poker Notes to be disappeared on Optibet
+POK-43504|Cancelled|Unassigned||2026-08-12|INC2455385 - P4 - partypoker.com user pp_Oscardakat unable to login on imac
+POK-43837|Cancelled|Unassigned||2026-08-12|INC2351887 - P4 - White Pages Issue: White Pages PA Specific Historical HH Request Page Not Working
+POK-43673|Closed|Rajendra Prasad Kathera|POK>.com Poker|2026-08-11|INC2460557 - P4 - Tournaments settlement issue
+POK-43720|Cancelled|Unassigned||2026-08-11|INC2464540 - P4 - Players Not Receiving One Time Password (2FA ) for Poker Client Or App
+POK-43721|Cancelled|Unassigned||2026-08-10|INC2464906 - P4 - Poker Rewards Store Directs to General Promos, Not Store
+POK-41924|Cancelled|Manish Rawat|GAMP>Lobby experience 3|2026-08-08|INC2316654 - P4 - P1 - LADBROKES - UN:ld_Paulw13099 - Ladbucks Store - ZD#30590170
+POK-43693|Cancelled|Unassigned||2026-08-06|INC2462500 - P4 - BetMGM Rewards Tab Does Not Work in Poker Client
+POK-43692|Cancelled|Rajendra Prasad Kathera||2026-08-06|INC2462201 - P4 - Poker Tournaments Bug
+POK-39482|Closed|Victor Camargos Gomes|POK>US Poker|2026-08-03|INC2368862 - P4 - Mobile Display Issue - Embedded Sports Tab (Formatting is Broken)
+POK-39250|Closed|Goutham Pogaku|POK>.com Poker|2026-08-03|INC2349582 - P120 - Low - Non Player Impacting: Whitepages process list search isn't working
+POK-40767|Closed|Sampath Kumar Koninti|POK>.com Poker|2026-08-03|INC2394278 - P16 - Moderate - Single Player Client issue - bz_Luckyme_4968 unable to download HH logs due to unresponsive MyGame button
+POK-40665|Closed|Unassigned|POK>US Poker|2026-07-31|INC2354912 - P4 - US Client Issue: Incorrect Text Font Color In Sports Drawer
+POK-40191|Cancelled|Naupada Kishan Patnaik|POK>.com Poker|2026-07-31|INC2385957 - P4 - Ladbrokes/Coral Ticket Issue- €10 Poker Ticket Not Credited
+POK-38936|Cancelled|Shankara Ram Mohan Jaganathan|POK>.com Poker|2026-07-30|INC2326441 - P16 - Moderate - Single Player Deposit Issue: pp_EvDawg2003 unable to reopen products in order to deposit and play
+POK-43192|Closed|Naupada Kishan Patnaik|POK>.com Poker|2026-07-30|INC2448039 - P4 - Facing count mismatch issues for Germany for event MultiPlayerMatchResult for both bwin and Ladbrokes license
+POK-39782|Closed|Vithal Mavuluri|POK>.com Poker|2026-07-28|INC2375903 - P16 - Moderate - BO Issue: Tournament Ticket Package Creation Problem
+POK-40331|Cancelled|Banisetty Avinash|POK>US Poker|2026-07-28|INC2325520 - P16 - Moderate - Outdated Mobile Application Issue: Players Are Accessing US Labels Using Outdated Mobile Applications
+POK-40667|Cancelled|Mridul Biswas||2026-07-28|INC2392099 - P120 - Low - Investigation Request- Latvia Poker App accessibility
+POK-39267|Cancelled|K Sivannarayana|POK>US Poker|2026-07-27|INC2351887 - P4 - White Pages Issue: White Pages PA Specific Historical HH Request Page Not Working
+POK-39288|Cancelled|Santosh Kumar Pawar|POK>US Poker|2026-07-27|INC2295199 - P4 - Balance Call Issue: UDC Balance Call Average Time 1 Second - NJ MI
+POK-41748|Cancelled|Pradeep Varma||2026-07-27|INC2394210 - P4 - Cashout Failures for PP_DE – Missing PayPal MID
+POK-41922|Closed|Patel Sravya|POK>US Poker|2026-07-22|INC2433634 - P4 - Poker Software Is Being Flagged As False Positive By Antivirus
+POK-42998|Closed|Rajendra Prasad Kathera||2026-07-21|INC2443769 - P4 - Optibet desktop poker client + Party BackOffice issues.
+POK-41766|Closed|Goutham Pogaku|POK>.com Poker|2026-07-21|INC2429318 - P4 - snowflake table SI_POSTGRESS_T_PROCESS_LIST_DETAILS not refreshed
+POK-40971|Cancelled|Kanakaraju Ravinuthala|POK>.com Poker|2026-07-21|INC2323846 - P4 - Poker DB investigation Request: Poker Domain DBT Test Error
+POK-41357|Cancelled|Akhil Thomas Sam|POK>US Poker|2026-07-15|INC2421024 - P4 - BetMGM MI User Tier Status Tracker is Not Displaying Correctly for the Poker Client
+POK-41045|Cancelled|Vithal Mavuluri|POK>iPoker|2026-07-15|INC2409017 - P4 - iPoker/Portal: EDS campaign Issue: EDS ticket drop issue
+POK-39319|Cancelled|Vishwanath Vishal||2026-07-14|INC2314708 - P4 - Ladbrokes P$ Deduction Issue (Server): ld_worldwidethumper - P$ dropping to P$0 from P$205.33
+POK-40778|Closed|Saikrishna Muthoju|POK>.com Poker|2026-07-07|INC2394436 - P16 - Moderate - Single Player Sit Out Issue: Players software unable to return after sitting out
+POK-41383|Closed|Goutham Pogaku||2026-07-06|INC2422417 - P4 - BO Issue: Approval Queue Not Responding
+POK-41768|Closed|Mohammed Samad||2026-07-04|INC2429357 - P4 - Poker client issue on optibet.ee
+POK-41286|Closed|Shaik Rajiya|POK>US Poker|2026-07-03|INC2417700 - P4 - US P-reports Issue: Error received in US Preports Process List
+POK-38848|Closed|Anurag Gusain|POK>US Poker|2026-07-01|[Urgent Priority] Multiple Player MAC Tahoe Client Issue: MAC Tahoe Client compatibility issue - INC2278664
+POK-39944|Closed|Amit Madivalayya Hiremath|POK>.com Poker|2026-06-30|INC2382876 - P16 - Moderate - Coral Client Teaser Issue: Poker Rotating teaser image misalignment
+POK-39435|Closed|Simhadri Madhavi|POK>.com Poker|2026-06-26|INC2364808 - P4 - Single player IOS Issue - Mobile applicaiton issues
+POK-41356|Closed|Patel Sravya|POK>US Poker|2026-06-24|INC2420431 - P4 - BetMGM PA, BetMGM MI, and Borgata PA Displaying Error Code Instead of Promotions Page on Poker Client
+POK-38873|Closed|Naupada Kishan Patnaik|POK>.com Poker|2026-06-23|INC2308094 - P5 - Game Settlement Issue (Server): Settlement of tournament 415533888
+POK-41258|Closed|Rajendra Prasad Kathera|POK>.com Poker|2026-06-23|INC2290003 - P4 - Stuck Tourney Issue: pp_myllep has unsettled tournament 416251501
+POK-41755|Closed|Sampath Kumar Koninti|POK>.com Poker|2026-06-23|INC2428872 - P4 - Crystalbet Login Issue: Crystalbet Poker app not working
+POK-41001|Closed|Mridul Biswas|POK>.com Poker|2026-06-19|INC2407535 - P4 - Casino Spins drop in overall P1 cluster
+POK-40189|Closed|Naupada Kishan Patnaik|POK>.com Poker|2026-06-19|INC2385290 - P4 - Single Player Issue - ry_Benni88888 stuck winnings in poker wallet
+POK-41360|Closed|Unassigned||2026-06-19|INC2421542 - P4 - Trickett's room email address closure
+POK-40793|Closed|Manish Choudhury|POK>iPoker|2026-06-19|INC2397152 - P4 - iPoker/Portal: Party case issue- PartyPoker.com Player unabel to open PartyCases as link leads to none existing website
+POK-39157|Closed|s.c.jira-snow|POK>iPoker|2026-06-19|INC2343703 - P16 - Moderate - Single Player Android issue: User vb_vbUYP9528848 not able to download mobile poker app
+POK-41528|Closed|Anurag Gusain|POK>iPoker|2026-06-17|INC2423518 - P4 - iPoker Login Issue- Bwin.it user cannot login on Poker App via Mac
+POK-40194|Closed|Sampath Kumar Koninti||2026-06-15|INC2386366 - P4 - Singe Player Client Issue: Unable to open bwin.gr poker app
+POK-38838|Closed|Sampath Kumar Koninti|POK>.com Poker|2026-06-15|INC2231682 - P4 - Functionality Issue (Client): Show Cards Options Remained After Hand Ended - PP.COM (VC)
+POK-38861|Closed|Banisetty Avinash|POK>.com Poker|2026-06-15|INC2239355 - P120 - Low - App Banner Issue (Client): PartyPoker Mobile App
+POK-40652|Closed|Upender Sangam|POK>iPoker|2026-06-12|INC2387594 - P4 - iPoker/Portal: Ladbrokes/Coral Ticket Issue- €10 Poker Ticket Not Credited
+POK-41596|Closed|Ramesh Sriramula|POK>iPoker|2026-06-12|INC2424676 - P4 - Single customer issue: Unable to log into poker app
+POK-38882|Closed|Sampath Kumar Koninti|POK>.com Poker|2026-06-12|INC2219433 - P5 - Single player Poker Club Issue (Client): pp_LBC888 unable to create a poker club from the app via Desktop
+POK-38839|Closed|Prem Kumar Adepu|POK>.com Poker|2026-06-12|INC2264436 - P4 - Single Player Android Issue: cr_1205122 unable to access the application on his mobile device
+POK-38870|Closed|Mridul Biswas|POK>.com Poker|2026-06-11|INC2170944 - P5 - Single Player Hand History Issue- Poker Hand dispute - partypoker.com download lobby
+POK-38852|Closed|Prem Kumar Adepu|POK>.com Poker|2026-06-11|INC2318133 - P4 - Single Player Android Issue: Poker app issue on Xiaomi device
+POK-39296|Closed|Simhadri Madhavi|POK>.com Poker|2026-06-11|INC2356769 - P4 - Single Player IOS Client Issue: oy_JuxterTwist - App freezing during gameplay after recent update
+POK-38871|Closed|Ramesh Sriramula|POK>.com Poker|2026-06-10|INC2215792 - P5 - iPoker/Portal: Blog option Nav Issue: on.partypoker.ca Blog Issue
+POK-41364|Closed|Sampath Kumar Koninti||2026-06-09|INC2417897 - P4 - Crystalbet Login Issue: Crystalbet Poker app not working
+POK-39022|Closed|Naupada Kishan Patnaik|POK>.com Poker|2026-06-09|INC2331921 - P4 - Single Player Tourney Issue (Server): ds_1098884 Poker tourney issues
+POK-38877|Closed|Naupada Kishan Patnaik|POK>.com Poker|2026-06-09|INC2297085 - P5 - Danske Spil Transaction Issue (Server): Amount deducted from player's balance while he was not logged in
+POK-40907|Closed|Simhadri Madhavi||2026-06-09|INC2401504 - P4 - Single Player Login Issue: Unable to log into poker client
+POK-39407|Closed|Mahesh Eerla|POK>iPoker|2026-06-09|INC2363803 - P4 - iPoker/Portal: Multiple Player Hand Replayer Issue: Optibet.ee players are not able to use the Poker replay button on the poker tables
+POK-39470|Closed|Ramesh Sriramula|POK>.com Poker|2026-06-08|INC2367799 - P4 - iPoker: GDIT Registration Issue: GDit label in Registration page While entering user details getting black page
+POK-40883|Closed|Naupada Kishan Patnaik|POK>.com Poker|2026-06-08|INC2398501 - P4 - Single Player Issue: gd_Silvana04B99 unable to use the poker app due to error
+POK-40901|Closed|Mridul Biswas|POK>.com Poker|2026-06-08|INC2400190 - P5 - Backoffice Issue: ROW Backoffice application tourney search not working
+POK-41245|Closed|Sinisa Djordjic|POK>.com Poker|2026-06-08|INC2414456 - P3 - Multiple Player Login Issue- Players cannot get past login screen in the poker lobby
+POK-39355|Closed|Simhadri Madhavi|POK>.com Poker|2026-06-05|INC2361376 - P4 - SIngle Player IOS Issue: oy_bigwicks - Unable to play cash games due to constant freezing
+POK-40034|Closed|Sampath Kumar Koninti|POK>.com Poker|2026-06-05|INC2383807 - P16 - Moderate - Single Player Notes Issue: bwin.com user bz_Luckyme_4968 unable to view notes
+POK-40323|Closed|Goutham Pogaku|POK>.com Poker|2026-06-05|INC2387293 - P4 - Mystery bounty Payment Issue: oe_IpZVUpBu6b never received the mystery bounty
+POK-39021|Closed|Naupada Kishan Patnaik|POK>.com Poker|2026-06-05|INC2331887 - P16 - Moderate - Bounty Payout Issue (server): Bounty from tournament 418490307 / pd_Balui
+POK-39479|Closed|Mahesh Eerla|POK>.com Poker|2026-06-05|INC2368804 - P4 - Single Player Hand History Issue: pd_MihaiD Hand History Viewing Issue
+POK-38964|Closed|Mahesh Eerla|POK>.com Poker|2026-06-05|INC2328959 - P4 - Mygame Issue (Server): pp_Leodensian MyGame not loading
+POK-39570|Closed|Mahesh Eerla|POK>.com Poker|2026-06-05|INC2371678 - P4 - Mygame Issue: Player pp_ajcpp123 is unable to open previous hands
+POK-41345|Closed|Sampath Kumar Koninti||2026-06-05|INC2419657 - P4 - Single player issue: oy_oylRSQ247120 Texas Hold'em cash games on the Party Poker desktop app, reports frequent table freezes and crash
+POK-40904|Closed|Mridul Biswas|POK>.com Poker|2026-06-05|INC2401016 - P16 - Moderate - Single Player Login Issue: pp_BringMeHorizon unable to login to the Poker app
+POK-40787|Closed|Mridul Biswas|POK>.com Poker|2026-06-05|INC2397103 - P16 - Moderate - SINGLE PLAYER ISSUE: by_byGDCm536146 - Unable to login in the Bwin poker app on mobile device
+POK-39432|Closed|Naupada Kishan Patnaik||2026-06-04|INC2347567 - P120 - Low - Germany Regulatory Issue–Simultaneous Playing of Poker - Report 121
+POK-41277|Closed|Patel Sravya||2026-06-02|INC2417290 - P4 - Desktop Poker Clients Trigger Visual reCAPTCHA For Every Login
+POK-41088|Closed|Suneela Jammula|POK>.com Poker|2026-06-02|INC2409075 - P4 - IOS CTA Deposit Button Issue: CTA on Partypoker App on Ontario not working.
+POK-39076|Closed|Devi Abhigna Amarraju|POK>US Poker|2026-06-01|INC2335273 - P16 - Moderate - Cookie Settings Not Clickable in Hamburger Menu - BetMGM NJ/PA/MI Poker
+POK-41052|Closed|Kavya Bandari|POK>iPoker|2026-05-29|INC2409274 - P4 - Single iPoker Login issue: Unable to login into the new poker client iPoker desktop software
+POK-39169|Closed|Prem Kumar Adepu|POK>US Poker|2026-05-29|INC2343481 - P4 - Android Client Issue: Background/Foreground the App with the Info Window Open Causes the App to not Open
+POK-41244|Closed|Goutham Pogaku|POK>.com Poker|2026-05-29|INC2414593 - P4 - Customer br_Foxtrot_158655 unable to login via the desktop poker software
+POK-38851|Closed|Anurag Gusain|POK>.com Poker|2026-05-29|INC2316472 - P16 - Moderate - Single Player MAC Issue: Tournament filter app issue

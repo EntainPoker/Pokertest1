@@ -1,0 +1,34 @@
+key|status|assignee|sp|summary
+POK-43043|In Progress|Anurag Gusain|2|[Mac] Fix Intel-Specific Code Patterns for Apple Silicon Compatibility
+POK-43044|In Progress|Anurag Gusain|2|[Mac] Add Apple Silicon Equivalents for Intel-Only Code Blocks
+POK-43915|In Progress|Anurag Gusain|2|Gridiron Classic Theme - Mac
+POK-43917|In Progress|Anurag Gusain|2|Gridiron Classic Watermark - Mac
+POK-43919|In Progress|Anurag Gusain|2|Gridiron Classic Tab Config - Mac
+POK-43921|In Progress|Anurag Gusain|2|Gridiron Classic Promo Tab - Mac
+POK-43923|Ready for Testing|Anurag Gusain|2|Gridiron Classic Back Office Tab - US
+POK-43948|Open|Anurag Gusain|2|PA Wagering Limits - Mac
+POK-43682|Tested OK|Chinthalapati Sravani|3|Optimising Cross-Data-Centre Calls for Wallet Balance & Login (US Labels)
+POK-43652|On Hold|Devi Abhigna Amarraju|3|[iOS] Prove Silent Authentication – Error Code Handling Implementation
+POK-43950|Open|Devi Abhigna Amarraju|2|PA Wagering Limits - iOS
+POK-43847|Open|Kiran Kumar Chowdhary|1|Gridiron Assets - Tab visibility in BO
+POK-43050|Testing in Progress|Nibedita Barik|3|[Mac] QA — Verify App Runs Natively on Apple Silicon (No Rosetta)
+POK-43051|Open|Nibedita Barik|3|[Mac] QA — Regression Test on Intel Macs
+POK-42137|Open|Nilakantam Nehasree|2|[Dublin DC] Production Deployment — HRC — Phase 4
+POK-43994|Open|Nilakantam Nehasree|3|JDK - ROW Deployment of poker_hhprocservice
+POK-43996|In Progress|Nilakantam Nehasree|3|US JDK - Mongo Migration TLS enabled code changes and dev testing in staging
+POK-43065|In Progress|Patel Sravya|3|Implement Dynamic Tournament Table Config and Lobby changes Without Desktop Release [VC]
+POK-43914|Ready for Testing|Patel Sravya|2|Gridiron Classic Theme - VC
+POK-43916|Ready for Testing|Patel Sravya|2|Gridiron Classic Watermark - VC
+POK-43918|Ready for Testing|Patel Sravya|2|Gridiron Classic Tab Config - VC
+POK-43920|Ready for Testing|Patel Sravya|2|Gridiron Classic Promo Tab - VC
+POK-43947|Ready for Testing|Patel Sravya|2|PA Wagering Limits - VC
+POK-41182|In Progress|Prem Kumar Adepu|2|US Q2 JDK - Poker.Bots_Detection - Deployment
+POK-41183|In Progress|Prem Kumar Adepu|2|US Q2 JDK - Poker.Bots_Detection - Dev Testing
+POK-43651|On Hold|Puneet Mehta2|3|[Android] Prove Silent Authentication – Error Code Handling Implementation
+POK-43949|Open|Puneet Mehta2|2|PA Wagering Limits - Android
+POK-37158|Open|Shaik Rajiya|2|Investigate Slow Updates to Cash Game Table Lobby Information - Server
+POK-43716|In Progress|Shaik Rajiya|8|JDK - Avatar Service & Avatar Server
+POK-43946|Open|Shaik Rajiya|2|PA Wagering Limits - Server
+POK-43922|Open|Vasa Sanjeevani|2|Gridiron Classic Mobile Filter
+POK-43988|Open|Unassigned|1|Deployment and Release support post ITC and BetMGM signoff for Poker 8.7.8 Build
+POK-43990|Open|Unassigned|2|[Placeholder] Update Target API Level for Poker Apps to Meet Google Play Requirements (Deadline: 31 Aug 2025)

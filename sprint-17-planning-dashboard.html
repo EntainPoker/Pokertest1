@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POK .COM Team — Sprint 17 Planning Dashboard</title>
+<style>
+  :root {
+    --bg: #f4f5f7;
+    --panel: #ffffff;
+    --ink: #172b4d;
+    --ink-soft: #5e6c84;
+    --line: #dfe1e6;
+    --accent: #0052cc;
+    --todo-bg: #dfe1e6;   --todo-ink: #42526e;
+    --prog-bg: #fff0b3;   --prog-ink: #7f5f01;
+    --done-bg: #d3f1e0;   --done-ink: #006644;
+    --warn-bg: #fffae6;   --warn-line: #ffc400;
+    --dup-bg: #ffebe6;    --dup-ink: #bf2600;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px;
+    background: var(--bg); color: var(--ink);
+    font: 14px/1.5 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 1400px; margin: 0 auto; }
+  header.page { margin-bottom: 20px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  .sub { color: var(--ink-soft); font-size: 13px; }
+
+  .cards { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 6px; padding: 12px 16px; min-width: 150px;
+  }
+  .card .n { font-size: 26px; font-weight: 600; }
+  .card .l { color: var(--ink-soft); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+
+  .notice {
+    background: var(--warn-bg); border: 1px solid var(--warn-line);
+    border-left-width: 4px; border-radius: 4px;
+    padding: 14px 18px; margin: 20px 0;
+  }
+  .notice h2 { font-size: 15px; margin: 0 0 8px; }
+  .notice ul { margin: 0; padding-left: 20px; }
+  .notice li { margin-bottom: 6px; }
+
+  section.block { margin: 32px 0; }
+  section.block > h2 {
+    font-size: 18px; margin: 0 0 4px;
+    padding-bottom: 8px; border-bottom: 2px solid var(--ink);
+  }
+  section.block > .hint { color: var(--ink-soft); font-size: 13px; margin: 6px 0 14px; }
+
+  .person {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 6px; margin-bottom: 16px; overflow: hidden;
+  }
+  .person > h3 {
+    margin: 0; padding: 10px 14px;
+    background: #fafbfc; border-bottom: 1px solid var(--line);
+    font-size: 14px; display: flex; justify-content: space-between; gap: 12px;
+  }
+  .person > h3 .meta { color: var(--ink-soft); font-weight: 400; }
+  .person.empty > h3 { color: var(--ink-soft); }
+
+  table { width: 100%; border-collapse: collapse; background: var(--panel); }
+  caption { text-align: left; padding: 10px 14px; font-weight: 600; }
+  th, td { padding: 9px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  thead th {
+    font-size: 11px; text-transform: uppercase; letter-spacing: .05em;
+    color: var(--ink-soft); background: #fafbfc; position: sticky; top: 0;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #f7f8f9; }
+  td.key { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.sp, th.sp { text-align: right; white-space: nowrap; }
+  a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  a:hover, a:focus { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .pill {
+    display: inline-block; padding: 2px 8px; border-radius: 10px;
+    font-size: 12px; font-weight: 600; white-space: nowrap;
+  }
+  .s-todo { background: var(--todo-bg); color: var(--todo-ink); }
+  .s-prog { background: var(--prog-bg); color: var(--prog-ink); }
+  .s-done { background: var(--done-bg); color: var(--done-ink); }
+  .tag {
+    display: inline-block; margin-left: 6px; padding: 1px 6px;
+    border-radius: 3px; font-size: 11px; font-weight: 600;
+    background: var(--dup-bg); color: var(--dup-ink);
+  }
+  .tag.grey { background: var(--todo-bg); color: var(--todo-ink); }
+  .none { color: var(--ink-soft); font-style: italic; padding: 12px 14px; }
+  tfoot td { font-weight: 600; background: #fafbfc; border-top: 2px solid var(--line); }
+
+  .toolbar { display: flex; gap: 16px; align-items: center; margin: 16px 0; flex-wrap: wrap; }
+  .toolbar label { display: flex; gap: 6px; align-items: center; cursor: pointer; }
+  button {
+    font: inherit; padding: 6px 14px; cursor: pointer;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 4px; color: var(--ink);
+  }
+  button:hover { background: #f0f1f3; }
+
+  footer.page { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 12px; }
+  code { background: #f0f1f3; padding: 1px 5px; border-radius: 3px; font-size: 12px; }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .toolbar { display: none; }
+    thead th { position: static; }
+    .person, .card, table { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="page">
+  <h1>POK .COM Team — Sprint 17 Planning</h1>
+  <p class="sub">
+    Carry-over from <strong>.COM Poker Sprint 16 2026</strong> plus proposed new intake.
+    Live Jira data pulled 19 Aug 2026. Project POK, Entain Jira Cloud.
+  </p>
+</header>
+
+<div class="cards">
+  <div class="card"><div class="n">11</div><div class="l">Carried over</div></div>
+  <div class="card"><div class="n">26</div><div class="l">Carry-over pts</div></div>
+  <div class="card"><div class="n">21</div><div class="l">New to pull in</div></div>
+  <div class="card"><div class="n">36</div><div class="l">New pts</div></div>
+  <div class="card"><div class="n">62</div><div class="l">Total pts</div></div>
+  <div class="card"><div class="n">7</div><div class="l">Unestimated</div></div>
+</div>
+
+<div class="notice">
+  <h2>Check these before committing the sprint</h2>
+  <ul>
+    <li><strong>4 of Sai Krishna's 6 tickets are already Closed</strong> — POK-43653, POK-43655, POK-43656 and POK-43658 all completed in Sprint 16. Only POK-43654 and POK-43657 are still Open.</li>
+    <li><strong>POK-43653 and POK-43657 are near-duplicates</strong> — identical summary, "[Mac] QA — End-to-End Gameplay Smoke Test on Apple Silicon - .COM". 43653 is Closed, 43657 is Open, so 43657 looks like the one to carry.</li>
+    <li><strong>POK-43676 is listed twice</strong> — it is already in the Sprint 16 carry-over at Ready for Rollout, assigned to Bharani, but also appears on Madhavi's new list. Counted once, in carry-over only.</li>
+    <li><strong>6 of Vithal's 9 tickets are Unassigned in Jira</strong> — POK-41545, POK-42314, POK-41427, POK-41432, POK-41479, POK-41480. Two more (POK-41474, POK-41475) are assigned to Kishan, not Vithal. Only POK-41879 actually sits with Vithal today.</li>
+    <li><strong>POK-43678 is Unassigned</strong> — grouped under Bharani here, but Jira has no assignee.</li>
+    <li><strong>7 tickets have no story points</strong> — POK-43738, POK-41545, POK-42314, POK-43965, POK-39179, plus the two unpointed items noted per person below. Point totals are therefore a floor, not a ceiling.</li>
+    <li><strong>POK-39179 is stale</strong> — last touched 21 May 2026, roughly 3 months ago. Worth confirming it is still valid.</li>
+    <li><strong>POK-38097 also sits in FullHouse: Sprint 21</strong> — may be committed to another team's sprint already.</li>
+  </ul>
+</div>
+
+<div class="toolbar">
+  <label><input type="checkbox" id="hideClosed"> Hide Closed tickets</label>
+  <label><input type="checkbox" id="hideUnpointed"> Show only unestimated</label>
+  <button type="button" onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<section class="block">
+  <h2>Carried over from Sprint 16</h2>
+  <p class="hint">All 11 unfinished items on the .COM Poker Sprint 16 2026 board. These roll into Sprint 17 by default.</p>
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Status</th>
+        <th scope="col">Ticket</th>
+        <th scope="col">Description</th>
+        <th scope="col">Assignee</th>
+        <th scope="col" class="sp">Pts</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr data-sp="3">
+        <td><span class="pill s-prog">In Progress</span></td>
+        <td class="key"><a href="https://entain.atlassian.net/browse/POK-41540">POK-41540</a></td>
+        <td>.COM Q2 JDK - PokerClubManager - Phase 4</td>
+        <td>Rajendra Prasad Kathera</td>
+        <td class="sp">3</td>
+      </tr>
+      <tr data-sp="2">
+        <td><span class="pill s-prog">In Progress</span></td>
+        <td class="key"><a href="https://entain.atlassian.net/browse/POK-42155">POK-42155</a></td>
+        <td>[Dublin DC] Production Deployment — PUS — Phase 4</td>
+        <td>Vithal Mavuluri</td>
+        <td class="sp">2</td>
+      </tr>
+      <tr data-sp="3">
+        <td><span class="pill s-prog">In Progress</span></td>
+        <td class="key"><a href="https://entain.atlassian.net/browse/POK-43283">POK-43283</a></td>
+        <td>Poker Hand Replayer for Optibet - issue</td>
+        <td>Goutham Pogaku</td>
+        <td class="sp">3</td>
+      </tr>
+      <tr data-sp="5">
+        <td><span class="pill s-prog">In Progress</span></td>
+        <td class="key"><a href="https://entain.atlassian.net/browse/POK-43348">POK-43348</a></td>
+        <td>Poker Bwin Ontario DWS Migration Changes - Tournament Testing</td>
+        <td>Pandhiri Bharath</td>
+        <td class="sp">5</td>
+      </tr>
+      <tr data-sp="1">
+        <td><span class="pill s-prog">In Progress</span></td>
+        <td class="key"><a href="https://entain.atlassian.net/browse/POK-43665">POK-43665</a></td>
+        <td>cash game tables are not displaying in lobby in staging in ppontario and ppcom brands</td>
+        <td>Naupada Kishan Patnaik</td>
+        <td class="sp">1</td>
+      </tr>
+      <tr data-sp="">
+        <td><span class="pill s-prog">In Progress</span></td>
+        <td class="key"><a href="https://entain.atlassian.net/browse/POK-43738">POK-43738</a></td>
+        <td>HH replayer is not working verified on FF games <span class="tag grey">no estimate</span></td>
+        <td>Nilakantam Nehasree</td>
+        <td class="sp">&mdash;</td>
+      </tr>
+      <tr data-sp="3">
+        <td><span class="pill s-prog">Testing in Progress</span></td>
+        <td class="key"><a href="https://entain.atlassian.net/browse/POK-42152">POK-42152</a></td>
+        <td>[E7] Testing — PUS — Phase 4</td>
+        <td>Bharani Kumar Adusumilli</td>
+        <td class="sp">3</td>
+      </tr>
+      <tr data-sp="3">
+        <td><span class="pill s-prog">Testing in Progress</span></td>
+        <td class="key"><a href="https://entain.atlassian.net/browse/POK-43347">POK-43347</a></td>
+        <td>Poker Bwin Ontario DWS Migration Changes - Cash and FF Testing</td>
+        <td>Bharani Kumar Adusumilli</td>
+        <td class="sp">3</td>
+      </tr>
+      <tr data-sp="3">
+        <td><span class="pill s-prog">Ready for Rollout</span></td>
+        <td class="key"><a href="https://entain.atlassian.net/browse/POK-43676">POK-43676</a></td>
+        <td>Coral lobby 1.5 - iOS Release support <span class="tag">also on Madhavi's new list</span></td>
+        <td>Bharani Kumar Adusumilli</td>
+        <td class="sp">3</td>
+      </tr>
+      <tr data-sp="1">
+        <td><span class="pill s-prog">On Hold</span></td>
+        <td class="key"><a href="https://entain.atlassian.net/browse/POK-39784">POK-39784</a></td>
+        <td>INC2377155 - P16 - Moderate - Single Player Issue: Player experiencing poker cash game freeze</td>
+        <td>Gayathri Devi Nuggu</td>
+        <td class="sp">1</td>
+      </tr>
+      <tr data-sp="2">
+        <td><span class="pill s-prog">On Hold</span></td>
+        <td class="key"><a href="https://entain.atlassian.net/browse/POK-43684">POK-43684</a></td>
+        <td>QA2 Setup stability - Connection Service</td>
+        <td>Naupada Kishan Patnaik</td>
+        <td class="sp">2</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="4">Carry-over subtotal — 11 tickets, 1 unestimated</td><td class="sp">26</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<section class="block">
+  <h2>New tickets to pull into Sprint 17</h2>
+  <p class="hint">Grouped by the person you nominated. Status, assignee and points are live from Jira, so where Jira disagrees with your grouping it is flagged.</p>
+
+  <div class="person">
+    <h3><span>Vithal Mavuluri</span><span class="meta">9 tickets &middot; 14 pts &middot; 2 unestimated</span></h3>
+    <table>
+      <thead>
+        <tr><th scope="col">Status</th><th scope="col">Ticket</th><th scope="col">Description</th><th scope="col">Assignee in Jira</th><th scope="col" class="sp">Pts</th></tr>
+      </thead>
+      <tbody>
+        <tr data-sp=""><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-41545">POK-41545</a></td><td>.COM Q2 JDK - PokerUtilityService - Dublin Deployment and Testing <span class="tag grey">no estimate</span> <span class="tag grey">listed twice</span></td><td><em>Unassigned</em></td><td class="sp">&mdash;</td></tr>
+        <tr data-sp=""><td><span class="pill s-todo">New</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-42314">POK-42314</a></td><td>[Poker] JDK Upgrade — Phase 3 — PUS — Performance Validation <span class="tag grey">no estimate</span></td><td><em>Unassigned</em></td><td class="sp">&mdash;</td></tr>
+        <tr data-sp="2"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-41427">POK-41427</a></td><td>.COM Q2 JDK - Connection Service - Phase 4</td><td><em>Unassigned</em></td><td class="sp">2</td></tr>
+        <tr data-sp="2"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-41432">POK-41432</a></td><td>.COM Q2 JDK - ConnectionServiceNG - Phase 4</td><td><em>Unassigned</em></td><td class="sp">2</td></tr>
+        <tr data-sp="2"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-41879">POK-41879</a></td><td>.COM Q2 JDK - poker-partnerservices - phase 3</td><td>Vithal Mavuluri</td><td class="sp">2</td></tr>
+        <tr data-sp="2"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-41474">POK-41474</a></td><td>.COM Q2 JDK - Poker_Jboss_Default - Phase 1+2 <span class="tag">Jira says Kishan</span></td><td>Naupada Kishan Patnaik</td><td class="sp">2</td></tr>
+        <tr data-sp="2"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-41475">POK-41475</a></td><td>.COM Q2 JDK - Poker_Jboss_Default - Phase 3 <span class="tag">Jira says Kishan</span></td><td>Naupada Kishan Patnaik</td><td class="sp">2</td></tr>
+        <tr data-sp="2"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-41479">POK-41479</a></td><td>.COM Q2 JDK - Poker_JMSProxy - Phase 1+2</td><td><em>Unassigned</em></td><td class="sp">2</td></tr>
+        <tr data-sp="2"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-41480">POK-41480</a></td><td>.COM Q2 JDK - Poker_JMSProxy - Phase 3</td><td><em>Unassigned</em></td><td class="sp">2</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal</td><td class="sp">14</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Naupada Kishan Patnaik</span><span class="meta">2 tickets &middot; 4 pts</span></h3>
+    <table>
+      <thead>
+        <tr><th scope="col">Status</th><th scope="col">Ticket</th><th scope="col">Description</th><th scope="col">Assignee in Jira</th><th scope="col" class="sp">Pts</th></tr>
+      </thead>
+      <tbody>
+        <tr data-sp="1"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43961">POK-43961</a></td><td>INC2465646 - Partypoker.com users unable to view tournaments in their accounts</td><td>Naupada Kishan Patnaik</td><td class="sp">1</td></tr>
+        <tr data-sp="3"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43971">POK-43971</a></td><td>INC2470013 - not able to use P$ for the registration - error</td><td>Naupada Kishan Patnaik</td><td class="sp">3</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal</td><td class="sp">4</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Sampath Kumar Koninti</span><span class="meta">3 tickets &middot; 7 pts</span></h3>
+    <table>
+      <thead>
+        <tr><th scope="col">Status</th><th scope="col">Ticket</th><th scope="col">Description</th><th scope="col">Assignee in Jira</th><th scope="col" class="sp">Pts</th></tr>
+      </thead>
+      <tbody>
+        <tr data-sp="3"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43964">POK-43964</a></td><td>VC - Update Partypoker tour tab configs - Remove London, Glasgow, and ADD Castellon Oct 2026 / Cork Nov 2026 / Murcia Nov 2026 / London Dec 2026</td><td>Sampath Kumar Koninti</td><td class="sp">3</td></tr>
+        <tr data-sp="1"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43968">POK-43968</a></td><td>Remove Micro Series Promo Tab - VC</td><td>Sampath Kumar Koninti</td><td class="sp">1</td></tr>
+        <tr data-sp="3"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-38097">POK-38097</a></td><td>Single Player Sit Out Issue: Players software unable to return after sitting out - INC2277161 <span class="tag">also in FullHouse Sprint 21</span></td><td>Sampath Kumar Koninti</td><td class="sp">3</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal</td><td class="sp">7</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Simhadri Madhavi</span><span class="meta">3 new tickets &middot; 1 pt &middot; 2 unestimated &middot; 1 duplicate excluded</span></h3>
+    <table>
+      <thead>
+        <tr><th scope="col">Status</th><th scope="col">Ticket</th><th scope="col">Description</th><th scope="col">Assignee in Jira</th><th scope="col" class="sp">Pts</th></tr>
+      </thead>
+      <tbody>
+        <tr data-sp="1"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43969">POK-43969</a></td><td>Remove Micro Series Promo Tab - iOS, AN</td><td>Simhadri Madhavi</td><td class="sp">1</td></tr>
+        <tr data-sp=""><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43965">POK-43965</a></td><td>iOS, AN - Update Partypoker tour tab configs - Remove London, Glasgow, and ADD Castellon Oct 2026 / Cork Nov 2026 / Murcia Nov 2026 / London Dec 2026 <span class="tag grey">no estimate</span></td><td>Simhadri Madhavi</td><td class="sp">&mdash;</td></tr>
+        <tr data-sp=""><td><span class="pill s-todo">New</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-39179">POK-39179</a></td><td>Labrokes Poker lobby 1.5 AN <span class="tag grey">no estimate</span> <span class="tag">stale since 21 May</span></td><td>Simhadri Madhavi</td><td class="sp">&mdash;</td></tr>
+        <tr data-sp=""><td><span class="pill s-prog">Ready for Rollout</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43676">POK-43676</a></td><td>Coral lobby 1.5 - iOS Release support <span class="tag">duplicate — counted in carry-over, assigned to Bharani</span></td><td>Bharani Kumar Adusumilli</td><td class="sp">&mdash;</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal, excluding duplicate</td><td class="sp">1</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Bharani Kumar Adusumilli</span><span class="meta">1 ticket &middot; 5 pts</span></h3>
+    <table>
+      <thead>
+        <tr><th scope="col">Status</th><th scope="col">Ticket</th><th scope="col">Description</th><th scope="col">Assignee in Jira</th><th scope="col" class="sp">Pts</th></tr>
+      </thead>
+      <tbody>
+        <tr data-sp="5"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43678">POK-43678</a></td><td>Ladbrokes lobby 1.5 QA Testing <span class="tag">Unassigned in Jira</span></td><td><em>Unassigned</em></td><td class="sp">5</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal</td><td class="sp">5</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Saikrishna Muthoju</span><span class="meta">2 open &middot; 5 pts &middot; 4 already Closed</span></h3>
+    <table>
+      <thead>
+        <tr><th scope="col">Status</th><th scope="col">Ticket</th><th scope="col">Description</th><th scope="col">Assignee in Jira</th><th scope="col" class="sp">Pts</th></tr>
+      </thead>
+      <tbody>
+        <tr data-sp="2"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43654">POK-43654</a></td><td>[Mac] QA — Verify All Brand Targets Produce Universal Binaries - .COM</td><td>Saikrishna Muthoju</td><td class="sp">2</td></tr>
+        <tr data-sp="3"><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43657">POK-43657</a></td><td>[Mac] QA — End-to-End Gameplay Smoke Test on Apple Silicon - .COM <span class="tag">near-duplicate of POK-43653</span></td><td>Saikrishna Muthoju</td><td class="sp">3</td></tr>
+        <tr data-sp="5" data-closed="1"><td><span class="pill s-done">Closed</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43653">POK-43653</a></td><td>[Mac] QA — End-to-End Gameplay Smoke Test on Apple Silicon - .COM <span class="tag">already done in Sprint 16</span></td><td>Saikrishna Muthoju</td><td class="sp">5</td></tr>
+        <tr data-sp="1" data-closed="1"><td><span class="pill s-done">Closed</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43655">POK-43655</a></td><td>[Mac] QA — Verify App Runs Natively on Apple Silicon (No Rosetta) - .COM <span class="tag">already done in Sprint 16</span></td><td>Saikrishna Muthoju</td><td class="sp">1</td></tr>
+        <tr data-sp="1" data-closed="1"><td><span class="pill s-done">Closed</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43656">POK-43656</a></td><td>[Mac] QA — Regression Test on Intel Macs - .COM <span class="tag">already done in Sprint 16</span></td><td>Saikrishna Muthoju</td><td class="sp">1</td></tr>
+        <tr data-sp="1" data-closed="1"><td><span class="pill s-done">Closed</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43658">POK-43658</a></td><td>[Mac] QA — Club Games lobby - .COM <span class="tag">already done in Sprint 16</span></td><td>Saikrishna Muthoju</td><td class="sp">1</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal, open only</td><td class="sp">5</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person empty"><h3><span>Goutham Pogaku</span><span class="meta">nothing new</span></h3><p class="none">No new tickets nominated. Carrying POK-43283 from Sprint 16.</p></div>
+  <div class="person empty"><h3><span>Pandhiri Bharath</span><span class="meta">nothing new</span></h3><p class="none">No new tickets nominated. Carrying POK-43348 from Sprint 16.</p></div>
+  <div class="person empty"><h3><span>Gayathri Devi Nuggu</span><span class="meta">nothing new</span></h3><p class="none">No new tickets nominated. Carrying POK-39784 from Sprint 16.</p></div>
+</section>
+
+<footer class="page">
+  <p>
+    Generated 19 Aug 2026 from Entain Jira Cloud, project POK, via the Jira MCP server.
+    Point totals exclude tickets with no estimate and exclude duplicates and Closed items.
+  </p>
+  <p>
+    Carry-over source query: <code>sprint = ".COM Poker Sprint 16 2026" AND statusCategory != Done</code><br>
+    New intake verified with: <code>key in (&hellip;)</code> across the 35 tickets listed above.
+  </p>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  var hideClosed = document.getElementById('hideClosed');
+  var hideUnpointed = document.getElementById('hideUnpointed');
+
+  function apply() {
+    var rows = document.querySelectorAll('tbody tr');
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i];
+      var isClosed = r.getAttribute('data-closed') === '1';
+      var isUnpointed = r.getAttribute('data-sp') === '';
+      var hide = false;
+      if (hideClosed.checked && isClosed) hide = true;
+      if (hideUnpointed.checked && !isUnpointed) hide = true;
+      r.hidden = hide;
+    }
+  }
+
+  hideClosed.addEventListener('change', apply);
+  hideUnpointed.addEventListener('change', apply);
+})();
+</script>
+
+</body>
+</html>
