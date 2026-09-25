@@ -205,11 +205,16 @@ const unassignedOpenEpics = byAssignee.get('Unassigned') || 0;
 
 // ---------- 4. emit ----------
 function epicRow(e, id) {
-  const kids = e.children.map(c =>
-    `<tr><td><a href="https://entain.atlassian.net/browse/${c.key}" target="_blank">${c.key}</a></td>` +
-    `<td>${c.typeHtml}</td><td>${c.summaryHtml}</td><td>${pill(c.status)}</td>` +
-    `<td>${esc(c.assignee)}</td><td class="num">${num(c.sp)}</td></tr>`
-  ).join('');
+  const kids = e.children.map(c => {
+    const isOpen = cat(c.status) !== 'done';
+    const hasSp = c.sp !== '' && c.sp != null && !isNaN(parseFloat(c.sp));
+    // Pending SP = estimate on an open ticket that still needs review (orange bold). Confirmed SP stays in the SP column.
+    const pendingCell = (isOpen && hasSp) ? `<td class="num pendingsp">${num(c.sp)}</td>` : `<td class="num">-</td>`;
+    const spCell = (!isOpen && hasSp) ? `<td class="num">${num(c.sp)}</td>` : `<td class="num">-</td>`;
+    return `<tr><td><a href="https://entain.atlassian.net/browse/${c.key}" target="_blank">${c.key}</a></td>` +
+      `<td>${c.typeHtml}</td><td>${c.summaryHtml}</td><td>${pill(c.status)}</td>` +
+      `<td>${esc(c.assignee)}</td>${spCell}${pendingCell}</tr>`;
+  }).join('');
   return `<tr class="epic" onclick="tog('${id}')"><td><span class="caret">&#9656;</span> ` +
     `<a href="https://entain.atlassian.net/browse/${e.key}" target="_blank" onclick="event.stopPropagation()">${e.key}</a></td>` +
     `<td>${e.summaryHtml}</td><td>${pill(e.status)}</td><td>${esc(e.assignee)}</td>` +
