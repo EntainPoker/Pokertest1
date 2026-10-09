@@ -345,6 +345,7 @@ const HEAD_TABLE = '<table><thead><tr><th>Epic</th><th>Summary</th><th>Status</t
 
 // Totals row for the bottom of the Open section: sum of epic-level Pending SP + Child SP + Tickets.
 const openPendingTotal = openEpics.reduce((s, e) => s + (e.pendingSp > 0 ? e.pendingSp : 0), 0);
+const openInProgTotal = openEpics.reduce((s, e) => s + (e.inProgSp > 0 ? e.inProgSp : 0), 0);
 const openChildSpTotal = openEpics.reduce((s, e) => s + (e.childSp || 0), 0);
 const openTicketsTotal = openEpics.reduce((s, e) => s + e.tickets, 0);
 
