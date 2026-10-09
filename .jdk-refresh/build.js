@@ -336,7 +336,7 @@ const BUILT = fmtStamp(new Date());
 const staleNote = (Date.now() - asOf.getTime()) > 12 * 3600 * 1000
   ? ` &middot; <strong>Jira data is ${Math.floor((Date.now() - asOf.getTime()) / 3600000)}h old</strong>`
   : '';
-const HEAD_TABLE = '<table><thead><tr><th>Epic</th><th>Summary</th><th>Status</th><th>Assignee</th><th>Epic SP</th><th>Child SP</th><th>Pending SP</th><th>Tickets</th><th>Progress</th><th>Due Date</th><th>Indicative End</th></tr></thead><tbody>';
+const HEAD_TABLE = '<table><thead><tr><th>Epic</th><th>Summary</th><th>Status</th><th>Assignee</th><th>Epic SP</th><th>Child SP</th><th>In Progress SP</th><th>Pending SP</th><th>Tickets</th><th>Progress</th><th>Due Date</th><th>Indicative End</th></tr></thead><tbody>';
 
 // Totals row for the bottom of the Open section: sum of epic-level Pending SP + Child SP + Tickets.
 const openPendingTotal = openEpics.reduce((s, e) => s + (e.pendingSp > 0 ? e.pendingSp : 0), 0);
