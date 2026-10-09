@@ -378,6 +378,7 @@ const OPEN_TOTALS_ROW =
   '<tr class="totals"><td></td><td></td><td></td><td></td>' +
   '<td class="num">&mdash;</td>' +
   `<td class="num">${openChildSpTotal}</td>` +
+  `<td class="num inprogsp">${openInProgTotal}</td>` +
   `<td class="num pendingsp">${openPendingTotal}</td>` +
   `<td class="num tc">${openTicketsTotal}</td>` +
   '<td></td><td></td><td></td></tr>';
