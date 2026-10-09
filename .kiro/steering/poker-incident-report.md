@@ -1,6 +1,6 @@
 # Poker Incident Report — Runbook & Memory
 
-Persistent notes so we don't re-learn these the hard way. Last updated: 25 Sep 2026.
+Persistent notes so we don't re-learn these the hard way. Last updated: 28 Sep 2026.
 
 ## What it is
 A self-contained HTML dashboard of POK incidents, pulled live from Jira and written to a single HTML file. Four tabs: Incident Backlog, Current Sprint, Recently Closed, Cancelled.
@@ -62,6 +62,38 @@ Windows Scheduled Task **`PokerIncidentReport`** runs `run-report.cmd` **daily a
 ### Pending SP rules
 - Child-level orange Pending SP shows for every OPEN ticket that has SP.
 - Epic-level Pending SP total shows ONLY for epics assigned to **Lloyd Watts2** or **Rajendra Prasad Kathera** (`isPendingOwner` in build.js) — not Neha/Shaik/others.
+
+## Poker .COM Overview dashboard — separate artifact + scripts
+- **Output:** `poker-com-overview.html` in `Kiro Incident Reports\`. **Backup:** `backup poker-com-overview.html` (static copy; refresh by re-copying the main file — it does NOT auto-update).
+- **Main generator:** `build-com-dashboard.ps1` — live Jira pull + full HTML. Uses the SAME `token.txt` and host `https://entain.atlassian.net` as everything else.
+- **Tabs (in order):** .COM Sprints Overview → Q4 Overview → Q4 Roadmap → .COM Squad Members → .COM Full INC Backlog → .COM Previous Sprint INCs.
+- There is also an older `build-com-dashboard-q4.ps1` → `poker-com-overview-q4-2026.html` (an earlier standalone copy; not the live one).
+
+### Refresh sequence (run from `Kiro Incident Reports\`)
+Two helper scripts produce cached JSON that `build-com-dashboard.ps1` reads. Run them first if you want those numbers refreshed, then run the main build:
+1. `powershell -ExecutionPolicy Bypass -File "build-squad-sp.ps1"` → `.squad-sp.json` (per-dev SP per sprint). **Slow** — pulls the changelog for every Sprint 7–18 ticket, with retry + 60ms throttle for rate limits.
+2. `powershell -ExecutionPolicy Bypass -File "build-epic-remaining.ps1"` → `.epic-remaining.json` (SP remaining per roadmap epic).
+3. `powershell -ExecutionPolicy Bypass -File "build-com-dashboard.ps1"` → rebuilds the HTML.
+4. Refresh backup: `Copy-Item "poker-com-overview.html" "backup poker-com-overview.html" -Force`.
+The main build still works if the two JSON files are stale/missing — it just uses the cached values (or blanks).
+
+### Squad SP attribution (`build-squad-sp.ps1`)
+- Credits a ticket's SP to the **first DEVELOPER assigned**, counted in the sprint the ticket **closed**. QA/testing reassignments are ignored.
+- **CRITICAL changelog gotcha:** Jira's changelog only records assignee *changes* (`fromString`→`toString`). The ORIGINAL developer appears only in the EARLIEST change's `fromString`, so the sequence is seeded with that then each `toString`. Missing this drops ~40% of tickets as "unattributed" (the POK-40360 bug). Also `toString` must be read via `$it.psobject.Properties["toString"].Value` — plain `.toString` hits PowerShell's `.ToString()` method.
+- Credited devs (edit `$devs` map): Naupada Kishan Patnaik, Vithal Mavuluri, Goutham Pogaku (all Server), Sampath Kumar Koninti (Client), Simhadri Madhavi (Mobile), Rajendra Prasad Kathera (Tech Lead). QA excluded: Bharani, Saikrishna, Gayathri Devi Nuggu, Pandhiri Bharath.
+- Feeds: the per-sprint "SP Delivered by Developer" toggle on each sprint panel, the full SP matrix under the sprint panels, and the Avg SP/sprint on the Squad Members tab.
+
+### SP Remaining per epic (`build-epic-remaining.ps1`)
+- = sum of SP on each roadmap epic's OPEN (not-Done) child tickets. **Override map at the top of the script** for manual values — currently `POK-40379 = 118 (80 Server + 38 QA)`. Add more overrides there as needed, then re-run + rebuild.
+- Surfaced as the "SP Remaining" column on both epic lists and as an "SP left" tag on the Q4 Overview initiative cards.
+
+### Q4 Sprint Plan (provisional) — hardcoded
+- The Sprint 20–26 provisional plan on the Q4 Roadmap tab lives in the **`$q4Plan` ordered hashtable** inside `build-com-dashboard.ps1` (sprint → range + list of `@{key; sp}`). Edit that to change allocations/dates. Epic names/priorities/dates are pulled live; the SP and sprint buckets are the manual plan.
+- Q4 capacity tiles: committable = `$velAvgVelocity × 6` (dynamic, ~274); incident reserve ~10/sprint & ~60/Q4 are FIXED strings.
+
+### .COM CSS/JS notes
+- Dark KPI tiles use `.kpi`/`.kpis`. Per-sprint SP toggle uses scope `spv` (`showSpv(v,s)`); Q4 Roadmap timeline/list toggle uses scope `rm`; Sprints-Overview Upcoming-Epics toggle uses scope `so`. Sprint sub-tabs use `switchSub(group,name)` — groups: `ovsprints` (overview), `q4plan` (roadmap plan).
+- Tag classes: `tag-rice`, `tag-sp` (added for the initiative cards).
 
 ## Kiro checkpoint (ENOENT) errors
 Editing files in the report folder with the edit tool triggers `ENOENT: no such file or directory, mkdir ...snapshots\...\c:\Users\...` — a Kiro snapshot bug because the folder is OUTSIDE the workspace. It's cosmetic (edits still save). To avoid it: edit these files via the terminal, or open `Kiro Incident Reports` as its own workspace folder.

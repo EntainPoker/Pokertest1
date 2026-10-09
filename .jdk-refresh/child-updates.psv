@@ -293,11 +293,11 @@ POK-41880|Open|Vithal Mavuluri|2
 POK-41899|Closed|Nilakantam Nehasree|5
 POK-41911|Closed|Gayathri Devi Nuggu|
 POK-41913|Closed|Pandhiri Bharath|2
-POK-41932|Open|Goutham Pogaku|1
+POK-41932|Closed|Goutham Pogaku|1
 POK-41933|Closed|Pandhiri Bharath|1
 POK-41934|Closed|Pandhiri Bharath|1
-POK-41935|Open|Goutham Pogaku|1
-POK-41936|In Progress|Naupada Kishan Patnaik|1
+POK-41935|Open|Naupada Kishan Patnaik|1
+POK-41936|Closed|Naupada Kishan Patnaik|1
 POK-41937|Open|Naupada Kishan Patnaik|1
 POK-41944|Closed|Abhishek Bhaskaran|1
 POK-41945|Closed|Abhishek Bhaskaran|1
@@ -400,10 +400,10 @@ POK-42055|Open|Shiva Krishna Reddy Kamireddy|2
 POK-42056|Open|Shiva Krishna Reddy Kamireddy|2
 POK-42079|Open|Vithal Mavuluri|3
 POK-42080|Open|Bharani Kumar Adusumilli|3
-POK-42081|Open|Unassigned|
-POK-42082|Open|Unassigned|
+POK-42081|Open|Banisetty Avinash|
+POK-42082|Open|Banisetty Avinash|
 POK-42083|Open|Vithal Mavuluri|2
-POK-42084|Open|Unassigned|
+POK-42084|Open|Banisetty Avinash|
 POK-42085|Open|Vithal Mavuluri|3
 POK-42086|Open|Bharani Kumar Adusumilli|3
 POK-42087|Open|Banisetty Avinash|
@@ -478,16 +478,16 @@ POK-42155|Closed|Vithal Mavuluri|2
 POK-42156|Open|Vithal Mavuluri|2
 POK-42157|Open|Vithal Mavuluri|2
 POK-42158|Open|Bharani Kumar Adusumilli|2
-POK-42159|Open|Banisetty Avinash|2
-POK-42160|Open|Banisetty Avinash|2
+POK-42159|Open|Banisetty Avinash|
+POK-42160|Open|Banisetty Avinash|
 POK-42161|Open|Vithal Mavuluri|2
-POK-42162|Open|Banisetty Avinash|2
+POK-42162|Open|Banisetty Avinash|
 POK-42163|Closed|Naupada Kishan Patnaik|1
-POK-42164|Open|Pandhiri Bharath|3
+POK-42164|On Hold|Pandhiri Bharath|3
 POK-42165|Open|Naupada Kishan Patnaik|1
-POK-42166|Open|Unassigned|1
-POK-42167|Open|Naupada Kishan Patnaik|
-POK-42168|Open|Unassigned|
+POK-42166|Open|Pandhiri Bharath|1
+POK-42167|Open|Naupada Kishan Patnaik|1
+POK-42168|Open|Naupada Kishan Patnaik|1
 POK-42175|Closed|Shaik Rajiya|5
 POK-42176|Closed|Shaik Rajiya|5
 POK-42177|Closed|Shaik Rajiya|3
@@ -496,10 +496,10 @@ POK-42179|Closed|Shaik Rajiya|3
 POK-42180|Closed|Shaik Rajiya|3
 POK-42181|Open|Vithal Mavuluri|2
 POK-42182|Open|Bharani Kumar Adusumilli|2
-POK-42183|Open|Unassigned|2
-POK-42184|Open|Unassigned|2
+POK-42183|Open|Banisetty Avinash|
+POK-42184|Open|Banisetty Avinash|
 POK-42185|Open|Vithal Mavuluri|2
-POK-42186|Open|Banisetty Avinash|2
+POK-42186|Open|Banisetty Avinash|
 POK-42187|Closed|Kavya Bandari|1
 POK-42188|Closed|Kavya Bandari|1
 POK-42189|Closed|Kavya Bandari|1
@@ -519,11 +519,11 @@ POK-42202|Closed|Unassigned|
 POK-42203|Closed|Unassigned|
 POK-42204|Closed|Unassigned|
 POK-42205|Open|Vithal Mavuluri|2
-POK-42206|Open|Unassigned|2
-POK-42207|Open|Unassigned|1
+POK-42206|Open|Banisetty Avinash|
+POK-42207|Open|Bharani Kumar Adusumilli|1
 POK-42208|Open|Banisetty Avinash|
-POK-42209|Open|Unassigned|2
-POK-42210|Open|Unassigned|1
+POK-42209|Open|Vithal Mavuluri|2
+POK-42210|Open|Banisetty Avinash|
 POK-42250|Closed|Unassigned|
 POK-42252|Closed|Unassigned|
 POK-42254|Closed|Unassigned|
@@ -622,14 +622,37 @@ POK-44180|Open|Ramesh Sriramula|
 POK-44379|Closed|Rajendra Prasad Kathera|
 POK-44381|Closed|Gayathri Devi Nuggu|
 POK-44387|Closed|Naupada Kishan Patnaik|1
-POK-44501|On Hold|Kasmitha Murari|2
+POK-44501|Closed|Kasmitha Murari|2
 POK-44804|Closed|Ramesh Sriramula|1
 POK-44850|Closed|Prem Kumar Adepu|3
-POK-44958|Closed|Shaik Rajiya|1
-POK-44967|Open|Prem Kumar Adepu|2
+POK-44958|Closed|Shaik Rajiya|2
+POK-44967|Closed|Prem Kumar Adepu|2
 POK-45054|Open|Banisetty Avinash|
-POK-45105|Open|Naupada Kishan Patnaik|
-POK-45182|In Progress|Nilakantam Nehasree|2
-POK-45290|Open|Vithal Mavuluri|8
+POK-45105|Closed|Pandhiri Bharath|
+POK-45182|Closed|Nilakantam Nehasree|2
+POK-45290|Closed|Vithal Mavuluri|8
 POK-45303|Open|Naupada Kishan Patnaik|1
-POK-45304|Open|Naupada Kishan Patnaik|1
+POK-45304|Closed|Naupada Kishan Patnaik|1
+POK-45716|In Progress|Nilakantam Nehasree|3
+POK-45727|Open|Nilakantam Nehasree|
+POK-45747|In Progress|Bharani Kumar Adusumilli|3
+POK-45748|Testing in Progress|Bharani Kumar Adusumilli|3
+POK-45749|Testing in Progress|Pandhiri Bharath|3
+POK-45750|Testing in Progress|Pandhiri Bharath|3
+POK-45751|Testing in Progress|Gayathri Devi Nuggu|5
+POK-45752|Testing in Progress|Gayathri Devi Nuggu|3
+POK-45758|Open|Prem Kumar Adepu|3
+POK-45759|Open|Prem Kumar Adepu|3
+POK-45760|In Progress|Nilakantam Nehasree|3
+POK-45768|In Progress|Prem Kumar Adepu|2
+POK-45770|In Progress|Naupada Kishan Patnaik|
+POK-45771|Closed|Naupada Kishan Patnaik|
+POK-45775|Closed|Vithal Mavuluri|
+POK-45776|Closed|Vithal Mavuluri|
+POK-45779|Closed|Gayathri Devi Nuggu|
+POK-45844|Open|Naupada Kishan Patnaik|
+POK-45848|Closed|Naupada Kishan Patnaik|
+POK-45857|Closed|Gayathri Devi Nuggu|
+POK-45954|Open|Vithal Mavuluri|
+POK-45968|Open|Vithal Mavuluri|
+POK-45971|Open|Vithal Mavuluri|

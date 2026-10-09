@@ -520,7 +520,7 @@ POK-42203|POK-42077|Story|[Dublin DC] Production Deployment — BPH — Phase 4
 POK-42204|POK-42077|Story|[US DC] Production Deployment — BPH — Phase 4
 POK-42205|POK-42078|Story|[E7] Deployment — CSP — Phase 4
 POK-42206|POK-42078|Story|[QA8] Deployment — CSP — Phase 4
-POK-42207|POK-42078|Story|[E7] Dev Testing — CSP — Phase 4
+POK-42207|POK-42078|Story|[E7] QA Testing — CSP — Phase 4
 POK-42208|POK-42078|Story|[US DC] Production Deployment — CSP — Phase 4
 POK-42209|POK-42078|Story|[Dublin DC] Production Deployment — CSP — Phase 4
 POK-42210|POK-42078|Story|[QA8] Dev Testing — CSP — Phase 4
@@ -633,3 +633,26 @@ POK-45182|POK-41940|Story|HRC AND PHP Json files Deployment in US UDC Poker serv
 POK-45290|POK-40379|Story|Java Migration POC: Upgrade one of the game server JREs from Java 7 to Java 8 and stabilise the service.
 POK-45303|POK-41938|Story|New Deployment - [Dublin DC] Production Deployment — PWF — Phase 4
 POK-45304|POK-41938|Story|New deployment - [US DC] Production Deployment — PWF — Phase 4
+POK-45716|POK-41940|Story|HandHistory BDB to Mongo Migration in Dublin Production 
+POK-45727|POK-40379|Bug|Poker Hand Replayer is not working on the poker game table
+POK-45747|POK-45745|Story|JDK Upgrade - Java 7 to 8 E7 - Cash Games Testing 
+POK-45748|POK-45745|Story|JDK Upgrade - Java 7 to 8 E7 - FF Testing
+POK-45749|POK-45745|Story|JDK Upgrade - Java 7 to 8 E7 -  SNG Tournament Testing
+POK-45750|POK-45745|Story|JDK Upgrade - Java 7 to 8 E7 - Spins Testing
+POK-45751|POK-45745|Story|JDK Upgrade - Java 7 to 8 E7 - MTCT Tournament Testing
+POK-45752|POK-45745|Story|JDK Upgrade - Java 7 to 8 E7 - Hand History & Other Complete Use Cases
+POK-45758|POK-41956|Story|[JDK] Dev testing eProtector HandHistory phase 4
+POK-45759|POK-41956|Story|[JDK] Dev Deployment eProtector HandHistory phase 4
+POK-45760|POK-41939|Story|Dev Testing — HRS — Phase 4
+POK-45768|POK-40379|Story|US Q2 JDK - Dev Testing & Deployment Poker.EProtector_Core - Phase 4
+POK-45770|POK-45745|Bug|Player 'in play' balance is not updated in the MAT area of the client
+POK-45771|POK-45745|Bug|Balance is not credited back for German users for leave table or unregister case
+POK-45775|POK-45745|Bug|Sorry unable to take you to that table is shown when trying to load MTCT tables
+POK-45776|POK-45745|Bug|MTCT game is getting stuck at blinds posted but game timer seems to run
+POK-45779|POK-45745|Bug|Unable to register or take seat for PPontario user even though balance is showing in MAT area in client in staging
+POK-45844|POK-45745|Bug|Unable to take seat on Cash games for GVC clients verified on pp.com and bwin.com clients
+POK-45848|POK-45745|Bug|Tourney gametable is not opening for ON brands
+POK-45857|POK-40379|Bug|Cash game table is opening as blank for ontario brands in staging
+POK-45954|POK-45745|Bug|Spins Tournament got Cancelled after 50 idle Hands and the trny not getting Auto settled.
+POK-45968|POK-45745|Bug|Even though MTCT got completed tourney timer seems to run for a while and then end
+POK-45971|POK-45745|Bug|Cash gameplay is stuck at blinds posted state where booster is configured

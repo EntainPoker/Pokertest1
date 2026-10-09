@@ -178,6 +178,9 @@ for (const e of epics) {
   // Only surfaced at epic level when the EPIC is assigned to Neha or Shaik.
   const rawPending = e.children.reduce((s, c) => s + ((cat(c.status) !== 'done') ? (parseFloat(c.sp) || 0) : 0), 0);
   e.pendingSp = isPendingOwner(e.assignee) ? rawPending : 0;
+  // In Progress SP = SP on children actively being worked (cat 'prog': In Progress, Testing in Progress, etc.) — excludes not-started (todo) and done.
+  const rawInProg = e.children.reduce((s, c) => s + ((cat(c.status) === 'prog') ? (parseFloat(c.sp) || 0) : 0), 0);
+  e.inProgSp = isPendingOwner(e.assignee) ? rawInProg : 0;
   e.done = e.children.filter(c => cat(c.status) === 'done').length;
   e.pct = e.tickets ? Math.round(e.done / e.tickets * 100) : 0;
 }
