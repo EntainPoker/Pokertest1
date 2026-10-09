@@ -286,6 +286,10 @@ let style = styleM[0].includes(CSS_MARKER)
 if (!style.includes('td.pendingsp')) {
   style = style.replace('</style>', 'td.pendingsp{color:#e07000;font-weight:700}</style>');
 }
+// Ensure the In Progress SP style exists even if the CSS marker was already present from an earlier build.
+if (!style.includes('td.inprogsp')) {
+  style = style.replace('</style>', 'td.inprogsp{color:#0052cc;font-weight:700}tr.totals td.inprogsp{color:#0052cc}</style>');
+}
 // Ensure the totals-row style exists even if the CSS marker was already present from an earlier build.
 if (!style.includes('tr.totals')) {
   style = style.replace('</style>',
