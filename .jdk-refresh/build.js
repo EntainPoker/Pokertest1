@@ -237,23 +237,27 @@ const unassignedOpenEpics = byAssignee.get('Unassigned') || 0;
 function epicRow(e, id) {
   const kids = e.children.map(c => {
     const isOpen = cat(c.status) !== 'done';
+    const isProg = cat(c.status) === 'prog';
     const hasSp = c.sp !== '' && c.sp != null && !isNaN(parseFloat(c.sp));
     // Pending SP = estimate on an open ticket that still needs review (orange bold). Confirmed SP stays in the SP column.
     const pendingCell = (isOpen && hasSp) ? `<td class="num pendingsp">${num(c.sp)}</td>` : `<td class="num">-</td>`;
     const spCell = (!isOpen && hasSp) ? `<td class="num">${num(c.sp)}</td>` : `<td class="num">-</td>`;
+    // In Progress SP = SP on a ticket actively being worked (In Progress / Testing in Progress).
+    const inProgCell = (isProg && hasSp) ? `<td class="num inprogsp">${num(c.sp)}</td>` : `<td class="num">-</td>`;
     return `<tr><td><a href="https://entain.atlassian.net/browse/${c.key}" target="_blank">${c.key}</a></td>` +
       `<td>${c.typeHtml}</td><td>${c.summaryHtml}</td><td>${pill(c.status)}</td>` +
-      `<td>${esc(c.assignee)}</td>${spCell}${pendingCell}</tr>`;
+      `<td>${esc(c.assignee)}</td>${spCell}${inProgCell}${pendingCell}</tr>`;
   }).join('');
   return `<tr class="epic" onclick="tog('${id}')"><td><span class="caret">&#9656;</span> ` +
     `<a href="https://entain.atlassian.net/browse/${e.key}" target="_blank" onclick="event.stopPropagation()">${e.key}</a></td>` +
     `<td>${e.summaryHtml}</td><td>${pill(e.status)}</td><td>${esc(e.assignee)}</td>` +
     `<td class="num">${num(e.epicSp)}</td><td class="num">${e.childSp || 0}</td>` +
+    `<td class="num${e.inProgSp > 0 ? ' inprogsp' : ''}">${e.inProgSp > 0 ? e.inProgSp : '-'}</td>` +
     `<td class="num${e.pendingSp > 0 ? ' pendingsp' : ''}">${e.pendingSp > 0 ? e.pendingSp : '-'}</td>` +
     `<td class="num tc">${e.tickets}</td>` +
     `<td><div class="bar"><span style="width:${e.pct}%"></span></div><small>${e.done}/${e.tickets}</small></td>` +
     `<td>${e.due || '-'}</td><td>${e.indEnd || '-'}</td></tr>` +
-    `<tr id="${id}" class="kidrow"><td colspan="11"><table class="kids"><thead><tr><th>Ticket</th><th>Type</th><th>Summary</th><th>Status</th><th>Assignee</th><th>SP</th><th>Pending SP</th></tr></thead><tbody>${kids}</tbody></table></td></tr>`;
+    `<tr id="${id}" class="kidrow"><td colspan="12"><table class="kids"><thead><tr><th>Ticket</th><th>Type</th><th>Summary</th><th>Status</th><th>Assignee</th><th>SP</th><th>In Progress SP</th><th>Pending SP</th></tr></thead><tbody>${kids}</tbody></table></td></tr>`;
 }
 
 const styleM = html.match(/<style>[\s\S]*?<\/style>/);
