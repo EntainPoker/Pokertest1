@@ -3082,7 +3082,7 @@
     {
         "key":  "POK-41546",
         "type":  "Story",
-        "status":  "In Progress",
+        "status":  "Closed",
         "assignee":  "Vithal Mavuluri",
         "sp":  2.0,
         "parent":  "POK-40379",
@@ -4348,7 +4348,7 @@
         "key":  "POK-42031",
         "type":  "Story",
         "status":  "Open",
-        "assignee":  "Kavya Bandari",
+        "assignee":  "Unassigned",
         "sp":  2.0,
         "parent":  "POK-41955",
         "due":  "",
@@ -4359,7 +4359,7 @@
         "key":  "POK-42032",
         "type":  "Story",
         "status":  "Open",
-        "assignee":  "Kavya Bandari",
+        "assignee":  "Unassigned",
         "sp":  2.0,
         "parent":  "POK-41955",
         "due":  "",
@@ -4732,7 +4732,7 @@
     {
         "key":  "POK-42066",
         "type":  "Epic",
-        "status":  "Implementation",
+        "status":  "Closed",
         "assignee":  "Nilakantam Nehasree",
         "sp":  3.0,
         "parent":  "PERF-1052",
@@ -5502,7 +5502,7 @@
     {
         "key":  "POK-42137",
         "type":  "Story",
-        "status":  "On Hold",
+        "status":  "Closed",
         "assignee":  "Nilakantam Nehasree",
         "sp":  2.0,
         "parent":  "POK-42066",
@@ -6019,7 +6019,7 @@
     {
         "key":  "POK-42190",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Kavya Bandari",
         "sp":  1.0,
         "parent":  "POK-42075",
@@ -7152,7 +7152,7 @@
     {
         "key":  "POK-42379",
         "type":  "Bug",
-        "status":  "Testing in Progress",
+        "status":  "Tested OK",
         "assignee":  "Kasmitha Murari",
         "sp":  null,
         "parent":  "POK-40379",
@@ -7449,7 +7449,7 @@
     {
         "key":  "POK-43564",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Kavya Bandari",
         "sp":  5.0,
         "parent":  "POK-40379",
@@ -7658,7 +7658,7 @@
     {
         "key":  "POK-43994",
         "type":  "Story",
-        "status":  "On Hold",
+        "status":  "Closed",
         "assignee":  "Nilakantam Nehasree",
         "sp":  3.0,
         "parent":  "POK-41940",
@@ -7702,7 +7702,7 @@
     {
         "key":  "POK-44174",
         "type":  "Bug",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Rajendra Prasad Kathera",
         "sp":  null,
         "parent":  "POK-40379",
@@ -7867,7 +7867,7 @@
     {
         "key":  "POK-45303",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Naupada Kishan Patnaik",
         "sp":  1.0,
         "parent":  "POK-41938",
@@ -7889,7 +7889,7 @@
     {
         "key":  "POK-45716",
         "type":  "Story",
-        "status":  "In Progress",
+        "status":  "Closed",
         "assignee":  "Nilakantam Nehasree",
         "sp":  3.0,
         "parent":  "POK-41940",
@@ -7922,7 +7922,7 @@
     {
         "key":  "POK-45747",
         "type":  "Story",
-        "status":  "In Progress",
+        "status":  "Closed",
         "assignee":  "Bharani Kumar Adusumilli",
         "sp":  3.0,
         "parent":  "POK-45745",
@@ -7933,7 +7933,7 @@
     {
         "key":  "POK-45748",
         "type":  "Story",
-        "status":  "Testing in Progress",
+        "status":  "Closed",
         "assignee":  "Bharani Kumar Adusumilli",
         "sp":  3.0,
         "parent":  "POK-45745",
@@ -7944,7 +7944,7 @@
     {
         "key":  "POK-45749",
         "type":  "Story",
-        "status":  "Testing in Progress",
+        "status":  "Closed",
         "assignee":  "Pandhiri Bharath",
         "sp":  3.0,
         "parent":  "POK-45745",
@@ -7955,7 +7955,7 @@
     {
         "key":  "POK-45750",
         "type":  "Story",
-        "status":  "Testing in Progress",
+        "status":  "Closed",
         "assignee":  "Pandhiri Bharath",
         "sp":  3.0,
         "parent":  "POK-45745",
@@ -7966,7 +7966,7 @@
     {
         "key":  "POK-45751",
         "type":  "Story",
-        "status":  "Testing in Progress",
+        "status":  "Closed",
         "assignee":  "Gayathri Devi Nuggu",
         "sp":  5.0,
         "parent":  "POK-45745",
@@ -7977,7 +7977,7 @@
     {
         "key":  "POK-45752",
         "type":  "Story",
-        "status":  "Testing in Progress",
+        "status":  "Closed",
         "assignee":  "Gayathri Devi Nuggu",
         "sp":  3.0,
         "parent":  "POK-45745",
@@ -7988,7 +7988,7 @@
     {
         "key":  "POK-45758",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Prem Kumar Adepu",
         "sp":  3.0,
         "parent":  "POK-41956",
@@ -7999,7 +7999,7 @@
     {
         "key":  "POK-45759",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Prem Kumar Adepu",
         "sp":  3.0,
         "parent":  "POK-41956",
@@ -8010,7 +8010,7 @@
     {
         "key":  "POK-45760",
         "type":  "Story",
-        "status":  "In Progress",
+        "status":  "Closed",
         "assignee":  "Nilakantam Nehasree",
         "sp":  3.0,
         "parent":  "POK-41939",
@@ -8021,18 +8021,18 @@
     {
         "key":  "POK-45768",
         "type":  "Story",
-        "status":  "In Progress",
+        "status":  "Closed",
         "assignee":  "Prem Kumar Adepu",
         "sp":  2.0,
         "parent":  "POK-40379",
         "due":  "",
         "indEnd":  "",
-        "summary":  "US Q2 JDK - Dev Testing \u0026 Deployment Poker.EProtector_Core - Phase 4"
+        "summary":  "US Q2 JDK - Dev Testing \u0026 Poker.EProtector_Core - Phase 4"
     },
     {
         "key":  "POK-45770",
         "type":  "Bug",
-        "status":  "In Progress",
+        "status":  "Closed",
         "assignee":  "Naupada Kishan Patnaik",
         "sp":  null,
         "parent":  "POK-45745",
@@ -8087,7 +8087,7 @@
     {
         "key":  "POK-45844",
         "type":  "Bug",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Naupada Kishan Patnaik",
         "sp":  null,
         "parent":  "POK-45745",
@@ -8149,5 +8149,280 @@
         "due":  "",
         "indEnd":  "",
         "summary":  "Cash gameplay is stuck at blinds posted state where booster is configured"
+    },
+    {
+        "key":  "POK-46028",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Nilakantam Nehasree",
+        "sp":  2.0,
+        "parent":  "POK-41956",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[NFR] Investigate Java Upgrade Approach with Minimal Code Changes (Node-Level Configuration)"
+    },
+    {
+        "key":  "POK-46050",
+        "type":  "Bug",
+        "status":  "Open",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  null,
+        "parent":  "POK-40379",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "Gameplay Not Starting After Taking a Seat"
+    },
+    {
+        "key":  "POK-46061",
+        "type":  "Bug",
+        "status":  "Open",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  null,
+        "parent":  "POK-41956",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "Login Not Working in E7"
+    },
+    {
+        "key":  "POK-46067",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  3.0,
+        "parent":  "POK-41956",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[JDK] Production Deployment eProtector HandHistory phase 4"
+    },
+    {
+        "key":  "POK-46068",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  2.0,
+        "parent":  "POK-40379",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "US Q2 JDK - Deployment \u0026 Testing Poker.EProtector_Core - Phase 4"
+    },
+    {
+        "key":  "POK-46100",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Shaik Rajiya",
+        "sp":  2.0,
+        "parent":  "POK-40379",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "Upgrade JRE8 to Latest Version on All UDCLL/QA8 Service Nodes"
+    },
+    {
+        "key":  "POK-46103",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Abhishek Bhaskaran",
+        "sp":  2.0,
+        "parent":  "POK-41956",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "PPI Galaxy Production Coretto JRE Upgrade"
+    },
+    {
+        "key":  "POK-46120",
+        "type":  "Story",
+        "status":  "Open",
+        "assignee":  "Vithal Mavuluri",
+        "sp":  null,
+        "parent":  "POK-45745",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "JDK Upgrade - Java 7 to 8 E7 - Release Support"
+    },
+    {
+        "key":  "POK-46148",
+        "type":  "Bug",
+        "status":  "Closed",
+        "assignee":  "Chinthalapati Sravani",
+        "sp":  null,
+        "parent":  "POK-45745",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "UDCLL BO Down – Unable to Create Sit \u0026 Go Games and Tournaments"
+    },
+    {
+        "key":  "POK-46150",
+        "type":  "Bug",
+        "status":  "Open",
+        "assignee":  "Shaik Rajiya",
+        "sp":  null,
+        "parent":  "POK-45745",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "HHO: No hands are detected even after playing hands"
+    },
+    {
+        "key":  "POK-46153",
+        "type":  "Bug",
+        "status":  "Open",
+        "assignee":  "Shaik Rajiya",
+        "sp":  null,
+        "parent":  "POK-45745",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "STT tournaments are not displaying after creation and scheduling"
+    },
+    {
+        "key":  "POK-46176",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  2.0,
+        "parent":  "POK-41956",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Dublin DC] JRE8 Migration — EPH Service Node"
+    },
+    {
+        "key":  "POK-46177",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  2.0,
+        "parent":  "POK-41956",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[US UDC] JRE8 Migration — EPH Service Node"
+    },
+    {
+        "key":  "POK-46181",
+        "type":  "Task",
+        "status":  "Closed",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  null,
+        "parent":  "POK-41953",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Dublin DC] JRE8 Migration — EPR Service Node"
+    },
+    {
+        "key":  "POK-46182",
+        "type":  "Task",
+        "status":  "Closed",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  null,
+        "parent":  "POK-41952",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Dublin DC] JRE8 Migration — EPS Service Node"
+    },
+    {
+        "key":  "POK-46183",
+        "type":  "Task",
+        "status":  "Closed",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  null,
+        "parent":  "POK-41954",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Dublin DC] JRE8 Migration — EPI Service Node"
+    },
+    {
+        "key":  "POK-46184",
+        "type":  "Task",
+        "status":  "Closed",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  null,
+        "parent":  "POK-41955",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Dublin DC] JRE8 Migration — EProtector Dashboard Node"
+    },
+    {
+        "key":  "POK-46185",
+        "type":  "Task",
+        "status":  "Closed",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  null,
+        "parent":  "POK-41953",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[US UDC] JRE8 Migration — EPR Service Node"
+    },
+    {
+        "key":  "POK-46186",
+        "type":  "Task",
+        "status":  "Closed",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  null,
+        "parent":  "POK-41952",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[US UDC] JRE8 Migration — EPS Service Node"
+    },
+    {
+        "key":  "POK-46187",
+        "type":  "Task",
+        "status":  "Closed",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  null,
+        "parent":  "POK-41954",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[US UDC] JRE8 Migration — EPI Service Node"
+    },
+    {
+        "key":  "POK-46188",
+        "type":  "Task",
+        "status":  "Closed",
+        "assignee":  "Prem Kumar Adepu",
+        "sp":  null,
+        "parent":  "POK-41955",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[US UDC] JRE8 Migration — EProtector Dashboard Node"
+    },
+    {
+        "key":  "POK-46223",
+        "type":  "Bug",
+        "status":  "Open",
+        "assignee":  "Mahesh Eerla",
+        "sp":  null,
+        "parent":  "POK-45745",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[PPNJ/Borgata NJ] HHO and My Tickets Pages Appear Blank in VC Client - Q81"
+    },
+    {
+        "key":  "POK-46224",
+        "type":  "Bug",
+        "status":  "Open",
+        "assignee":  "Mahesh Eerla",
+        "sp":  null,
+        "parent":  "POK-45745",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[BetMGM PA] HHO and My Tickets Pages Display in Black and White with Missing Icons - QA82(VC client)"
+    },
+    {
+        "key":  "POK-46225",
+        "type":  "Bug",
+        "status":  "Open",
+        "assignee":  "Mahesh Eerla",
+        "sp":  null,
+        "parent":  "POK-45745",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "Pages appear in Black and White, Possibly Due to Dark Mode in the VC client - BetMGMMI(QA82)"
+    },
+    {
+        "key":  "POK-46284",
+        "type":  "Story",
+        "status":  "In Progress",
+        "assignee":  "Nilakantam Nehasree",
+        "sp":  3.0,
+        "parent":  "POK-41940",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "HandHistory Migration in Dublin Production"
     }
 ]

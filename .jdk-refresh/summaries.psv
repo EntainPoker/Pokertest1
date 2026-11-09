@@ -728,7 +728,7 @@ POK-45752|Story|JDK Upgrade - Java 7 to 8 E7 - Hand History & Other Complete Use
 POK-45758|Story|[JDK] Dev testing eProtector HandHistory phase 4
 POK-45759|Story|[JDK] Dev Deployment eProtector HandHistory phase 4
 POK-45760|Story|Dev Testing — HRS — Phase 4
-POK-45768|Story|US Q2 JDK - Dev Testing & Deployment Poker.EProtector_Core - Phase 4
+POK-45768|Story|US Q2 JDK - Dev Testing & Poker.EProtector_Core - Phase 4
 POK-45770|Bug|Player 'in play' balance is not updated in the MAT area of the client
 POK-45771|Bug|Balance is not credited back for German users for leave table or unregister case
 POK-45775|Bug|Sorry unable to take you to that table is shown when trying to load MTCT tables
@@ -740,3 +740,28 @@ POK-45857|Bug|Cash game table is opening as blank for ontario brands in staging
 POK-45954|Bug|Spins Tournament got Cancelled after 50 idle Hands and the trny not getting Auto settled.
 POK-45968|Bug|Even though MTCT got completed tourney timer seems to run for a while and then end
 POK-45971|Bug|Cash gameplay is stuck at blinds posted state where booster is configured
+POK-46028|Story|[NFR] Investigate Java Upgrade Approach with Minimal Code Changes (Node-Level Configuration)
+POK-46050|Bug|Gameplay Not Starting After Taking a Seat
+POK-46061|Bug|Login Not Working in E7
+POK-46067|Story|[JDK] Production Deployment eProtector HandHistory phase 4
+POK-46068|Story|US Q2 JDK - Deployment & Testing Poker.EProtector_Core - Phase 4
+POK-46100|Story|Upgrade JRE8 to Latest Version on All UDCLL/QA8 Service Nodes
+POK-46103|Story|PPI Galaxy Production Coretto JRE Upgrade
+POK-46120|Story|JDK Upgrade - Java 7 to 8 E7 - Release Support
+POK-46148|Bug|UDCLL BO Down – Unable to Create Sit & Go Games and Tournaments
+POK-46150|Bug|HHO: No hands are detected even after playing hands
+POK-46153|Bug|STT tournaments are not displaying after creation and scheduling
+POK-46176|Story|[Dublin DC] JRE8 Migration — EPH Service Node
+POK-46177|Story|[US UDC] JRE8 Migration — EPH Service Node
+POK-46181|Task|[Dublin DC] JRE8 Migration — EPR Service Node
+POK-46182|Task|[Dublin DC] JRE8 Migration — EPS Service Node
+POK-46183|Task|[Dublin DC] JRE8 Migration — EPI Service Node
+POK-46184|Task|[Dublin DC] JRE8 Migration — EProtector Dashboard Node
+POK-46185|Task|[US UDC] JRE8 Migration — EPR Service Node
+POK-46186|Task|[US UDC] JRE8 Migration — EPS Service Node
+POK-46187|Task|[US UDC] JRE8 Migration — EPI Service Node
+POK-46188|Task|[US UDC] JRE8 Migration — EProtector Dashboard Node
+POK-46223|Bug|[PPNJ/Borgata NJ] HHO and My Tickets Pages Appear Blank in VC Client - Q81
+POK-46224|Bug|[BetMGM PA] HHO and My Tickets Pages Display in Black and White with Missing Icons - QA82(VC client)
+POK-46225|Bug|Pages appear in Black and White, Possibly Due to Dark Mode in the VC client - BetMGMMI(QA82)
+POK-46284|Story|HandHistory Migration in Dublin Production

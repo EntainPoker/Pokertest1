@@ -69,9 +69,17 @@ Windows Scheduled Task **`PokerIncidentReport`** runs `run-report.cmd` **daily a
 - **Tabs (in order):** .COM Sprints Overview → Q4 Overview → Q4 Roadmap → .COM Squad Members → .COM Full INC Backlog → .COM Previous Sprint INCs.
 - There is also an older `build-com-dashboard-q4.ps1` → `poker-com-overview-q4-2026.html` (an earlier standalone copy; not the live one).
 
+### Daily auto-run (added 6 Nov 2026)
+- Scheduled task **`PokerComOverview`** runs `run-com-dashboard.cmd` **daily at 11:30** (interactive only; StartWhenAvailable). It runs build-squad-sp → build-epic-remaining → build-com-dashboard, then copies the backup. Log lines are prefixed `COM-DASHBOARD` in `run-log.txt`.
+- The separate `PokerIncidentReport` task (09:45, `run-report.cmd` → `build-report.ps1`) is a different report and is unchanged.
+- **Sprints are discovered live** from board 520 (`$comBoardSprints`, `$lastClosedN`, `$currentSprintN`, `$activeComSprint`). Nothing sprint-numbered is hand-edited any more: current-sprint card, sprint-by-sprint panels, averages divisor (= last closed sprint), Previous Sprint INCs scan and SP-per-developer range all roll forward on their own.
+- **Baselines + live additions** (do not "simplify" to live-only): Avg P3 = 15 hand-verified to end of S20 + new P3-in-title INCs created since 14 Oct not in `$everP3`; Avg Staging Login = 19 hand-counted to 28 Sep + login/sign-in staging tickets raised since. A pure keyword count gives 11, not 19.
+- Mahesh Eerla and Goutham Pogaku moved to iPoker: removed from the squad roster and `$comSquadNames`; their incidents show in section 3 of the .COM Full INC Backlog (`$movedSquadNames`). Goutham stays in the SP-per-developer history.
+- Still NOT live: the ServiceNow no-Jira list `$snOpsData` and `$snPriByInc` (no `servicenow-secret.txt`). Refresh by hand via the ServiceNow MCP.
+
 ### Refresh sequence (run from `Kiro Incident Reports\`)
-Two helper scripts produce cached JSON that `build-com-dashboard.ps1` reads. Run them first if you want those numbers refreshed, then run the main build:
-1. `powershell -ExecutionPolicy Bypass -File "build-squad-sp.ps1"` → `.squad-sp.json` (per-dev SP per sprint). **Slow** — pulls the changelog for every Sprint 7–18 ticket, with retry + 60ms throttle for rate limits.
+Two helper scripts produce cached JSON that `build-com-dashboard.ps1` reads. Run them first if you want those numbers refreshed, then run the main build (or just run `run-com-dashboard.cmd`):
+1. `powershell -ExecutionPolicy Bypass -File "build-squad-sp.ps1"` → `.squad-sp.json` (per-dev SP per sprint, Sprint 7 to last closed). Caches attributions in `.squad-sp.json` (`attrib`), so only new done tickets need a changelog call (~10s daily; ~90s full). Tickets still in the active sprint are not credited until it closes.
 2. `powershell -ExecutionPolicy Bypass -File "build-epic-remaining.ps1"` → `.epic-remaining.json` (SP remaining per roadmap epic).
 3. `powershell -ExecutionPolicy Bypass -File "build-com-dashboard.ps1"` → rebuilds the HTML.
 4. Refresh backup: `Copy-Item "poker-com-overview.html" "backup poker-com-overview.html" -Force`.

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Poker Label Matrix - Confluence paste</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Arial, sans-serif; margin: 20px; color: #172b4d; }
+  .bar { margin-bottom: 14px; padding: 10px 14px; background: #deebff; border-radius: 4px; font-size: 13px; }
+  .bar button { margin-right: 10px; padding: 6px 14px; font-size: 13px; font-weight: 600; cursor: pointer; background:#0052cc; color:#fff; border:0; border-radius:3px; }
+  #msg { color:#006644; font-weight:600; }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <button onclick="copyTable()">Copy tables</button>
+  <span id="msg"></span><br><br>
+  Click <b>Copy tables</b>, then in Confluence click into the page and press <b>Ctrl+V</b>.
+  Colours use Confluence's own palette so they survive the paste. Blank cells are the new labels (no tick/cross data yet).
+</div>
+
+<div id="holder"></div>
+
+<script>
+// Values: 1 = tick, 0 = cross, null = blank (new labels, no data yet)
+// Row: [label, market, supplier, windows, mac, playstore, site, ios, web, note, optional label/market colour override]
+// All colours are from the Confluence editor table palette so the paste keeps them.
+const INK = "#172b4d";
+const SECTIONS = [
+  { title: ".COM", banner: "#de350b", networks: [
+    { name: ".COM Liquidity", bg: "#ffbdad", rows: [
+      ["PartyPoker.com",    "United Kingdom", "Entain", 1,1,1,1,1,0, ""],
+      ["PartyPoker.com",    "Brazil",         "Entain", null,null,null,null,null,null, ""],
+      ["PartyPoker Finland","Finland",        "Entain", null,null,null,null,null,null, ""],
+      ["PartyPoker Malta",  "Malta",          "Entain", null,null,null,null,null,null, ""],
+      ["PartyPoker Denmark","Denmark",        "Entain", 1,1,1,1,1,0, ""],
+      ["PartyPoker Germany","Germany",        "Entain", 1,1,1,1,1,0, ""],
+      ["bpremium.de",       "Germany",        "Entain", 1,1,1,1,1,0, ""],
+      ["Bwin.com",          "United Kingdom", "Entain", 1,1,1,1,1,0, ""],
+      ["BWin Belgium",      "Belgium",        "Entain", 1,1,1,1,1,0, ""],
+      ["Bwin Denmark",      "Denmark",        "Entain", 1,1,1,1,1,0, ""],
+      ["BWin Greece",       "Greece",         "Entain", 1,0,1,1,1,0, ""],
+      ["Bwin Germany",      "Germany",        "Entain", 1,1,1,1,1,0, ""],
+      ["Bwin Bulgaria",     "Bulgaria",       "Entain", null,null,null,null,null,null, ""],
+      ["ladbrokes.be Poker","Belgium",        "Entain", null,null,null,null,null,null, ""],
+      ["sportingbet.gr",    "Greece",         "Entain", 1,0,1,1,1,0, ""],
+      ["vistabet.gr",       "Greece",         "Entain", 1,0,0,0,0,0, ""],
+      ["coral.co.uk",       "United Kingdom", "Entain", 1,0,0,0,0,0, ""],
+      ["ladbrokes.com",     "United Kingdom", "Entain", 1,1,1,1,1,0, ""],
+      ["optibet poker",     "Estonia",        "Entain", 1,1,1,1,1,0, ""],
+      ["optibet.lv poker",  "Latvia",         "Entain", 1,1,1,1,1,0, ""],
+      ["optibet.lt poker",  "Lithuania",      "Entain", 1,1,1,1,1,0, ""],
+      ["PartyPoker ON",     "Ontario",        "Entain", 1,1,1,1,1,0, "", "#ffc400"],
+      ["Bwin ON",           "Ontario",        "Entain", 1,1,1,1,1,0, "", "#ffc400"]
+    ]}
+  ]},
+  { title: "iPoker", banner: "#00875a", networks: [
+    { name: "Europe liquidity", bg: "#79f2c0", rows: [
+      ["partypoker.es", "Spain",  "Playtech", 1,1,1,1,1,0, ""],
+      ["partypoker.fr", "France", "Playtech", 1,1,1,1,1,0, ""],
+      ["bwin.es",       "Spain",  "Playtech", 1,1,1,1,1,0, ""],
+      ["bwin.fr",       "France", "Playtech", 1,1,1,1,1,0, ""]
+    ]},
+    { name: ".IT liquidity", bg: "#79e2f2", rows: [
+      ["giocodigitale.it", "Italy", "Playtech", 1,1,1,1,1,0, ""],
+      ["bwin.it",          "Italy", "Playtech", 1,1,1,1,1,0, ""],
+      ["eurobet.it",       "Italy", "Playtech", 1,1,1,1,1,0, ""]
+    ]}
+  ]},
+  { title: "US", banner: "#0747a6", networks: [
+    { name: "PA", bg: "#b3d4ff", rows: [
+      ["PA Borgata", "Pennsylvania", "Entain", 1,1,1,1,1,0, ""],
+      ["PA BetMGM",  "Pennsylvania", "Entain", 1,1,1,1,1,0, ""]
+    ]},
+    { name: "NJ", bg: "#ff5630", rows: [
+      ["NJ Party",   "New Jersey", "Entain", 1,1,1,1,1,0, ""],
+      ["NJ Borgata", "New Jersey", "Entain", 1,1,1,1,1,0, ""],
+      ["NJ BetMGM",  "New Jersey", "Entain", 1,1,1,1,1,0, ""]
+    ]},
+    { name: "MI", bg: "#c1c7d0", rows: [
+      ["MI BetMGM", "Michigan", "Entain", 1,1,1,1,1,0, ""]
+    ]},
+    { name: "Ontario (US)", bg: "#ffc400", rows: [
+      ["BetMGM ON", "Ontario", "Entain", 1,1,1,1,1,0, ""]
+    ]}
+  ]}
+];
+
+const SUPPLIER = { "Entain": "#998dd9", "Playtech": "#c1c7d0" };
+const GREY = "#f4f5f7";
+
+// Cell background written three ways so the Confluence editor picks one up
+const bg = c => ' bgcolor="'+c+'" data-cell-background="'+c+'" data-highlight-colour="'+c+'"';
+const B = "border:1px solid #c1c7d0;padding:6px 8px;";
+const mark = v => v === null ? '&nbsp;'
+  : v ? '<span style="color:#00875a;font-weight:700;">&#10004;</span>'
+      : '<span style="color:#de350b;font-weight:700;">&#10008;</span>';
+
+function buildSection(s) {
+  const total = s.networks.reduce((a, n) => a + n.rows.length, 0);
+  const W = [11,13,11,8,9,9,8,8,8,8,7]; // column widths (%)
+  let h = '<table data-layout="full-width" width="100%" style="border-collapse:collapse;width:100%;font-family:Arial,sans-serif;font-size:12px;"><colgroup>' +
+          W.map(w => '<col style="width:'+w+'%;" width="'+w+'%">').join('') + '</colgroup><thead>';
+  h += '<tr><th colspan="11"'+bg(s.banner)+' style="'+B+'background-color:'+s.banner+';color:#ffffff;font-size:15px;text-align:left;">'+s.title+' ('+total+' labels)</th></tr>';
+  h += '<tr>' +
+    '<th rowspan="2"'+bg(GREY)+' style="'+B+'background-color:'+GREY+';text-align:left;">Network</th>' +
+    '<th rowspan="2"'+bg(GREY)+' style="'+B+'background-color:'+GREY+';text-align:left;">Label</th>' +
+    '<th rowspan="2"'+bg(GREY)+' style="'+B+'background-color:'+GREY+';text-align:left;">Market</th>' +
+    '<th rowspan="2"'+bg(GREY)+' style="'+B+'background-color:'+GREY+';text-align:left;">Supplier</th>' +
+    '<th rowspan="2"'+bg(GREY)+' style="'+B+'background-color:'+GREY+';text-align:center;">Download Windows</th>' +
+    '<th rowspan="2"'+bg(GREY)+' style="'+B+'background-color:'+GREY+';text-align:center;">Download Mac</th>' +
+    '<th colspan="2"'+bg(GREY)+' style="'+B+'background-color:'+GREY+';text-align:center;">Android App</th>' +
+    '<th rowspan="2"'+bg(GREY)+' style="'+B+'background-color:'+GREY+';text-align:center;">iOS App</th>' +
+    '<th rowspan="2"'+bg(GREY)+' style="'+B+'background-color:'+GREY+';text-align:center;">Web App</th>' +
+    '<th rowspan="2"'+bg(GREY)+' style="'+B+'background-color:'+GREY+';text-align:left;">Notes</th></tr>';
+  h += '<tr><th'+bg(GREY)+' style="'+B+'background-color:'+GREY+';text-align:center;">Playstore</th><th'+bg(GREY)+' style="'+B+'background-color:'+GREY+';text-align:center;">Site</th></tr></thead><tbody>';
+  for (const n of s.networks) {
+    n.rows.forEach((r, i) => {
+      const lm = r[10] || n.bg;
+      h += '<tr>';
+      if (i === 0) h += '<td rowspan="'+n.rows.length+'"'+bg(n.bg)+' style="'+B+'vertical-align:top;background-color:'+n.bg+';color:'+INK+';">'+n.name+'</td>';
+      h += '<td'+bg(lm)+' style="'+B+'background-color:'+lm+';color:'+INK+';">'+r[0]+'</td>';
+      h += '<td'+bg(lm)+' style="'+B+'background-color:'+lm+';color:'+INK+';">'+r[1]+'</td>';
+      h += '<td'+bg(SUPPLIER[r[2]])+' style="'+B+'background-color:'+SUPPLIER[r[2]]+';color:'+INK+';">'+r[2]+'</td>';
+      for (let k = 3; k <= 8; k++) h += '<td style="'+B+'text-align:center;">'+mark(r[k])+'</td>';
+      h += '<td style="'+B+'">'+(r[9] || '&nbsp;')+'</td></tr>';
+    });
+  }
+  return h + '</tbody></table>';
+}
+
+document.getElementById('holder').innerHTML =
+  SECTIONS.map(buildSection).join('<p>&nbsp;</p>');
+
+function copyTable() {
+  const el = document.getElementById('holder');
+  const range = document.createRange();
+  range.selectNodeContents(el);
+  const sel = window.getSelection();
+  sel.removeAllRanges(); sel.addRange(range);
+  const ok = document.execCommand('copy');
+  sel.removeAllRanges();
+  document.getElementById('msg').textContent = ok ? 'Copied. Now paste into Confluence.' : 'Copy failed. Select the tables with the mouse and press Ctrl+C.';
+}
+</script>
+</body>
+</html>

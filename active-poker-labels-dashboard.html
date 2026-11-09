@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Active Poker Labels</title>
+<style>
+  :root {
+    --bg: #f4f5f7;
+    --panel: #ffffff;
+    --ink: #172b4d;
+    --ink-soft: #5e6c84;
+    --line: #dfe1e6;
+    --accent: #0052cc;
+    --com: #f6b0a0;        /* .COM Liquidity */
+    --com-soft: #fde9e4;
+    --eu: #7ee2b8;         /* Europe liquidity */
+    --it: #74d5e8;         /* .IT liquidity */
+    --pa: #aec6f5;         /* PA */
+    --nj: #f4523b;         /* NJ */
+    --mi: #c7cdd4;         /* MI */
+    --ont: #ffd23f;        /* Ontario (US – BetMGM ON) */
+    --supplier-entain: #8c7ae6;
+    --supplier-playtech: #c7cdd4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px;
+    background: var(--bg); color: var(--ink);
+    font: 13px/1.45 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 1200px; margin: 0 auto; }
+  header.page { margin-bottom: 16px; }
+  h1 { font-size: 22px; margin: 0 0 4px; color: var(--accent); }
+  .sub { color: var(--ink-soft); font-size: 12px; }
+
+  /* Big section banner for .COM / iPoker / US */
+  .sectionband {
+    margin: 26px 0 0; padding: 12px 18px; border-radius: 6px 6px 0 0;
+    color: #fff; font-size: 18px; font-weight: 800; letter-spacing: .4px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .sectionband .count { font-size: 12px; font-weight: 600; opacity: .9; }
+  .band-com    { background: linear-gradient(135deg, #c0392b, #e67e22); }
+  .band-ipoker { background: linear-gradient(135deg, #0b8457, #16a085); }
+  .band-us     { background: linear-gradient(135deg, #1b3a7a, #2c6fbf); }
+
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); margin-bottom: 4px; }
+  th, td { padding: 8px 12px; text-align: left; vertical-align: middle; border: 1px solid var(--line); }
+  thead th { font-size: 12px; font-weight: 700; color: var(--ink); background: #fafbfc; border-bottom: 2px solid var(--line); }
+  thead th.dl { text-align: center; }
+  td.network { font-weight: 700; color: #1b3a2b; vertical-align: top; }
+  td.label { color: var(--accent); font-weight: 600; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  td.supplier { font-weight: 500; }
+  .sup-entain { background: var(--supplier-entain); color: #fff; }
+  .sup-playtech { background: var(--supplier-playtech); color: #172b4d; }
+  td.dl { text-align: center; font-size: 15px; }
+  .ok { color: #1f9d55; font-weight: 700; }
+  .na { color: var(--ink-soft); font-weight: 600; font-size: 12px; }
+
+  /* network colour bands (sub-grouping inside each section) */
+  .net-com    { background: var(--com); }
+  .net-com-row td.label, .net-com-row td.market { background: var(--com-soft); }
+  .net-eu     { background: var(--eu); }
+  .net-eu-row td.label, .net-eu-row td.market { background: #d7f6e7; }
+  .net-it     { background: var(--it); }
+  .net-it-row td.label, .net-it-row td.market { background: #d6f3f9; }
+  .net-pa     { background: var(--pa); }
+  .net-pa-row td.label, .net-pa-row td.market { background: #e4ecfb; }
+  .net-nj     { background: var(--nj); color:#fff; }
+  .net-nj-row td.label, .net-nj-row td.market { background: #f4523b; color:#fff; }
+  .net-nj-row td.label { color:#fff; }
+  .net-mi     { background: var(--mi); }
+  .net-mi-row td.label, .net-mi-row td.market { background: #e8ebee; }
+  .net-ont    { background: var(--ont); }
+  .net-ont-row td.label, .net-ont-row td.market { background: #ffe88a; }
+
+  footer.page { margin-top: 24px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 11px; }
+
+  @media print { body { background:#fff; padding:0; } table { break-inside: auto; } tr { break-inside: avoid; } .sectionband { break-before: auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="page">
+  <h1>Active Poker Labels</h1>
+  <p class="sub">Live poker label / market / supplier matrix, grouped into three networks: .COM, iPoker and US. Last updated 28 Oct 2026.</p>
+</header>
+
+<!-- ================= .COM ================= -->
+<div class="sectionband band-com"><span>&#127758; .COM</span><span class="count">23 labels</span></div>
+<table>
+  <thead>
+    <tr><th>Network</th><th>Label</th><th>Market</th><th>Supplier</th><th class="dl">Download Windows</th></tr>
+  </thead>
+  <tbody>
+    <tr class="net-com-row"><td class="network net-com" rowspan="23">.COM Liquidity</td><td class="label">PartyPoker.com</td><td class="market">United Kingdom</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">PartyPoker.com</td><td class="market">Brazil</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">PartyPoker Finland</td><td class="market">Finland</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">PartyPoker Malta</td><td class="market">Malta</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">PartyPoker Denmark</td><td class="market">Denmark</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">PartyPoker Germany</td><td class="market">Germany</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">bpremium.de</td><td class="market">Germany</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">Bwin.com</td><td class="market">United Kingdom</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">BWin Belgium</td><td class="market">Belgium</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">Bwin Denmark</td><td class="market">Denmark</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">BWin Greece</td><td class="market">Greece</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">Bwin Germany</td><td class="market">Germany</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">Bwin Bulgaria</td><td class="market">Bulgaria</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">ladbrokes.be Poker</td><td class="market">Belgium</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">sportingbet.gr</td><td class="market">Greece</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">vistabet.gr</td><td class="market">Greece</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">coral.co.uk</td><td class="market">United Kingdom</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">ladbrokes.com</td><td class="market">United Kingdom</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">optibet poker</td><td class="market">Estonia</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">optibet.lv poker</td><td class="market">Latvia</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-com-row"><td class="label">optibet.lt poker</td><td class="market">Lithuania</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-ont-row"><td class="label">PartyPoker ON</td><td class="market">Ontario</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-ont-row"><td class="label">Bwin ON</td><td class="market">Ontario</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+  </tbody>
+</table>
+
+<!-- ================= iPoker ================= -->
+<div class="sectionband band-ipoker"><span>&#9824;&#65039; iPoker</span><span class="count">7 labels</span></div>
+<table>
+  <thead>
+    <tr><th>Network</th><th>Label</th><th>Market</th><th>Supplier</th><th class="dl">Download Windows</th></tr>
+  </thead>
+  <tbody>
+    <tr class="net-eu-row"><td class="network net-eu" rowspan="4">Europe liquidity</td><td class="label">partypoker.es</td><td class="market">Spain</td><td class="supplier sup-playtech">Playtech</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-eu-row"><td class="label">partypoker.fr</td><td class="market">France</td><td class="supplier sup-playtech">Playtech</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-eu-row"><td class="label">bwin.es</td><td class="market">Spain</td><td class="supplier sup-playtech">Playtech</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-eu-row"><td class="label">bwin.fr</td><td class="market">France</td><td class="supplier sup-playtech">Playtech</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-it-row"><td class="network net-it" rowspan="3">.IT liquidity</td><td class="label">giocodigitale.it</td><td class="market">Italy</td><td class="supplier sup-playtech">Playtech</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-it-row"><td class="label">bwin.it</td><td class="market">Italy</td><td class="supplier sup-playtech">Playtech</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-it-row"><td class="label">eurobet.it</td><td class="market">Italy</td><td class="supplier sup-playtech">Playtech</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+  </tbody>
+</table>
+
+<!-- ================= US ================= -->
+<div class="sectionband band-us"><span>&#127482;&#127480; US</span><span class="count">7 labels</span></div>
+<table>
+  <thead>
+    <tr><th>Network</th><th>Label</th><th>Market</th><th>Supplier</th><th class="dl">Download Windows</th></tr>
+  </thead>
+  <tbody>
+    <tr class="net-pa-row"><td class="network net-pa" rowspan="2">PA</td><td class="label">PA Borgata</td><td class="market">Pennsylvania</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-pa-row"><td class="label">PA BetMGM</td><td class="market">Pennsylvania</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-nj-row"><td class="network net-nj" rowspan="3">NJ</td><td class="label">NJ Party</td><td class="market">New Jersey</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-nj-row"><td class="label">NJ Borgata</td><td class="market">New Jersey</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-nj-row"><td class="label">NJ BetMGM</td><td class="market">New Jersey</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-mi-row"><td class="network net-mi" rowspan="1">MI</td><td class="label">MI BetMGM</td><td class="market">Michigan</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+    <tr class="net-ont-row"><td class="network net-ont" rowspan="1">Ontario (US)</td><td class="label">BetMGM ON</td><td class="market">Ontario</td><td class="supplier sup-entain">Entain</td><td class="dl"><span class="ok">&#10004;</span></td></tr>
+  </tbody>
+</table>
+
+<footer class="page">
+  <p>Active Poker Labels — grouped into .COM, iPoker and US networks. .COM includes PartyPoker ON and Bwin ON (Ontario, .COM labels); US includes BetMGM ON (Ontario, US label). Changes applied 28 Oct 2026: added PartyPoker.com (Brazil) and ladbrokes.be Poker (Belgium) under .COM; removed dankespil.dk and crystalbet.com.</p>
+</footer>
+
+</div>
+</body>
+</html>

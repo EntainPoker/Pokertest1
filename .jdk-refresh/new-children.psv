@@ -644,7 +644,7 @@ POK-45752|POK-45745|Story|JDK Upgrade - Java 7 to 8 E7 - Hand History & Other Co
 POK-45758|POK-41956|Story|[JDK] Dev testing eProtector HandHistory phase 4
 POK-45759|POK-41956|Story|[JDK] Dev Deployment eProtector HandHistory phase 4
 POK-45760|POK-41939|Story|Dev Testing — HRS — Phase 4
-POK-45768|POK-40379|Story|US Q2 JDK - Dev Testing & Deployment Poker.EProtector_Core - Phase 4
+POK-45768|POK-40379|Story|US Q2 JDK - Dev Testing & Poker.EProtector_Core - Phase 4
 POK-45770|POK-45745|Bug|Player 'in play' balance is not updated in the MAT area of the client
 POK-45771|POK-45745|Bug|Balance is not credited back for German users for leave table or unregister case
 POK-45775|POK-45745|Bug|Sorry unable to take you to that table is shown when trying to load MTCT tables
@@ -656,3 +656,28 @@ POK-45857|POK-40379|Bug|Cash game table is opening as blank for ontario brands i
 POK-45954|POK-45745|Bug|Spins Tournament got Cancelled after 50 idle Hands and the trny not getting Auto settled.
 POK-45968|POK-45745|Bug|Even though MTCT got completed tourney timer seems to run for a while and then end
 POK-45971|POK-45745|Bug|Cash gameplay is stuck at blinds posted state where booster is configured
+POK-46028|POK-41956|Story|[NFR] Investigate Java Upgrade Approach with Minimal Code Changes (Node-Level Configuration)
+POK-46050|POK-40379|Bug|Gameplay Not Starting After Taking a Seat
+POK-46061|POK-41956|Bug|Login Not Working in E7
+POK-46067|POK-41956|Story|[JDK] Production Deployment eProtector HandHistory phase 4
+POK-46068|POK-40379|Story|US Q2 JDK - Deployment & Testing Poker.EProtector_Core - Phase 4
+POK-46100|POK-40379|Story|Upgrade JRE8 to Latest Version on All UDCLL/QA8 Service Nodes
+POK-46103|POK-41956|Story|PPI Galaxy Production Coretto JRE Upgrade
+POK-46120|POK-45745|Story|JDK Upgrade - Java 7 to 8 E7 - Release Support
+POK-46148|POK-45745|Bug|UDCLL BO Down – Unable to Create Sit & Go Games and Tournaments
+POK-46150|POK-45745|Bug|HHO: No hands are detected even after playing hands
+POK-46153|POK-45745|Bug|STT tournaments are not displaying after creation and scheduling
+POK-46176|POK-41956|Story|[Dublin DC] JRE8 Migration — EPH Service Node
+POK-46177|POK-41956|Story|[US UDC] JRE8 Migration — EPH Service Node
+POK-46181|POK-41953|Task|[Dublin DC] JRE8 Migration — EPR Service Node
+POK-46182|POK-41952|Task|[Dublin DC] JRE8 Migration — EPS Service Node
+POK-46183|POK-41954|Task|[Dublin DC] JRE8 Migration — EPI Service Node
+POK-46184|POK-41955|Task|[Dublin DC] JRE8 Migration — EProtector Dashboard Node
+POK-46185|POK-41953|Task|[US UDC] JRE8 Migration — EPR Service Node
+POK-46186|POK-41952|Task|[US UDC] JRE8 Migration — EPS Service Node
+POK-46187|POK-41954|Task|[US UDC] JRE8 Migration — EPI Service Node
+POK-46188|POK-41955|Task|[US UDC] JRE8 Migration — EProtector Dashboard Node
+POK-46223|POK-45745|Bug|[PPNJ/Borgata NJ] HHO and My Tickets Pages Appear Blank in VC Client - Q81
+POK-46224|POK-45745|Bug|[BetMGM PA] HHO and My Tickets Pages Display in Black and White with Missing Icons - QA82(VC client)
+POK-46225|POK-45745|Bug|Pages appear in Black and White, Possibly Due to Dark Mode in the VC client - BetMGMMI(QA82)
+POK-46284|POK-41940|Story|HandHistory Migration in Dublin Production
