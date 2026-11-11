@@ -266,7 +266,10 @@ ${rows.length ? rows.map(r => row(r, extraFn ? extraFn(r) : null)).join('\n') : 
   </table>`;
   const groupRow = t => `      <tr><td colspan="5" class="none">${t} ↓</td></tr>`;
 
-  const s22State = s22Closed ? `closed ${dTime(s22End)} UTC` : `still active (ends ${dTime(s22End)} UTC)`;
+  const s22Overdue = !s22Closed && now > s22End;
+  const s22State = s22Closed ? `closed ${dTime(s22End)} UTC`
+    : s22Overdue ? `past its end date (${dTime(s22End)} UTC) but not yet closed in Jira`
+    : `still active (ends ${dTime(s22End)} UTC)`;
   const S5 = ['Status', 'Ticket', 'Description', 'Assignee', 'Pts'];
 
   let h = `<body>
