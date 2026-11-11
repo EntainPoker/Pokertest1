@@ -539,6 +539,7 @@ ${scriptM[0]}
 fs.writeFileSync(OUT, out);
 
 console.log('epics            :', epics.length, '(open', openEpics.length + ', closed', closedEpics.length + ')');
+console.log('new epics added  :', changed.newEpics.length ? changed.newEpics.join(', ') : 'none');
 console.log('epic rows changed:', changed.epics);
 console.log('child rows chgd  :', changed.children);
 console.log('children added   :', changed.added);
