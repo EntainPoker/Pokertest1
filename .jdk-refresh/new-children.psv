@@ -79,7 +79,7 @@ POK-40381|POK-40379|Story|ipoker Q2 JDK - EProtectorDashboardService
 POK-40386|POK-40379|Story|ipoker Q2 JDK - EProtectorHandHistory
 POK-40391|POK-40379|Story|ipoker Q2 JDK -EProtectorRuleService
 POK-40396|POK-40379|Story|ipoker Q2 JDK - EProtectorService
-POK-40401|POK-40379|Story|ipoker Q2 JDK - IGNITE_EPROTECTOR_SERVICE
+POK-40401|POK-41954|Story|ipoker Q2 JDK - IGNITE_EPROTECTOR_SERVICE
 POK-40406|POK-40379|Story|ipoker Q2 JDK - hhreplayer, eprotector-rule , eprotector-handhistory
 POK-40411|POK-40379|Story|ipoker Q2 JDK - Poker Integration Service
 POK-40416|POK-40379|Story|ipoker Q2 JDK - poker_mygame_service, EProtectorDashboardService

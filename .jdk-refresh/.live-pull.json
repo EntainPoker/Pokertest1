@@ -871,7 +871,7 @@
     {
         "key":  "POK-40379",
         "type":  "Epic",
-        "status":  "Implementation",
+        "status":  "Closed",
         "assignee":  "Lloyd Watts2",
         "sp":  null,
         "parent":  "PERF-1052",
@@ -926,10 +926,10 @@
     {
         "key":  "POK-40401",
         "type":  "Story",
-        "status":  "On Hold",
+        "status":  "Closed",
         "assignee":  "Michael Mcmahon",
         "sp":  3.0,
-        "parent":  "POK-40379",
+        "parent":  "POK-41954",
         "due":  "",
         "indEnd":  "",
         "summary":  "ipoker Q2 JDK - IGNITE_EPROTECTOR_SERVICE"
@@ -3159,7 +3159,7 @@
     {
         "key":  "POK-41811",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Vithal Mavuluri",
         "sp":  2.0,
         "parent":  "POK-40379",
@@ -3203,7 +3203,7 @@
     {
         "key":  "POK-41877",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Vithal Mavuluri",
         "sp":  2.0,
         "parent":  "POK-40379",
@@ -3236,7 +3236,7 @@
     {
         "key":  "POK-41880",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Vithal Mavuluri",
         "sp":  2.0,
         "parent":  "POK-40379",
@@ -7141,7 +7141,7 @@
     {
         "key":  "POK-42336",
         "type":  "Bug",
-        "status":  "Ready for Testing",
+        "status":  "Closed",
         "assignee":  "Anurag Gusain",
         "sp":  null,
         "parent":  "POK-40379",
@@ -7284,7 +7284,7 @@
     {
         "key":  "POK-43120",
         "type":  "Bug",
-        "status":  "Ready for Testing",
+        "status":  "Closed",
         "assignee":  "Puneet Mehta2",
         "sp":  null,
         "parent":  "POK-40379",

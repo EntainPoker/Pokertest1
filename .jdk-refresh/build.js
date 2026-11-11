@@ -204,7 +204,8 @@ const openEpics = [...openEpicsBase, ...movedToOpen];
 // Original JDK Epic section (its own group, above Open).
 const originalEpics = epics.filter(e => ORIGINAL_EPIC_KEYS.has(e.key));
 const jdkClosedEpics = allClosedEpics.filter(e => JDK_CLOSED_KEYS.has(e.key));
-const closedEpics = allClosedEpics.filter(e => !JDK_CLOSED_KEYS.has(e.key) && !MOVE_TO_OPEN_KEYS.has(e.key));
+// POK-40379 always lives in the Original JDK Epic section, even once it is Closed in Jira (closed 11 Nov 2026).
+const closedEpics = allClosedEpics.filter(e => !JDK_CLOSED_KEYS.has(e.key) && !MOVE_TO_OPEN_KEYS.has(e.key) && !ORIGINAL_EPIC_KEYS.has(e.key));
 
 // Open child tickets sitting inside Closed epics.
 // These render inside collapsed rows in the Closed section, so they are invisible
