@@ -170,6 +170,48 @@ for (const n of newKids) {
   changed.added++;
 }
 
+// ---------- 2b. re-home children to their LIVE parent epic ----------
+// The child list per epic is parsed from the previous HTML, so a ticket moved to another epic in Jira
+// would otherwise stay under its old epic forever. Use .live-pull.json (parent field) as the source of truth.
+//  - live parent is an epic on this dashboard  -> move the row there
+//  - live parent is NOT on this dashboard       -> drop the row (it has left the JDK epics)
+//  - ticket not in the live pull at all         -> left where it is (reported)
+const REHOME_DRY = process.argv.includes('--rehome-dry');
+const livePath = path.join(__dirname, '.live-pull.json');
+const liveParent = new Map();
+if (fs.existsSync(livePath)) {
+  const live = JSON.parse(fs.readFileSync(livePath, 'utf8').replace(/^\uFEFF/, ''));
+  for (const i of live) liveParent.set(i.key, i.parent || '');
+}
+const rehome = { moved: [], dropped: [], notLive: [] };
+if (liveParent.size) {
+  for (const e of epics) {
+    const keep = [];
+    for (const c of e.children) {
+      if (!liveParent.has(c.key)) { rehome.notLive.push(`${c.key} (under ${e.key})`); keep.push(c); continue; }
+      const lp = liveParent.get(c.key);
+      if (lp === e.key) { keep.push(c); continue; }
+      const target = epicByKey.get(lp);
+      if (target) { rehome.moved.push({ c, from: e.key, to: lp }); }
+      else { rehome.dropped.push(`${c.key} ${e.key} -> ${lp || 'no parent'}`); }
+    }
+    if (!REHOME_DRY) e.children = keep;
+  }
+  if (!REHOME_DRY) {
+    for (const m of rehome.moved) {
+      const t = epicByKey.get(m.to);
+      if (!t.children.some(x => x.key === m.c.key)) t.children.push(m.c);
+    }
+  }
+}
+console.log(`re-home ${REHOME_DRY ? '(DRY RUN) ' : ''}  : moved ${rehome.moved.length}, dropped ${rehome.dropped.length}, not in live pull ${rehome.notLive.length}`);
+if (REHOME_DRY || process.argv.includes('--rehome-verbose')) {
+  for (const m of rehome.moved) console.log(`  MOVE ${m.c.key} ${m.from} -> ${m.to} | ${strip(m.c.summaryHtml).slice(0, 70)}`);
+  for (const d of rehome.dropped) console.log(`  DROP ${d}`);
+  for (const n of rehome.notLive) console.log(`  NOT-LIVE ${n}`);
+}
+if (REHOME_DRY) { console.log('dry run only - no files written'); process.exit(0); }
+
 // ---------- 3. recompute rollups ----------
 for (const e of epics) {
   e.tickets = e.children.length;
