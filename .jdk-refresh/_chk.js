@@ -1,15 +1,11 @@
-const { execSync } = require('child_process');
-const load = (rev) => {
-  const txt = execSync(`git show ${rev}:.jdk-refresh/.live-pull.json`, { cwd: __dirname + '/..', maxBuffer: 1 << 26 }).toString().replace(/^\uFEFF/, '');
-  return new Map(JSON.parse(txt).map(i => [i.key, i]));
-};
-const A = load('f409720'), B = load('f8fe9d7');
-const sp = i => parseFloat(i && i.sp) || 0;
-let tA = 0, tB = 0; for (const i of A.values()) tA += sp(i); for (const i of B.values()) tB += sp(i);
-console.log(`total SP in pull: before=${tA} after=${tB}`);
-const rows = [];
-for (const k of new Set([...A.keys(), ...B.keys()])) {
-  const a = A.get(k), b = B.get(k);
-  if (sp(a) !== sp(b) || (!!a !== !!b)) rows.push(`${k} | SP ${a ? sp(a) : 'absent'} -> ${b ? sp(b) : 'absent'} | ${(b || a).status} | parent ${(b || a).parent} | ${(b || a).summary.trim().slice(0, 60)}`);
-}
-console.log(rows.length + ' tickets with SP change or added/removed:'); rows.forEach(r => console.log('  ' + r));
+const fs = require('fs');
+const TOKEN = fs.readFileSync('C:/Users/Lloyd.Watts2/OneDrive - Entain Group/Desktop/Kiro Incident Reports/token.txt', 'utf8').trim();
+const H = { Authorization: 'Basic ' + Buffer.from('lloyd.watts2@entaingroup.com:' + TOKEN).toString('base64'), Accept: 'application/json' };
+(async () => {
+  for (const k of ['POK-41415', 'POK-41503', 'POK-41188']) {
+    const d = await (await fetch(`https://entain.atlassian.net/rest/api/3/issue/${k}/changelog?maxResults=100`, { headers: H })).json();
+    console.log('== ' + k);
+    for (const h of d.values.filter(h => new Date(h.created) >= new Date('2026-11-09')))
+      for (const x of h.items) console.log(`  ${h.created.slice(0, 19)} | ${h.author ? h.author.displayName : '?'} | ${x.field}: ${x.fromString} -> ${x.toString}`);
+  }
+})();
