@@ -194,7 +194,7 @@ const noEst = list => list.filter(r => r.sp == null).map(r => r.key);
     if (olderKeys.has(k) || k === 'POK-44488') tags.push(['grey', 'from older backlog']);
     const r = mk(I[k], tags); r.addedLabel = a.label; return r;
   }).sort(byStatus);
-  const removed = puntedKeys.filter(k => I[k]).map(k => { const r = mk(I[k]); r.removedLabel = removedInfo(k); return r; }).sort(byStatus);
+  const removed = puntedKeys.filter(k => I[k]).map(k => { const r = mk(I[k], added.has(k) ? [['blue', 'added mid-sprint, then removed']] : []); r.removedLabel = removedInfo(k); return r; }).sort(byStatus);
 
   // ---- Outcome ----
   const midTag = k => added.has(k) ? [['blue', 'mid-sprint add']] : [];
