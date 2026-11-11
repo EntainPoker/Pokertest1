@@ -1,0 +1,4 @@
+S.No	Service	Cache Name	Key Type	Value Type	Eviction	Consistency	Searchable	Pattern	DB Fallback	Drop-in Mode	Comments
+1	MailService	MAIL_PROPS_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+2	MailService	MAIL_CONFIG_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+3	MailService	mailingcache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	

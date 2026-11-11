@@ -1,0 +1,962 @@
+S.No	Service	Cache Name	Key Type	Value Type	Eviction	Consistency	Searchable	Pattern	DB Fallback	Drop-in Mode	Comments
+1	Jarvis-Workflow-Service	jwsCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+2	PAMService	COUNTRY_TARGETED_PAM_ARTICLE_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+3	PAMService	MY_ACCOUNT_TEMPLATES_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+4	PAMService	COMMON_BLOCKED_PAM_ARTICLE_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+5	PAMService	COMMON_PAM_ARTICLE_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+6	PAMService	BLOCKED_COUNTRIES_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+7	PAMService	BASEHTMLS_PAM_ARTICLE_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+8	BackOffice	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+9	BackOffice	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+10	BackOffice	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+11	BackOffice	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+12	BackOffice	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+13	BackOffice	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+14	BackOffice	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+15	BackOffice	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+16	BackOffice	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+17	BackOffice	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+18	BackOffice	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+19	MailService	MAIL_PROPS_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+20	MailService	MAIL_CONFIG_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+21	MailService	mailingcache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+22	PokerCrmLayer	AccountNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+23	PokerCrmLayer	AccountNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+24	PokerCrmLayer	AccountNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+25	PokerCrmLayer	ScreenNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+26	PokerCrmLayer	ScreenNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+27	PokerCrmLayer	AccountNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+28	PokerCrmLayer	ScreenNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+29	PokerCrmLayer	ScreenNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+30	PokerCrmLayer	Sessions	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+31	PokerCrmLayer	UserStates	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+32	PokerCrmLayer	UserProfiles	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+33	PokerCrmLayer	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+34	PokerCrmLayer	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+35	PokerCrmLayer	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+36	PokerCrmLayer	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+37	PokerCrmLayer	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+38	PokerCrmLayer	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+39	PokerCrmLayer	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+40	PokerCrmLayer	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+41	PokerCrmLayer	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+42	PokerCrmLayer	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+43	PokerCrmLayer	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+44	PokerCrmLayer	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+45	PWFS	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+46	PWFS	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+47	PWFS	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+48	PWFS	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+49	PWFS	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+50	PWFS	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+51	PWFS	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+52	PWFS	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+53	PWFS	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+54	PWFS	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+55	PWFS	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+56	PWFS	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+57	ConnectionService.Gaming(poker)	ScreenNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+58	ConnectionService.Gaming(poker)	AnonymousSessions_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+59	ConnectionService.Gaming(poker)	ScreenNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+60	ConnectionService.Gaming(poker)	AccountNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+61	ConnectionService.Gaming(poker)	ScreenNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+62	ConnectionService.Gaming(poker)	AnonymousSessions_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+63	ConnectionService.Gaming(poker)	Sessions	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+64	ConnectionService.Gaming(poker)	UserProfiles	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+65	ConnectionService.Gaming(poker)	AccountNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+66	ConnectionService.Gaming(poker)	AccountNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+67	ConnectionService.Gaming(poker)	AccountNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+68	ConnectionService.Gaming(poker)	AccountNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+69	ConnectionService.Gaming(poker)	AnonymousSessions_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+70	ConnectionService.Gaming(poker)	ScreenNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+71	ConnectionService.Gaming(poker)	ScreenNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+72	ConnectionService.Gaming(poker)	UserStates	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+73	ConnectionService.Gaming(poker)	ScreenNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+74	ConnectionService.Gaming(poker)	AccountNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+75	ConnectionService.Gaming(poker)	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+76	ConnectionService.Gaming(poker)	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+77	ConnectionService.Gaming(poker)	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+78	ConnectionService.Gaming(poker)	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+79	ConnectionService.Gaming(poker)	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+80	ConnectionService.Gaming(poker)	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+81	ConnectionService.Gaming(poker)	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+82	ConnectionService.Gaming(poker)	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+83	ConnectionService.Gaming(poker)	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+84	ConnectionService.Gaming(poker)	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+85	ConnectionService.Gaming(poker)	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+86	ConnectionService.Gaming(poker)	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+87	ConnectionService.Gaming(poker)	CSIDCache	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+88	ConnectionService.Gaming(poker)	blockedIp-cache	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+89	ConnectionService.NonGaming(poker)	ScreenNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+90	ConnectionService.NonGaming(poker)	AnonymousSessions_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+91	ConnectionService.NonGaming(poker)	ScreenNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+92	ConnectionService.NonGaming(poker)	AccountNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+93	ConnectionService.NonGaming(poker)	ScreenNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+94	ConnectionService.NonGaming(poker)	AnonymousSessions_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+95	ConnectionService.NonGaming(poker)	Sessions	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+96	ConnectionService.NonGaming(poker)	UserProfiles	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+97	ConnectionService.NonGaming(poker)	AccountNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+98	ConnectionService.NonGaming(poker)	AccountNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+99	ConnectionService.NonGaming(poker)	AccountNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+100	ConnectionService.NonGaming(poker)	AccountNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+101	ConnectionService.NonGaming(poker)	AnonymousSessions_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+102	ConnectionService.NonGaming(poker)	ScreenNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+103	ConnectionService.NonGaming(poker)	ScreenNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+104	ConnectionService.NonGaming(poker)	UserStates	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+105	ConnectionService.NonGaming(poker)	ScreenNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+106	ConnectionService.NonGaming(poker)	AccountNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+107	ConnectionService.NonGaming(poker)	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+108	ConnectionService.NonGaming(poker)	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+109	ConnectionService.NonGaming(poker)	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+110	ConnectionService.NonGaming(poker)	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+111	ConnectionService.NonGaming(poker)	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+112	ConnectionService.NonGaming(poker)	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+113	ConnectionService.NonGaming(poker)	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+114	ConnectionService.NonGaming(poker)	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+115	ConnectionService.NonGaming(poker)	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+116	ConnectionService.NonGaming(poker)	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+117	ConnectionService.NonGaming(poker)	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+118	ConnectionService.NonGaming(poker)	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+119	ConnectionService.NonGaming(poker)	CSIDCache	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+120	ConnectionService.NonGaming(poker)	blockedIp-cache	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+121	BingoGamingService	GENERIC_USER_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+122	BingoGamingService	bingoGameCompleteEventDataCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+123	pokerPlaytechIntegration	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+124	pokerPlaytechIntegration	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+125	pokerPlaytechIntegration	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+126	pokerPlaytechIntegration	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+127	pokerPlaytechIntegration	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+128	pokerPlaytechIntegration	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+129	pokerPlaytechIntegration	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+130	pokerPlaytechIntegration	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+131	pokerPlaytechIntegration	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+132	pokerPlaytechIntegration	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+133	pokerPlaytechIntegration	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+134	pokerPlaytechIntegration	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+135	pokerPlaytechIntegration	PokerRgCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+136	pokerPlaytechIntegration	TransactionData	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+137	pokerPlaytechIntegration	WalletSessionVsTransaction	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+138	pokerPlaytechIntegration	userProfile	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+139	pokerPlaytechIntegration	WalletSession	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+140	pokerPlaytechIntegration	AccountNameVsAccountId	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+141	pokerPlaytechIntegration	ClientIPAdress	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+142	pokerPlaytechIntegration	RequestCount	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+143	PokerRNGService	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+144	PokerRNGService	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+145	PokerRNGService	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+146	PokerRNGService	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+147	PokerRNGService	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+148	PokerRNGService	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+149	PokerRNGService	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+150	PokerRNGService	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+151	PokerRNGService	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+152	PokerRNGService	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+153	PokerRNGService	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+154	PokerRNGService	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+155	MTCT Controller	MTSG_LOAD_INDEX_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+156	MTCT Controller	poolSettlementCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+157	MTCT Controller	GermanWagerLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+158	MTCT Controller	arjelHHAckCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+159	MTCT Controller	CHALLENGE_DETAILS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+160	MTCT Controller	GlobalWaitList	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+161	MTCT Controller	brmCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+162	MTCT Controller	PairTableRequest	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+163	MTCT Controller	arjelHHCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+164	MTCT Controller	UserLoginDuration	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+165	MTCT Controller	UserLoginDuration	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+166	MTCT Controller	MTCTWriteBehindCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+167	MTCT Controller	PokerClubNames	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+168	MTCT Controller	arjelClientRequestCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+169	MTCT Controller	TableStakesDetailsCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+170	MTCT Controller	KickedOutPlayersCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+171	MTCT Controller	PlayerPairVisibleGTPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+172	MTCT Controller	ItaliaFastForwardBDSummaryCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+173	MTCT Controller	MTSG_LOCK_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+174	MTCT Controller	failedWriteBehindGamesDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+175	MTCT Controller	SERVER_CONTAINERID_CHALLENGE_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+176	MTCT Controller	PLAYER_CHALLENGE_DETAIL_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+177	MTCT Controller	betLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+178	MTCT Controller	Table2SettlementStatusMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+179	MTCT Controller	MTTTournamentLobbyCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+180	MTCT Controller	PLAY_USERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+181	MTCT Controller	FOTableTracker	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+182	MTCT Controller	PlayerPairDataPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+183	MTCT Controller	NISafeCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+184	MTCT Controller	rcpuCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+185	MTCT Controller	GlobalWaitListUsers	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+186	MTCT Controller	slCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+187	MTCT Controller	PlayerLevelCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+188	MTCT Controller	Table2StatusMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+189	MTCT Controller	COMMON_LOCK_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+190	MTCT Controller	PlayerWaitingPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+191	MTCT Controller	franceSessionLimitcache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+192	MTCT Controller	PoolWalletCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+193	MTCT Controller	rgCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+194	MTCT Controller	franceSessionLimitcache_v1	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+195	MTCT Controller	MTSG_START_STOP_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+196	MTCT Controller	FP_CONTAINERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+197	MTCT Controller	WriteBehindCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+198	MTCT Controller	Table2EntryLossMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+199	MTCT Controller	Entries2SummaryMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+200	MTCT Controller	Container2PoolMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+201	MTCT Controller	entry2SettlementBalanceCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+202	MTCT Controller	PokerRealityCheckPlayerStatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+203	MTCT Controller	partnerBrandTxIdCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+204	MTCT Controller	arjelSeatDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+205	MTCT Controller	bountyKickoutCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+206	MTCT Controller	table2CloseGameMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+207	MTCT Controller	ontarioBetLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+208	MTCT Controller	SERVER_TO_MAX_PLAYERS_ALLOWED	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+209	MTCT Controller	GeoLocationCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+210	MTCT Controller	Player2GtidMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+211	MTCT Controller	GermanWagerLimitCache_V1	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+212	MTCT Controller	userVsGameSessionCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+213	MTCT Controller	Pool2StatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+214	MTCT Controller	User2EntriesMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+215	MTCT Controller	Pool2TablesMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+216	MTCT Controller	Pool2UsersMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+217	MTCT Controller	UserClubs	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+218	MTCT Controller	UpdateStatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+219	MTCT Controller	esCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+220	MTCT Controller	ATHPlayerStrikeCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+221	MTCT Controller	MTSG_CONTAINERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+222	MTCT Controller	Container2PeerMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+223	MTCT Controller	entrySettlementDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+224	MTCT Controller	Player2ProtectionInfoCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+225	MTCT Controller	FP_LOAD_INDEX_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+226	MTCT Controller	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+227	MTCT Controller	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+228	MTCT Controller	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+229	MTCT Controller	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+230	MTCT Controller	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+231	MTCT Controller	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+232	MTCT Controller	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+233	MTCT Controller	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+234	MTCT Controller	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+235	MTCT Controller	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+236	MTCT Controller	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+237	MTCT Controller	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+238	MTCT Gameserver	POOL_DETAILS_CACHE_FOR_CONTROLLER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+239	MTCT Gameserver	POOL_STATS_CACHE_FOR_CONTROLLER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+240	MTCT Gameserver	POOL_PLAYERS_CACHE_FOR_CONTROLLER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+241	MTCT Gameserver	POOL_FU_CACHE_FOR_ALL	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+242	MTCT Gameserver	POOL_FU_CACHE_FOR_ALL_OTHER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+243	MTCT Gameserver	DUMMY_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+244	MTCT Gameserver	POOL_PLAYERS_CACHE_FOR_ALL	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+245	MTCT Gameserver	POOL_PLAYERS_CACHE_FOR_ALL_OTHER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+246	MTCT Gameserver	POOL_INFO_CACHE_FOR_ALL	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+247	MTCT Gameserver	POOL_INFO_CACHE_FOR_ALL_OTHER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+248	MTCT Gameserver	SNAPSHOT_MAP	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+249	MTCT Gameserver	userCategoryCachePOKER	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+250	MTCT Gameserver	UCID_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+251	MTCT Gameserver	MTSG_LOAD_INDEX_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+252	MTCT Gameserver	poolSettlementCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+253	MTCT Gameserver	GermanWagerLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+254	MTCT Gameserver	arjelHHAckCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+255	MTCT Gameserver	CHALLENGE_DETAILS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+256	MTCT Gameserver	GlobalWaitList	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+257	MTCT Gameserver	brmCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+258	MTCT Gameserver	PairTableRequest	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+259	MTCT Gameserver	arjelHHCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+260	MTCT Gameserver	UserLoginDuration	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+261	MTCT Gameserver	UserLoginDuration	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+262	MTCT Gameserver	MTCTWriteBehindCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+263	MTCT Gameserver	PokerClubNames	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+264	MTCT Gameserver	arjelClientRequestCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+265	MTCT Gameserver	TableStakesDetailsCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+266	MTCT Gameserver	KickedOutPlayersCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+267	MTCT Gameserver	PlayerPairVisibleGTPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+268	MTCT Gameserver	ItaliaFastForwardBDSummaryCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+269	MTCT Gameserver	MTSG_LOCK_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+270	MTCT Gameserver	failedWriteBehindGamesDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+271	MTCT Gameserver	SERVER_CONTAINERID_CHALLENGE_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+272	MTCT Gameserver	PLAYER_CHALLENGE_DETAIL_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+273	MTCT Gameserver	betLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+274	MTCT Gameserver	Table2SettlementStatusMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+275	MTCT Gameserver	MTTTournamentLobbyCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+276	MTCT Gameserver	PLAY_USERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+277	MTCT Gameserver	FOTableTracker	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+278	MTCT Gameserver	PlayerPairDataPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+279	MTCT Gameserver	NISafeCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+280	MTCT Gameserver	rcpuCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+281	MTCT Gameserver	GlobalWaitListUsers	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+282	MTCT Gameserver	slCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+283	MTCT Gameserver	PlayerLevelCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+284	MTCT Gameserver	Table2StatusMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+285	MTCT Gameserver	COMMON_LOCK_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+286	MTCT Gameserver	PlayerWaitingPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+287	MTCT Gameserver	franceSessionLimitcache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+288	MTCT Gameserver	PoolWalletCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+289	MTCT Gameserver	rgCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+290	MTCT Gameserver	franceSessionLimitcache_v1	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+291	MTCT Gameserver	MTSG_START_STOP_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+292	MTCT Gameserver	FP_CONTAINERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+293	MTCT Gameserver	WriteBehindCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+294	MTCT Gameserver	Table2EntryLossMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+295	MTCT Gameserver	Entries2SummaryMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+296	MTCT Gameserver	Container2PoolMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+297	MTCT Gameserver	entry2SettlementBalanceCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+298	MTCT Gameserver	PokerRealityCheckPlayerStatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+299	MTCT Gameserver	partnerBrandTxIdCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+300	MTCT Gameserver	arjelSeatDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+301	MTCT Gameserver	bountyKickoutCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+302	MTCT Gameserver	table2CloseGameMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+303	MTCT Gameserver	ontarioBetLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+304	MTCT Gameserver	SERVER_TO_MAX_PLAYERS_ALLOWED	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+305	MTCT Gameserver	GeoLocationCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+306	MTCT Gameserver	Player2GtidMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+307	MTCT Gameserver	GermanWagerLimitCache_V1	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+308	MTCT Gameserver	userVsGameSessionCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+309	MTCT Gameserver	Pool2StatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+310	MTCT Gameserver	User2EntriesMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+311	MTCT Gameserver	Pool2TablesMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+312	MTCT Gameserver	Pool2UsersMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+313	MTCT Gameserver	UserClubs	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+314	MTCT Gameserver	UpdateStatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+315	MTCT Gameserver	esCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+316	MTCT Gameserver	ATHPlayerStrikeCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+317	MTCT Gameserver	MTSG_CONTAINERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+318	MTCT Gameserver	Container2PeerMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+319	MTCT Gameserver	entrySettlementDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+320	MTCT Gameserver	Player2ProtectionInfoCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+321	MTCT Gameserver	FP_LOAD_INDEX_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+322	MTCT Gameserver	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+323	MTCT Gameserver	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+324	MTCT Gameserver	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+325	MTCT Gameserver	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+326	MTCT Gameserver	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+327	MTCT Gameserver	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+328	MTCT Gameserver	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+329	MTCT Gameserver	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+330	MTCT Gameserver	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+331	MTCT Gameserver	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+332	MTCT Gameserver	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+333	MTCT Gameserver	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+334	MTCT Gameserver	ScreenNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+335	MTCT Gameserver	AnonymousSessions_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+336	MTCT Gameserver	ScreenNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+337	MTCT Gameserver	AccountNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+338	MTCT Gameserver	ScreenNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+339	MTCT Gameserver	AnonymousSessions_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+340	MTCT Gameserver	Sessions	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+341	MTCT Gameserver	UserProfiles	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+342	MTCT Gameserver	AccountNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+343	MTCT Gameserver	AccountNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+344	MTCT Gameserver	AccountNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+345	MTCT Gameserver	AccountNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+346	MTCT Gameserver	AnonymousSessions_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+347	MTCT Gameserver	ScreenNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+348	MTCT Gameserver	ScreenNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+349	MTCT Gameserver	UserStates	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+350	MTCT Gameserver	ScreenNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+351	MTCT Gameserver	AccountNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+352	PokerMyGameService	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+353	PokerMyGameService	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+354	PokerMyGameService	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+355	PokerMyGameService	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+356	PokerMyGameService	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+357	PokerMyGameService	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+358	PokerMyGameService	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+359	PokerMyGameService	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+360	PokerMyGameService	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+361	PokerMyGameService	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+362	PokerMyGameService	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+363	PokerMyGameService	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+364	PokerHHProService	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+365	PokerHHProService	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+366	PokerHHProService	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+367	PokerHHProService	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+368	PokerHHProService	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+369	PokerHHProService	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+370	PokerHHProService	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+371	PokerHHProService	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+372	PokerHHProService	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+373	PokerHHProService	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+374	PokerHHProService	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+375	PokerHHProService	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+376	PokerHHCacheService	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+377	PokerHHCacheService	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+378	PokerHHCacheService	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+379	PokerHHCacheService	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+380	PokerHHCacheService	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+381	PokerHHCacheService	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+382	PokerHHCacheService	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+383	PokerHHCacheService	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+384	PokerHHCacheService	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+385	PokerHHCacheService	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+386	PokerHHCacheService	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+387	PokerHHCacheService	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+388	FFGameServer	MTSG_LOAD_INDEX_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+389	FFGameServer	poolSettlementCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+390	FFGameServer	GermanWagerLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+391	FFGameServer	arjelHHAckCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+392	FFGameServer	CHALLENGE_DETAILS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+393	FFGameServer	GlobalWaitList	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+394	FFGameServer	brmCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+395	FFGameServer	PairTableRequest	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+396	FFGameServer	arjelHHCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+397	FFGameServer	UserLoginDuration	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+398	FFGameServer	UserLoginDuration	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+399	FFGameServer	MTCTWriteBehindCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+400	FFGameServer	PokerClubNames	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+401	FFGameServer	arjelClientRequestCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+402	FFGameServer	TableStakesDetailsCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+403	FFGameServer	KickedOutPlayersCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+404	FFGameServer	PlayerPairVisibleGTPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+405	FFGameServer	ItaliaFastForwardBDSummaryCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+406	FFGameServer	MTSG_LOCK_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+407	FFGameServer	failedWriteBehindGamesDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+408	FFGameServer	SERVER_CONTAINERID_CHALLENGE_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+409	FFGameServer	PLAYER_CHALLENGE_DETAIL_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+410	FFGameServer	betLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+411	FFGameServer	Table2SettlementStatusMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+412	FFGameServer	MTTTournamentLobbyCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+413	FFGameServer	PLAY_USERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+414	FFGameServer	FOTableTracker	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+415	FFGameServer	PlayerPairDataPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+416	FFGameServer	NISafeCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+417	FFGameServer	rcpuCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+418	FFGameServer	GlobalWaitListUsers	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+419	FFGameServer	slCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+420	FFGameServer	PlayerLevelCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+421	FFGameServer	Table2StatusMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+422	FFGameServer	COMMON_LOCK_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+423	FFGameServer	PlayerWaitingPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+424	FFGameServer	franceSessionLimitcache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+425	FFGameServer	PoolWalletCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+426	FFGameServer	rgCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+427	FFGameServer	franceSessionLimitcache_v1	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+428	FFGameServer	MTSG_START_STOP_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+429	FFGameServer	FP_CONTAINERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+430	FFGameServer	WriteBehindCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+431	FFGameServer	Table2EntryLossMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+432	FFGameServer	Entries2SummaryMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+433	FFGameServer	Container2PoolMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+434	FFGameServer	entry2SettlementBalanceCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+435	FFGameServer	PokerRealityCheckPlayerStatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+436	FFGameServer	partnerBrandTxIdCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+437	FFGameServer	arjelSeatDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+438	FFGameServer	bountyKickoutCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+439	FFGameServer	table2CloseGameMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+440	FFGameServer	ontarioBetLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+441	FFGameServer	SERVER_TO_MAX_PLAYERS_ALLOWED	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+442	FFGameServer	GeoLocationCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+443	FFGameServer	Player2GtidMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+444	FFGameServer	GermanWagerLimitCache_V1	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+445	FFGameServer	userVsGameSessionCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+446	FFGameServer	Pool2StatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+447	FFGameServer	User2EntriesMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+448	FFGameServer	Pool2TablesMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+449	FFGameServer	Pool2UsersMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+450	FFGameServer	UserClubs	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+451	FFGameServer	UpdateStatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+452	FFGameServer	esCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+453	FFGameServer	ATHPlayerStrikeCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+454	FFGameServer	MTSG_CONTAINERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+455	FFGameServer	Container2PeerMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+456	FFGameServer	entrySettlementDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+457	FFGameServer	Player2ProtectionInfoCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+458	FFGameServer	FP_LOAD_INDEX_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+459	FFGameServer	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+460	FFGameServer	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+461	FFGameServer	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+462	FFGameServer	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+463	FFGameServer	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+464	FFGameServer	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+465	FFGameServer	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+466	FFGameServer	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+467	FFGameServer	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+468	FFGameServer	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+469	FFGameServer	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+470	FFGameServer	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+471	FFGameServer	ScreenNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+472	FFGameServer	AnonymousSessions_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+473	FFGameServer	ScreenNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+474	FFGameServer	AccountNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+475	FFGameServer	ScreenNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+476	FFGameServer	AnonymousSessions_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+477	FFGameServer	Sessions	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+478	FFGameServer	UserProfiles	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+479	FFGameServer	AccountNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+480	FFGameServer	AccountNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+481	FFGameServer	AccountNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+482	FFGameServer	AccountNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+483	FFGameServer	AnonymousSessions_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+484	FFGameServer	ScreenNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+485	FFGameServer	ScreenNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+486	FFGameServer	UserStates	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+487	FFGameServer	ScreenNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+488	FFGameServer	AccountNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+489	FFGameServer	POOL_DETAILS_CACHE_FOR_CONTROLLER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+490	FFGameServer	POOL_STATS_CACHE_FOR_CONTROLLER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+491	FFGameServer	POOL_PLAYERS_CACHE_FOR_CONTROLLER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+492	FFGameServer	POOL_FU_CACHE_FOR_ALL	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+493	FFGameServer	POOL_FU_CACHE_FOR_ALL_OTHER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+494	FFGameServer	DUMMY_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+495	FFGameServer	POOL_PLAYERS_CACHE_FOR_ALL	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+496	FFGameServer	POOL_PLAYERS_CACHE_FOR_ALL_OTHER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+497	FFGameServer	POOL_INFO_CACHE_FOR_ALL	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+498	FFGameServer	POOL_INFO_CACHE_FOR_ALL_OTHER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+499	FFGameServer	SNAPSHOT_MAP	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+500	FFGameServer	userCategoryCachePOKER	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+501	FFGameServer	UCID_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+502	SNGGameServer	MTSG_LOAD_INDEX_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+503	SNGGameServer	poolSettlementCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+504	SNGGameServer	GermanWagerLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+505	SNGGameServer	arjelHHAckCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+506	SNGGameServer	CHALLENGE_DETAILS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+507	SNGGameServer	GlobalWaitList	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+508	SNGGameServer	brmCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+509	SNGGameServer	PairTableRequest	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+510	SNGGameServer	arjelHHCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+511	SNGGameServer	UserLoginDuration	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+512	SNGGameServer	UserLoginDuration	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+513	SNGGameServer	MTCTWriteBehindCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+514	SNGGameServer	PokerClubNames	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+515	SNGGameServer	arjelClientRequestCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+516	SNGGameServer	TableStakesDetailsCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+517	SNGGameServer	KickedOutPlayersCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+518	SNGGameServer	PlayerPairVisibleGTPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+519	SNGGameServer	ItaliaFastForwardBDSummaryCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+520	SNGGameServer	MTSG_LOCK_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+521	SNGGameServer	failedWriteBehindGamesDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+522	SNGGameServer	SERVER_CONTAINERID_CHALLENGE_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+523	SNGGameServer	PLAYER_CHALLENGE_DETAIL_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+524	SNGGameServer	betLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+525	SNGGameServer	Table2SettlementStatusMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+526	SNGGameServer	MTTTournamentLobbyCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+527	SNGGameServer	PLAY_USERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+528	SNGGameServer	FOTableTracker	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+529	SNGGameServer	PlayerPairDataPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+530	SNGGameServer	NISafeCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+531	SNGGameServer	rcpuCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+532	SNGGameServer	GlobalWaitListUsers	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+533	SNGGameServer	slCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+534	SNGGameServer	PlayerLevelCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+535	SNGGameServer	Table2StatusMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+536	SNGGameServer	COMMON_LOCK_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+537	SNGGameServer	PlayerWaitingPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+538	SNGGameServer	franceSessionLimitcache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+539	SNGGameServer	PoolWalletCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+540	SNGGameServer	rgCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+541	SNGGameServer	franceSessionLimitcache_v1	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+542	SNGGameServer	MTSG_START_STOP_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+543	SNGGameServer	FP_CONTAINERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+544	SNGGameServer	WriteBehindCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+545	SNGGameServer	Table2EntryLossMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+546	SNGGameServer	Entries2SummaryMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+547	SNGGameServer	Container2PoolMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+548	SNGGameServer	entry2SettlementBalanceCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+549	SNGGameServer	PokerRealityCheckPlayerStatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+550	SNGGameServer	partnerBrandTxIdCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+551	SNGGameServer	arjelSeatDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+552	SNGGameServer	bountyKickoutCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+553	SNGGameServer	table2CloseGameMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+554	SNGGameServer	ontarioBetLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+555	SNGGameServer	SERVER_TO_MAX_PLAYERS_ALLOWED	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+556	SNGGameServer	GeoLocationCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+557	SNGGameServer	Player2GtidMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+558	SNGGameServer	GermanWagerLimitCache_V1	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+559	SNGGameServer	userVsGameSessionCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+560	SNGGameServer	Pool2StatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+561	SNGGameServer	User2EntriesMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+562	SNGGameServer	Pool2TablesMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+563	SNGGameServer	Pool2UsersMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+564	SNGGameServer	UserClubs	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+565	SNGGameServer	UpdateStatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+566	SNGGameServer	esCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+567	SNGGameServer	ATHPlayerStrikeCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+568	SNGGameServer	MTSG_CONTAINERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+569	SNGGameServer	Container2PeerMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+570	SNGGameServer	entrySettlementDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+571	SNGGameServer	Player2ProtectionInfoCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+572	SNGGameServer	FP_LOAD_INDEX_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+573	SNGGameServer	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+574	SNGGameServer	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+575	SNGGameServer	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+576	SNGGameServer	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+577	SNGGameServer	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+578	SNGGameServer	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+579	SNGGameServer	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+580	SNGGameServer	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+581	SNGGameServer	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+582	SNGGameServer	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+583	SNGGameServer	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+584	SNGGameServer	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+585	SNGGameServer	ScreenNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+586	SNGGameServer	AnonymousSessions_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+587	SNGGameServer	ScreenNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+588	SNGGameServer	AccountNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+589	SNGGameServer	ScreenNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+590	SNGGameServer	AnonymousSessions_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+591	SNGGameServer	Sessions	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+592	SNGGameServer	UserProfiles	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+593	SNGGameServer	AccountNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+594	SNGGameServer	AccountNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+595	SNGGameServer	AccountNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+596	SNGGameServer	AccountNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+597	SNGGameServer	AnonymousSessions_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+598	SNGGameServer	ScreenNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+599	SNGGameServer	ScreenNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+600	SNGGameServer	UserStates	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+601	SNGGameServer	ScreenNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+602	SNGGameServer	AccountNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+603	SNGGameServer	POOL_DETAILS_CACHE_FOR_CONTROLLER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+604	SNGGameServer	POOL_STATS_CACHE_FOR_CONTROLLER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+605	SNGGameServer	POOL_PLAYERS_CACHE_FOR_CONTROLLER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+606	SNGGameServer	POOL_FU_CACHE_FOR_ALL	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+607	SNGGameServer	POOL_FU_CACHE_FOR_ALL_OTHER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+608	SNGGameServer	DUMMY_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+609	SNGGameServer	POOL_PLAYERS_CACHE_FOR_ALL	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+610	SNGGameServer	POOL_PLAYERS_CACHE_FOR_ALL_OTHER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+611	SNGGameServer	POOL_INFO_CACHE_FOR_ALL	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+612	SNGGameServer	POOL_INFO_CACHE_FOR_ALL_OTHER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+613	SNGGameServer	SNAPSHOT_MAP	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+614	SNGGameServer	userCategoryCachePOKER	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+615	SNGGameServer	UCID_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+616	GSCT Controller	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+617	GSCT Controller	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+618	GSCT Controller	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+619	GSCT Controller	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+620	GSCT Controller	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+621	GSCT Controller	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+622	GSCT Controller	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+623	GSCT Controller	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+624	GSCT Controller	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+625	GSCT Controller	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+626	GSCT Controller	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+627	GSCT Controller	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+628	GSCT Controller	MTSG_LOAD_INDEX_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+629	GSCT Controller	poolSettlementCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+630	GSCT Controller	GermanWagerLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+631	GSCT Controller	arjelHHAckCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+632	GSCT Controller	CHALLENGE_DETAILS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+633	GSCT Controller	GlobalWaitList	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+634	GSCT Controller	brmCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+635	GSCT Controller	PairTableRequest	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+636	GSCT Controller	arjelHHCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+637	GSCT Controller	UserLoginDuration	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+638	GSCT Controller	UserLoginDuration	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+639	GSCT Controller	MTCTWriteBehindCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+640	GSCT Controller	PokerClubNames	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+641	GSCT Controller	arjelClientRequestCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+642	GSCT Controller	TableStakesDetailsCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+643	GSCT Controller	KickedOutPlayersCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+644	GSCT Controller	PlayerPairVisibleGTPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+645	GSCT Controller	ItaliaFastForwardBDSummaryCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+646	GSCT Controller	MTSG_LOCK_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+647	GSCT Controller	failedWriteBehindGamesDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+648	GSCT Controller	SERVER_CONTAINERID_CHALLENGE_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+649	GSCT Controller	PLAYER_CHALLENGE_DETAIL_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+650	GSCT Controller	betLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+651	GSCT Controller	Table2SettlementStatusMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+652	GSCT Controller	MTTTournamentLobbyCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+653	GSCT Controller	PLAY_USERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+654	GSCT Controller	FOTableTracker	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+655	GSCT Controller	PlayerPairDataPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+656	GSCT Controller	NISafeCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+657	GSCT Controller	rcpuCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+658	GSCT Controller	GlobalWaitListUsers	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+659	GSCT Controller	slCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+660	GSCT Controller	PlayerLevelCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+661	GSCT Controller	Table2StatusMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+662	GSCT Controller	COMMON_LOCK_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+663	GSCT Controller	PlayerWaitingPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+664	GSCT Controller	franceSessionLimitcache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+665	GSCT Controller	PoolWalletCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+666	GSCT Controller	rgCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+667	GSCT Controller	franceSessionLimitcache_v1	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+668	GSCT Controller	MTSG_START_STOP_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+669	GSCT Controller	FP_CONTAINERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+670	GSCT Controller	WriteBehindCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+671	GSCT Controller	Table2EntryLossMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+672	GSCT Controller	Entries2SummaryMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+673	GSCT Controller	Container2PoolMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+674	GSCT Controller	entry2SettlementBalanceCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+675	GSCT Controller	PokerRealityCheckPlayerStatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+676	GSCT Controller	partnerBrandTxIdCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+677	GSCT Controller	arjelSeatDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+678	GSCT Controller	bountyKickoutCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+679	GSCT Controller	table2CloseGameMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+680	GSCT Controller	ontarioBetLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+681	GSCT Controller	SERVER_TO_MAX_PLAYERS_ALLOWED	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+682	GSCT Controller	GeoLocationCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+683	GSCT Controller	Player2GtidMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+684	GSCT Controller	GermanWagerLimitCache_V1	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+685	GSCT Controller	userVsGameSessionCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+686	GSCT Controller	Pool2StatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+687	GSCT Controller	User2EntriesMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+688	GSCT Controller	Pool2TablesMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+689	GSCT Controller	Pool2UsersMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+690	GSCT Controller	UserClubs	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+691	GSCT Controller	UpdateStatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+692	GSCT Controller	esCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+693	GSCT Controller	ATHPlayerStrikeCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+694	GSCT Controller	MTSG_CONTAINERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+695	GSCT Controller	Container2PeerMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+696	GSCT Controller	entrySettlementDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+697	GSCT Controller	Player2ProtectionInfoCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+698	GSCT Controller	FP_LOAD_INDEX_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+699	CashGameServer	MTSG_LOAD_INDEX_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+700	CashGameServer	poolSettlementCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+701	CashGameServer	GermanWagerLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+702	CashGameServer	arjelHHAckCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+703	CashGameServer	CHALLENGE_DETAILS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+704	CashGameServer	GlobalWaitList	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+705	CashGameServer	brmCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+706	CashGameServer	PairTableRequest	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+707	CashGameServer	arjelHHCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+708	CashGameServer	UserLoginDuration	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+709	CashGameServer	UserLoginDuration	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+710	CashGameServer	MTCTWriteBehindCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+711	CashGameServer	PokerClubNames	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+712	CashGameServer	arjelClientRequestCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+713	CashGameServer	TableStakesDetailsCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+714	CashGameServer	KickedOutPlayersCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+715	CashGameServer	PlayerPairVisibleGTPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+716	CashGameServer	ItaliaFastForwardBDSummaryCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+717	CashGameServer	MTSG_LOCK_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+718	CashGameServer	failedWriteBehindGamesDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+719	CashGameServer	SERVER_CONTAINERID_CHALLENGE_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+720	CashGameServer	PLAYER_CHALLENGE_DETAIL_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+721	CashGameServer	betLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+722	CashGameServer	Table2SettlementStatusMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+723	CashGameServer	MTTTournamentLobbyCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+724	CashGameServer	PLAY_USERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+725	CashGameServer	FOTableTracker	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+726	CashGameServer	PlayerPairDataPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+727	CashGameServer	NISafeCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+728	CashGameServer	rcpuCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+729	CashGameServer	GlobalWaitListUsers	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+730	CashGameServer	slCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+731	CashGameServer	PlayerLevelCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+732	CashGameServer	Table2StatusMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+733	CashGameServer	COMMON_LOCK_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+734	CashGameServer	PlayerWaitingPerStake	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+735	CashGameServer	franceSessionLimitcache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+736	CashGameServer	PoolWalletCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+737	CashGameServer	rgCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+738	CashGameServer	franceSessionLimitcache_v1	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+739	CashGameServer	MTSG_START_STOP_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+740	CashGameServer	FP_CONTAINERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+741	CashGameServer	WriteBehindCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+742	CashGameServer	Table2EntryLossMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+743	CashGameServer	Entries2SummaryMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+744	CashGameServer	Container2PoolMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+745	CashGameServer	entry2SettlementBalanceCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+746	CashGameServer	PokerRealityCheckPlayerStatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+747	CashGameServer	partnerBrandTxIdCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+748	CashGameServer	arjelSeatDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+749	CashGameServer	bountyKickoutCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+750	CashGameServer	table2CloseGameMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+751	CashGameServer	ontarioBetLimitCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+752	CashGameServer	SERVER_TO_MAX_PLAYERS_ALLOWED	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+753	CashGameServer	GeoLocationCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+754	CashGameServer	Player2GtidMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+755	CashGameServer	GermanWagerLimitCache_V1	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+756	CashGameServer	userVsGameSessionCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+757	CashGameServer	Pool2StatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+758	CashGameServer	User2EntriesMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+759	CashGameServer	Pool2TablesMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+760	CashGameServer	Pool2UsersMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+761	CashGameServer	UserClubs	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+762	CashGameServer	UpdateStatusCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+763	CashGameServer	esCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+764	CashGameServer	ATHPlayerStrikeCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+765	CashGameServer	MTSG_CONTAINERS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+766	CashGameServer	Container2PeerMappingCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+767	CashGameServer	entrySettlementDataCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+768	CashGameServer	Player2ProtectionInfoCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+769	CashGameServer	FP_LOAD_INDEX_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+770	CashGameServer	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+771	CashGameServer	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+772	CashGameServer	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+773	CashGameServer	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+774	CashGameServer	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+775	CashGameServer	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+776	CashGameServer	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+777	CashGameServer	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+778	CashGameServer	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+779	CashGameServer	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+780	CashGameServer	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+781	CashGameServer	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+782	CashGameServer	ScreenNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+783	CashGameServer	AnonymousSessions_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+784	CashGameServer	ScreenNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+785	CashGameServer	AccountNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+786	CashGameServer	ScreenNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+787	CashGameServer	AnonymousSessions_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+788	CashGameServer	Sessions	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+789	CashGameServer	UserProfiles	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+790	CashGameServer	AccountNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+791	CashGameServer	AccountNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+792	CashGameServer	AccountNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+793	CashGameServer	AccountNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+794	CashGameServer	AnonymousSessions_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+795	CashGameServer	ScreenNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+796	CashGameServer	ScreenNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+797	CashGameServer	UserStates	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+798	CashGameServer	ScreenNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+799	CashGameServer	AccountNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+800	CashGameServer	POOL_DETAILS_CACHE_FOR_CONTROLLER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+801	CashGameServer	POOL_STATS_CACHE_FOR_CONTROLLER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+802	CashGameServer	POOL_PLAYERS_CACHE_FOR_CONTROLLER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+803	CashGameServer	POOL_FU_CACHE_FOR_ALL	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+804	CashGameServer	POOL_FU_CACHE_FOR_ALL_OTHER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+805	CashGameServer	DUMMY_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+806	CashGameServer	POOL_PLAYERS_CACHE_FOR_ALL	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+807	CashGameServer	POOL_PLAYERS_CACHE_FOR_ALL_OTHER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+808	CashGameServer	POOL_INFO_CACHE_FOR_ALL	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+809	CashGameServer	POOL_INFO_CACHE_FOR_ALL_OTHER	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+810	CashGameServer	SNAPSHOT_MAP	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+811	CashGameServer	userCategoryCachePOKER	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+812	CashGameServer	UCID_CACHE	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+813	PokerDataService	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+814	PokerDataService	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+815	PokerDataService	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+816	PokerDataService	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+817	PokerDataService	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+818	PokerDataService	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+819	PokerDataService	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+820	PokerDataService	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+821	PokerDataService	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+822	PokerDataService	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+823	PokerDataService	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+824	PokerDataService	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+825	PokerDataService	DUMMY_PDS_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+826	PokerDataService	ACTIVE_PDS_TYPE_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+827	PokerDaimondBalance	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+828		addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+829		serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+830		serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+831		serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+832		classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+833		serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+834		serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+835		containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+836		commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+837		containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+838		interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+839	PokerLobbyService	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+840	PokerLobbyService	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+841	PokerLobbyService	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+842	PokerLobbyService	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+843	PokerLobbyService	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+844	PokerLobbyService	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+845	PokerLobbyService	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+846	PokerLobbyService	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+847	PokerLobbyService	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+848	PokerLobbyService	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+849	PokerLobbyService	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+850	PokerLobbyService	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+851	PokerLobbyService	ScreenNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+852	PokerLobbyService	AnonymousSessions_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+853	PokerLobbyService	ScreenNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+854	PokerLobbyService	AccountNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+855	PokerLobbyService	ScreenNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+856	PokerLobbyService	AnonymousSessions_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+857	PokerLobbyService	Sessions	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+858	PokerLobbyService	UserProfiles	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+859	PokerLobbyService	AccountNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+860	PokerLobbyService	AccountNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+861	PokerLobbyService	AccountNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+862	PokerLobbyService	AccountNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+863	PokerLobbyService	AnonymousSessions_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+864	PokerLobbyService	ScreenNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+865	PokerLobbyService	ScreenNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+866	PokerLobbyService	UserStates	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+867	PokerLobbyService	ScreenNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+868	PokerLobbyService	AccountNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+869	PokerLobbyService	playerVsLobbyType	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+870	PokerLobbyService	userVsCriteria	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+871	PokerLobbyService	userVsTrnyCriteria	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+872	PokerLobbyService	userVsTrnyCountCriteria	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+873	PokerLobbyService	userVsSNGJPFeedCriteria	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+874	PokerLobbyService	userVsSNGJPFeedCriteria	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+875	PokerLobbyService	userVsFeaturedTableCriteria	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+876	PokerLobbyService	userVsServiceId	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+877	PokerLobbyService	serviceIdVsUsers	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+878	PokerLobbyService	userVsTourneyPlayerCriteria	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+879	PokerLobbyService	KPIWriteBehindCache	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+880	Bots Detection	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+881	Bots Detection	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+882	Bots Detection	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+883	Bots Detection	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+884	Bots Detection	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+885	Bots Detection	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+886	Bots Detection	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+887	Bots Detection	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+888	Bots Detection	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+889	Bots Detection	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+890	Bots Detection	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+891	Bots Detection	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+892	Bots Detection	ScreenNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+893	Bots Detection	AnonymousSessions_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+894	Bots Detection	ScreenNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+895	Bots Detection	AccountNames_CASINO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+896	Bots Detection	ScreenNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+897	Bots Detection	AnonymousSessions_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+898	Bots Detection	Sessions	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+899	Bots Detection	UserProfiles	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+900	Bots Detection	AccountNames_BINGO	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+901	Bots Detection	AccountNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+902	Bots Detection	AccountNames_POKER	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+903	Bots Detection	AccountNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+904	Bots Detection	AnonymousSessions_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+905	Bots Detection	ScreenNames_BACKGAMMON	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+906	Bots Detection	ScreenNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+907	Bots Detection	UserStates	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+908	Bots Detection	ScreenNames_NOTIFICATIONSERVERSERVICE	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+909	Bots Detection	AccountNames_POKERCRM	String	Object	Eternal	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Session SoT
+910	ClubManager	PokerClubNames	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+911	ClubManager	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+912	ClubManager	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+913	ClubManager	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+914	ClubManager	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+915	ClubManager	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+916	ClubManager	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+917	ClubManager	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+918	ClubManager	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+919	ClubManager	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+920	ClubManager	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+921	ClubManager	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+922	ClubManager	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+923	EPS	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+924	EPS	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+925	EPS	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+926	EPS	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+927	EPS	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+928	EPS	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+929	EPS	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+930	EPS	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+931	EPS	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+932	EPS	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+933	EPS	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+934	EPS	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+935	GamStopBatchService	CONFIG_METADATA	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+936	GamStopBatchService	CONFIG_VALUES	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	
+937	BotsPHope	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+938	BotsPHope	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+939	BotsPHope	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+940	BotsPHope	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+941	BotsPHope	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+942	BotsPHope	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+943	BotsPHope	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+944	BotsPHope	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+945	BotsPHope	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+946	BotsPHope	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+947	BotsPHope	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+948	BotsPHope	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+949	PokerUtilityService	PUS_MAIL_LOCK_CACHE	String	Object	TTI	Strong	No	Cache-aside (no fallback)	No	4-Phased Migration	Poker game state
+950	PokerUtilityService	nodeLeftCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+951	PokerUtilityService	addNodeCache	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+952	PokerUtilityService	serviceTypeIdAndRecevierIdVsServiceUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+953	PokerUtilityService	serviceInterfaceNversionVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+954	PokerUtilityService	serviceTypeIdVsRemoteLookup	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+955	PokerUtilityService	classIdVsServiceTypeIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+956	PokerUtilityService	serviceTypeIdVsUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+957	PokerUtilityService	serviceIdVsUrl	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+958	PokerUtilityService	containerIdVsServiceUrls	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+959	PokerUtilityService	commonClassesIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+960	PokerUtilityService	containerIdVsServiceTypeIdNRecevierIds	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
+961	PokerUtilityService	interfaceNVersionVsDCInfo	String	Object	Eternal	Eventual	No	Cache-aside	Yes (DB)	QUERY_ONLY_REDIS	Service Registry
