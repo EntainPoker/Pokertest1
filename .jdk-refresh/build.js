@@ -115,7 +115,14 @@ const sumUpd = fs.existsSync(path.join(__dirname, 'summaries.psv'))
   ? new Map(psv('summaries.psv').map(r => [r.key, r.summary]))
   : new Map();
 
-const changed = { epics: 0, children: 0, added: 0 };
+const changed = { epics: 0, children: 0, added: 0, newEpics: [] };
+// New epics: any epic in the live pull (epics.psv) that is not yet in the HTML gets a fresh row.
+// Its children are then attached by the new-children step below. Once rendered, later builds parse it like any other epic.
+for (const [k, u] of epicUpd) {
+  if (epics.some(e => e.key === k)) continue;
+  epics.push({ key: k, summaryHtml: esc(sumUpd.get(k) || k), status: u.status, assignee: u.assignee, epicSp: u.sp || '', target: '', children: [] });
+  changed.newEpics.push(k);
+}
 const epicByKey = new Map(epics.map(e => [e.key, e]));
 
 for (const e of epics) {
