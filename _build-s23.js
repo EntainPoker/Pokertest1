@@ -309,7 +309,7 @@ ${table(['Status', 'Ticket', 'Description', 'Added to S22', 'Assignee', 'Pts'], 
 </section>
 
 <section class="block">
-  <h2>Tickets removed from Sprint 22 (were on at start, later removed)</h2>
+  <h2>Tickets removed from Sprint 22 after it started</h2>
   <p class="hint">From the Sprint 22 report's removed (punted) bucket.${removed.length ? '' : ' Nothing was taken out of Sprint 22 after it started.'}</p>
   <div class="note">
     <strong>Planned for Sprint 22 but not on the board at start</strong>: these were on the Sprint 22 planning page and the changelog shows why they're missing.
