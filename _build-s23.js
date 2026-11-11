@@ -190,6 +190,7 @@ const noEst = list => list.filter(r => r.sp == null).map(r => r.key);
   const addedRows = [...added].filter(k => I[k]).map(k => {
     const a = addedInfo(k); const tags = [];
     if (a.fromS23) tags.push(['grey', 'moved from S23']);
+    if (puntedKeys.includes(k)) tags.push(['amber', 'removed again ' + removedInfo(k)]);
     if (olderKeys.has(k) || k === 'POK-44488') tags.push(['grey', 'from older backlog']);
     const r = mk(I[k], tags); r.addedLabel = a.label; return r;
   }).sort(byStatus);
