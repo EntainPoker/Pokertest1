@@ -763,3 +763,5 @@ POK-46224|Bug|[BetMGM PA] HHO and My Tickets Pages Display in Black and White wi
 POK-46225|Bug|Pages appear in Black and White, Possibly Due to Dark Mode in the VC client - BetMGMMI(QA82)
 POK-46284|Story|HandHistory Migration in Dublin Production
 POK-46417|Story|JDK - Remaining JRE tickets
+POK-46423|Story|[Dublin DC] Production Deployment With JRE — PHP — Phase 4
+POK-46424|Story|[Dublin DC] Production Deployment JRE version 8— PPI — Phase 4
