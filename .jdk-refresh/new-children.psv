@@ -608,6 +608,9 @@ POK-43853|POK-42069|Bug|In ppcom brand observing each transaction is displaying 
 POK-43910|POK-41939|Bug|In Bwines - Unable to take seat in cash games and session limits page is not displaying in Cash table 
 POK-43913|POK-42069|Bug|High Value GPP mails are not getting triggered for the MTCTs.
 POK-43932|POK-42065|Bug|Tournaments are moving to crash pause after loading tables from BO in staging 
+POK-43955|POK-46416|Story|COM Q2 JDK - pokerboadmin - Phase 0-2
+POK-43957|POK-46416|Story|.COM Q2 JDK - pokerboadmin - Phase 3
+POK-43958|POK-46416|Story|.COM Q2 JDK - pokerboadmin - Phase 4
 POK-43979|POK-41938|Story|.COM Q2 JDK - PWFS - US Deployment and Testing ( US only Revert changes / Bug fix)
 POK-43994|POK-41940|Story|JDK - ROW Deployment of poker_hhprocservice
 POK-43996|POK-41940|Story|US JDK - Mongo Migration TLS enabled code changes and dev testing in staging
@@ -656,14 +659,21 @@ POK-45971|POK-45745|Bug|Cash gameplay is stuck at blinds posted state where boos
 POK-46028|POK-41956|Story|[NFR] Investigate Java Upgrade Approach with Minimal Code Changes (Node-Level Configuration)
 POK-46050|POK-40379|Bug|Gameplay Not Starting After Taking a Seat
 POK-46061|POK-41956|Bug|Login Not Working in E7
+POK-46064|POK-46063|Story|[Poker] JDK Upgrade — Java7 to 8 upgrade - Dublin play services upgrade 
+POK-46065|POK-46063|Story|[Poker] JDK Upgrade — Java7 to 8 upgrade - E7 play services upgrade
+POK-46066|POK-46063|Story|[Poker] JDK Upgrade — Java7 to 8 upgrade - Testing support play services
 POK-46067|POK-41956|Story|[JDK] Production Deployment eProtector HandHistory phase 4
 POK-46068|POK-40379|Story|US Q2 JDK - Deployment & Testing Poker.EProtector_Core - Phase 4
+POK-46074|POK-46063|Story|[Poker] JDK Upgrade — Java7 to 8 upgrade - Code Sync between Prod to Git
+POK-46075|POK-46063|Story|[Poker] JDK Upgrade — Java7 to 8 upgrade - EProtector services migration to JRE8
+POK-46076|POK-46063|Story|[Poker] JDK Upgrade — Java7 to 8 upgrade - 
 POK-46100|POK-40379|Story|Upgrade JRE8 to Latest Version on All UDCLL/QA8 Service Nodes
 POK-46103|POK-41956|Story|PPI Galaxy Production Coretto JRE Upgrade
 POK-46120|POK-45745|Story|JDK Upgrade - Java 7 to 8 E7 - Release Support
 POK-46148|POK-45745|Bug|UDCLL BO Down – Unable to Create Sit & Go Games and Tournaments
 POK-46150|POK-45745|Bug|HHO: No hands are detected even after playing hands
 POK-46153|POK-45745|Bug|STT tournaments are not displaying after creation and scheduling
+POK-46169|POK-46168|Story|[Poker] JDK Upgrade — Java7 to 8 upgrade - qa2ha/audit setup  services upgrade
 POK-46176|POK-41956|Story|[Dublin DC] JRE8 Migration — EPH Service Node
 POK-46177|POK-41956|Story|[US UDC] JRE8 Migration — EPH Service Node
 POK-46181|POK-41953|Task|[Dublin DC] JRE8 Migration — EPR Service Node
@@ -677,6 +687,9 @@ POK-46188|POK-41955|Task|[US UDC] JRE8 Migration — EProtector Dashboard Node
 POK-46223|POK-45745|Bug|[PPNJ/Borgata NJ] HHO and My Tickets Pages Appear Blank in VC Client - Q81
 POK-46224|POK-45745|Bug|[BetMGM PA] HHO and My Tickets Pages Display in Black and White with Missing Icons - QA82(VC client)
 POK-46225|POK-45745|Bug|Pages appear in Black and White, Possibly Due to Dark Mode in the VC client - BetMGMMI(QA82)
+POK-46258|POK-46168|Story|[Poker] JDK Upgrade — Java7 to 8 upgrade - qa2ha/audit setup stability 
+POK-46259|POK-46168|Story|[Poker] JDK Upgrade — Java7 to 8 upgrade - qa2ha/audit Java updgrade
+POK-46260|POK-46168|Story|[Poker] JDK Upgrade — Aux services Phase 4 deployment
 POK-46284|POK-41940|Story|HandHistory Migration in Dublin Production
 POK-46417|POK-40379|Story|JDK - Remaining JRE tickets 
 POK-46423|POK-42075|Story|[Dublin DC] Production Deployment With JRE — PHP — Phase 4

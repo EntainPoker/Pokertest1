@@ -2950,9 +2950,9 @@
     {
         "key":  "POK-41532",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Unassigned",
-        "sp":  0.0,
+        "sp":  null,
         "parent":  "POK-42065",
         "due":  "",
         "indEnd":  "",
@@ -7612,6 +7612,39 @@
         "summary":  "Tournaments are moving to crash pause after loading tables from BO in staging "
     },
     {
+        "key":  "POK-43955",
+        "type":  "Story",
+        "status":  "Open",
+        "assignee":  "Vithal Mavuluri",
+        "sp":  2.0,
+        "parent":  "POK-46416",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "COM Q2 JDK - pokerboadmin - Phase 0-2"
+    },
+    {
+        "key":  "POK-43957",
+        "type":  "Story",
+        "status":  "Open",
+        "assignee":  "Vithal Mavuluri",
+        "sp":  2.0,
+        "parent":  "POK-46416",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  ".COM Q2 JDK - pokerboadmin - Phase 3"
+    },
+    {
+        "key":  "POK-43958",
+        "type":  "Story",
+        "status":  "Open",
+        "assignee":  "Vithal Mavuluri",
+        "sp":  2.0,
+        "parent":  "POK-46416",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  ".COM Q2 JDK - pokerboadmin - Phase 4"
+    },
+    {
         "key":  "POK-43979",
         "type":  "Story",
         "status":  "Closed",
@@ -8151,6 +8184,50 @@
         "summary":  "Login Not Working in E7"
     },
     {
+        "key":  "POK-46063",
+        "type":  "Epic",
+        "status":  "New",
+        "assignee":  "Rajendra Prasad Kathera",
+        "sp":  null,
+        "parent":  "PERF-1052",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Poker] JDK Upgrade — Java7 to 8 upgrade - play services rollout"
+    },
+    {
+        "key":  "POK-46064",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Vithal Mavuluri",
+        "sp":  3.0,
+        "parent":  "POK-46063",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Poker] JDK Upgrade — Java7 to 8 upgrade - Dublin play services upgrade "
+    },
+    {
+        "key":  "POK-46065",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Naupada Kishan Patnaik",
+        "sp":  3.0,
+        "parent":  "POK-46063",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Poker] JDK Upgrade — Java7 to 8 upgrade - E7 play services upgrade"
+    },
+    {
+        "key":  "POK-46066",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Bharani Kumar Adusumilli",
+        "sp":  3.0,
+        "parent":  "POK-46063",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Poker] JDK Upgrade — Java7 to 8 upgrade - Testing support play services"
+    },
+    {
         "key":  "POK-46067",
         "type":  "Story",
         "status":  "Closed",
@@ -8171,6 +8248,39 @@
         "due":  "",
         "indEnd":  "",
         "summary":  "US Q2 JDK - Deployment \u0026 Testing Poker.EProtector_Core - Phase 4"
+    },
+    {
+        "key":  "POK-46074",
+        "type":  "Story",
+        "status":  "Open",
+        "assignee":  "Vithal Mavuluri",
+        "sp":  3.0,
+        "parent":  "POK-46063",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Poker] JDK Upgrade — Java7 to 8 upgrade - Code Sync between Prod to Git"
+    },
+    {
+        "key":  "POK-46075",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Vithal Mavuluri",
+        "sp":  3.0,
+        "parent":  "POK-46063",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Poker] JDK Upgrade — Java7 to 8 upgrade - EProtector services migration to JRE8"
+    },
+    {
+        "key":  "POK-46076",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Rajendra Prasad Kathera",
+        "sp":  1.0,
+        "parent":  "POK-46063",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Poker] JDK Upgrade — Java7 to 8 upgrade - "
     },
     {
         "key":  "POK-46100",
@@ -8237,6 +8347,28 @@
         "due":  "",
         "indEnd":  "",
         "summary":  "STT tournaments are not displaying after creation and scheduling"
+    },
+    {
+        "key":  "POK-46168",
+        "type":  "Epic",
+        "status":  "New",
+        "assignee":  "Lloyd Watts2",
+        "sp":  null,
+        "parent":  "PERF-1052",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Poker] JDK Upgrade — Java7 to 8 upgrade - All Services"
+    },
+    {
+        "key":  "POK-46169",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Naupada Kishan Patnaik",
+        "sp":  1.0,
+        "parent":  "POK-46168",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Poker] JDK Upgrade — Java7 to 8 upgrade - qa2ha/audit setup  services upgrade"
     },
     {
         "key":  "POK-46176",
@@ -8382,6 +8514,39 @@
         "summary":  "Pages appear in Black and White, Possibly Due to Dark Mode in the VC client - BetMGMMI(QA82)"
     },
     {
+        "key":  "POK-46258",
+        "type":  "Story",
+        "status":  "Open",
+        "assignee":  "Naupada Kishan Patnaik",
+        "sp":  2.0,
+        "parent":  "POK-46168",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Poker] JDK Upgrade — Java7 to 8 upgrade - qa2ha/audit setup stability "
+    },
+    {
+        "key":  "POK-46259",
+        "type":  "Story",
+        "status":  "Closed",
+        "assignee":  "Naupada Kishan Patnaik",
+        "sp":  null,
+        "parent":  "POK-46168",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Poker] JDK Upgrade — Java7 to 8 upgrade - qa2ha/audit Java updgrade"
+    },
+    {
+        "key":  "POK-46260",
+        "type":  "Story",
+        "status":  "Open",
+        "assignee":  "Naupada Kishan Patnaik",
+        "sp":  2.0,
+        "parent":  "POK-46168",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "[Poker] JDK Upgrade — Aux services Phase 4 deployment"
+    },
+    {
         "key":  "POK-46284",
         "type":  "Story",
         "status":  "In Progress",
@@ -8391,6 +8556,17 @@
         "due":  "",
         "indEnd":  "",
         "summary":  "HandHistory Migration in Dublin Production"
+    },
+    {
+        "key":  "POK-46416",
+        "type":  "Epic",
+        "status":  "New",
+        "assignee":  "Rajendra Prasad Kathera",
+        "sp":  null,
+        "parent":  "PERF-1052",
+        "due":  "",
+        "indEnd":  "2026-11-27",
+        "summary":  "[Poker] JDK Upgrade — Phase 0 to 4 — BKO — Go-Live 17 Nov 2026"
     },
     {
         "key":  "POK-46417",
