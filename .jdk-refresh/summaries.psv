@@ -94,9 +94,9 @@ POK-40436|Story|US Q2 JDK - BotsAdminDynamic
 POK-40441|Story|US Q2 JDK - BotsAdminStatic
 POK-40446|Story|US Q2 JDK - Poker.Bots_Detection
 POK-40451|Story|US Q2 JDK - Poker.Bots_pHope
-POK-40456|Story|US Q2 JDK - HistoricalHH
+POK-40456|Story|.COM Q2 JDK - HistoricalHH
 POK-40461|Story|US Q2 JDK - poker_hhcacheservice
-POK-40466|Story|US Q2 JDK - Poker_HHProcessing_Agent
+POK-40466|Story|.COM Q2 JDK - Poker_HHProcessing_Agent
 POK-40471|Story|US Q2 JDK - poker_hhprocservice
 POK-40476|Story|US Q2 JDK - PokerHHAdmin
 POK-40486|Story|.COM Q2 JDK - PokerAdmin - Phase 1 and 2
@@ -691,9 +691,6 @@ POK-43853|Bug|In ppcom brand observing each transaction is displaying twice in t
 POK-43910|Bug|In Bwines - Unable to take seat in cash games and session limits page is not displaying in Cash table
 POK-43913|Bug|High Value GPP mails are not getting triggered for the MTCTs.
 POK-43932|Bug|Tournaments are moving to crash pause after loading tables from BO in staging
-POK-43955|Story|COM Q2 JDK - pokerboadmin - Phase 0-2
-POK-43957|Story|.COM Q2 JDK - pokerboadmin - Phase 3
-POK-43958|Story|.COM Q2 JDK - pokerboadmin - Phase 4
 POK-43979|Story|.COM Q2 JDK - PWFS - US Deployment and Testing ( US only Revert changes / Bug fix)
 POK-43994|Story|JDK - ROW Deployment of poker_hhprocservice
 POK-43996|Story|US JDK - Mongo Migration TLS enabled code changes and dev testing in staging
@@ -765,3 +762,4 @@ POK-46223|Bug|[PPNJ/Borgata NJ] HHO and My Tickets Pages Appear Blank in VC Clie
 POK-46224|Bug|[BetMGM PA] HHO and My Tickets Pages Display in Black and White with Missing Icons - QA82(VC client)
 POK-46225|Bug|Pages appear in Black and White, Possibly Due to Dark Mode in the VC client - BetMGMMI(QA82)
 POK-46284|Story|HandHistory Migration in Dublin Production
+POK-46417|Story|JDK - Remaining JRE tickets

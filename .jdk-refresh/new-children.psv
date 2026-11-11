@@ -88,11 +88,11 @@ POK-40426|POK-40379|Story|US Q2 JDK - AvatarService
 POK-40431|POK-40379|Story|US Q2 JDK - Bots_Play
 POK-40436|POK-40379|Story|US Q2 JDK - BotsAdminDynamic
 POK-40441|POK-40379|Story|US Q2 JDK - BotsAdminStatic
-POK-40446|POK-40379|Story|US Q2 JDK - Poker.Bots_Detection
+POK-40446|POK-42076|Story|US Q2 JDK - Poker.Bots_Detection
 POK-40451|POK-40379|Story|US Q2 JDK - Poker.Bots_pHope
-POK-40456|POK-40379|Story|US Q2 JDK - HistoricalHH
+POK-40456|POK-42074|Story|.COM Q2 JDK - HistoricalHH
 POK-40461|POK-40379|Story|US Q2 JDK - poker_hhcacheservice
-POK-40466|POK-40379|Story|US Q2 JDK - Poker_HHProcessing_Agent
+POK-40466|POK-42070|Story|.COM Q2 JDK - Poker_HHProcessing_Agent
 POK-40471|POK-40379|Story|US Q2 JDK - poker_hhprocservice
 POK-40476|POK-40379|Story|US Q2 JDK - PokerHHAdmin
 POK-40486|POK-40379|Story|.COM Q2 JDK - PokerAdmin - Phase 1 and 2
@@ -129,11 +129,11 @@ POK-41062|POK-40379|Story|US Q2 JDK - poker_hhcacheservice - Dev Testing
 POK-41063|POK-40379|Story|.COM Q2 JDK - Poker_HHProcessing_Agent - Pre-Migration Activities
 POK-41064|POK-40379|Story|.COM Q2 JDK - Poker_HHProcessing_Agent - Phase 0-3 (Core Migration)
 POK-41065|POK-40379|Story|.COM Q2 JDK - Poker_HHProcessing_Agent -Phase 4 — Advanced Migration & Optimization
-POK-41066|POK-40379|Story|US Q2 JDK - Poker_HHProcessing_Agent - Deployment
-POK-41067|POK-40379|Story|US Q2 JDK - Poker_HHProcessing_Agent - Dev Testing
-POK-41068|POK-40379|Story|US Q2 JDK - poker_hhprocservice - Pre-Migration Activities
-POK-41069|POK-40379|Story|US Q2 JDK - poker_hhprocservice - Phase 0-3 (Core Migration)
-POK-41070|POK-40379|Story|US Q2 JDK - poker_hhprocservice - Advanced Migration & Optimization
+POK-41066|POK-42070|Story|US Q2 JDK - Poker_HHProcessing_Agent - Deployment
+POK-41067|POK-42070|Story|US Q2 JDK - Poker_HHProcessing_Agent - Dev Testing
+POK-41068|POK-41940|Story|US Q2 JDK - poker_hhprocservice - Pre-Migration Activities
+POK-41069|POK-41940|Story|US Q2 JDK - poker_hhprocservice - Phase 0-3 (Core Migration)
+POK-41070|POK-41940|Story|US Q2 JDK - poker_hhprocservice - Advanced Migration & Optimization
 POK-41071|POK-40379|Story|US Q2 JDK - poker_hhprocservice - Deployment
 POK-41072|POK-40379|Story|US Q2 JDK - poker_hhprocservice - Dev Testing
 POK-41073|POK-40379|Story|US Q2 JDK - PokerHHAdmin - Pre-Migration Activities
@@ -192,13 +192,13 @@ POK-41424|POK-40379|Story|.COM Q2 JDK - PokerAdmin - US deployment support
 POK-41425|POK-40379|Story|.COM Q2 JDK - Connection Service - Phase 1+2
 POK-41426|POK-40379|Story|.COM Q2 JDK - Connection Service - Phase 3
 POK-41427|POK-40379|Story|.COM Q2 JDK - Connection Service - Phase 4
-POK-41428|POK-40379|Story|.COM Q2 JDK - Connection Service - US deployment support
-POK-41429|POK-40379|Story|.COM Q2 JDK - Connection Service - Dublin deployment support
+POK-41428|POK-42057|Story|.COM Q2 JDK - Connection Service - US deployment support
+POK-41429|POK-42057|Story|.COM Q2 JDK - Connection Service - Dublin deployment support
 POK-41430|POK-40379|Story|.COM Q2 JDK - ConnectionServiceNG - Phase 1+2
 POK-41431|POK-40379|Story|.COM Q2 JDK - ConnectionServiceNG - Phase 3
 POK-41432|POK-40379|Story|.COM Q2 JDK - ConnectionServiceNG - Phase 4
-POK-41433|POK-40379|Story|.COM Q2 JDK - ConnectionServiceNG - Dublin deployment support
-POK-41434|POK-40379|Story|.COM Q2 JDK - ConnectionServiceNG - US deployment support
+POK-41433|POK-42057|Story|.COM Q2 JDK - ConnectionServiceNG - Dublin deployment support
+POK-41434|POK-42057|Story|.COM Q2 JDK - ConnectionServiceNG - US deployment support
 POK-41435|POK-40379|Story|.COM Q2 JDK - Modular_Services.cs_proxy - Phase 3
 POK-41436|POK-40379|Story|.COM Q2 JDK - Modular_Services.cs_proxy - Phase 1+2
 POK-41437|POK-40379|Story|.COM Q2 JDK - Modular_Services.cs_proxy - Phase 4
@@ -262,8 +262,8 @@ POK-41526|POK-40379|Story|.COM Q2 JDK - Common Modules Dublin Deployment and Tes
 POK-41527|POK-40379|Story|Common Modules US Deployment and Testing
 POK-41529|POK-40379|Story|.COM Q2 JDK - poker_crm_layer - Phase 3
 POK-41530|POK-40379|Story|.COM Q2 JDK - poker_crm_layer - Phase 4
-POK-41531|POK-40379|Story|.COM Q2 JDK - poker_crm_layer - Dublin Deployment and Testing
-POK-41532|POK-40379|Story|.COM Q2 JDK - poker_crm_layer - US Deployment and Testing
+POK-41531|POK-42065|Story|.COM Q2 JDK - poker_crm_layer - Dublin Deployment and Testing
+POK-41532|POK-42065|Story|.COM Q2 JDK - poker_crm_layer - US Deployment and Testing
 POK-41534|POK-40379|Story|.COM Q2 JDK - PWFS - Phase 3
 POK-41535|POK-40379|Story|.COM Q2 JDK - PWFS - Phase 4
 POK-41536|POK-40379|Story|.COM Q2 JDK - PWFS - Dublin E7 Deployment and Testing
@@ -271,7 +271,7 @@ POK-41537|POK-40379|Story|.COM Q2 JDK - PWFS - US Deployment and Testing
 POK-41539|POK-40379|Story|.COM Q2 JDK - PokerClubManager - Phase 3
 POK-41540|POK-40379|Story|.COM Q2 JDK - PokerClubManager - Phase 4
 POK-41541|POK-40379|Story|.COM Q2 JDK - PokerClubManager - Dublin Deployment and Testing
-POK-41542|POK-40379|Story|.COM Q2 JDK - PokerClubManager - US Deployment and Testing
+POK-41542|POK-42071|Story|.COM Q2 JDK - PokerClubManager - US Deployment and Testing
 POK-41543|POK-40379|Story|.COM Q2 JDK - PokerUtilityService - Phase 3
 POK-41544|POK-40379|Story|.COM Q2 JDK - PokerUtilityService - Phase 4
 POK-41545|POK-40379|Story|.COM Q2 JDK - PokerUtilityService - Dublin Deployment and Testing
@@ -608,10 +608,7 @@ POK-43853|POK-42069|Bug|In ppcom brand observing each transaction is displaying 
 POK-43910|POK-41939|Bug|In Bwines - Unable to take seat in cash games and session limits page is not displaying in Cash table 
 POK-43913|POK-42069|Bug|High Value GPP mails are not getting triggered for the MTCTs.
 POK-43932|POK-42065|Bug|Tournaments are moving to crash pause after loading tables from BO in staging 
-POK-43955|POK-40379|Story|COM Q2 JDK - pokerboadmin - Phase 0-2
-POK-43957|POK-40379|Story|.COM Q2 JDK - pokerboadmin - Phase 3
-POK-43958|POK-40379|Story|.COM Q2 JDK - pokerboadmin - Phase 4
-POK-43979|POK-40379|Story|.COM Q2 JDK - PWFS - US Deployment and Testing ( US only Revert changes / Bug fix)
+POK-43979|POK-41938|Story|.COM Q2 JDK - PWFS - US Deployment and Testing ( US only Revert changes / Bug fix)
 POK-43994|POK-41940|Story|JDK - ROW Deployment of poker_hhprocservice
 POK-43996|POK-41940|Story|US JDK - Mongo Migration TLS enabled code changes and dev testing in staging
 POK-44034|POK-40379|Story|E7 Staging: TLS Handshake Failure - Poker Client unable to connect/login (Blocker for JDK8 testing)
@@ -681,3 +678,4 @@ POK-46223|POK-45745|Bug|[PPNJ/Borgata NJ] HHO and My Tickets Pages Appear Blank 
 POK-46224|POK-45745|Bug|[BetMGM PA] HHO and My Tickets Pages Display in Black and White with Missing Icons - QA82(VC client)
 POK-46225|POK-45745|Bug|Pages appear in Black and White, Possibly Due to Dark Mode in the VC client - BetMGMMI(QA82)
 POK-46284|POK-41940|Story|HandHistory Migration in Dublin Production
+POK-46417|POK-40379|Story|JDK - Remaining JRE tickets 

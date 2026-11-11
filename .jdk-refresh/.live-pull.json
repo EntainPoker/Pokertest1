@@ -1003,7 +1003,7 @@
     {
         "key":  "POK-40436",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Unassigned",
         "sp":  null,
         "parent":  "POK-40379",
@@ -1014,7 +1014,7 @@
     {
         "key":  "POK-40441",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Unassigned",
         "sp":  null,
         "parent":  "POK-40379",
@@ -1028,7 +1028,7 @@
         "status":  "Open",
         "assignee":  "Unassigned",
         "sp":  null,
-        "parent":  "POK-40379",
+        "parent":  "POK-42076",
         "due":  "",
         "indEnd":  "",
         "summary":  "US Q2 JDK - Poker.Bots_Detection"
@@ -1050,10 +1050,10 @@
         "status":  "Open",
         "assignee":  "Unassigned",
         "sp":  null,
-        "parent":  "POK-40379",
+        "parent":  "POK-42074",
         "due":  "",
         "indEnd":  "",
-        "summary":  "US Q2 JDK - HistoricalHH"
+        "summary":  ".COM Q2 JDK - HistoricalHH"
     },
     {
         "key":  "POK-40461",
@@ -1072,10 +1072,10 @@
         "status":  "Open",
         "assignee":  "Unassigned",
         "sp":  null,
-        "parent":  "POK-40379",
+        "parent":  "POK-42070",
         "due":  "",
         "indEnd":  "",
-        "summary":  "US Q2 JDK - Poker_HHProcessing_Agent"
+        "summary":  ".COM Q2 JDK - Poker_HHProcessing_Agent"
     },
     {
         "key":  "POK-40471",
@@ -1311,7 +1311,7 @@
     {
         "key":  "POK-41050",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Unassigned",
         "sp":  null,
         "parent":  "POK-40379",
@@ -1322,7 +1322,7 @@
     {
         "key":  "POK-41051",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Unassigned",
         "sp":  null,
         "parent":  "POK-40379",
@@ -1479,7 +1479,7 @@
         "status":  "Open",
         "assignee":  "Unassigned",
         "sp":  null,
-        "parent":  "POK-40379",
+        "parent":  "POK-42070",
         "due":  "",
         "indEnd":  "",
         "summary":  "US Q2 JDK - Poker_HHProcessing_Agent - Deployment"
@@ -1490,7 +1490,7 @@
         "status":  "Open",
         "assignee":  "Unassigned",
         "sp":  null,
-        "parent":  "POK-40379",
+        "parent":  "POK-42070",
         "due":  "",
         "indEnd":  "",
         "summary":  "US Q2 JDK - Poker_HHProcessing_Agent - Dev Testing"
@@ -1501,7 +1501,7 @@
         "status":  "In Progress",
         "assignee":  "Nilakantam Nehasree",
         "sp":  1.0,
-        "parent":  "POK-40379",
+        "parent":  "POK-41940",
         "due":  "",
         "indEnd":  "",
         "summary":  "US Q2 JDK - poker_hhprocservice - Pre-Migration Activities"
@@ -1512,7 +1512,7 @@
         "status":  "In Progress",
         "assignee":  "Nilakantam Nehasree",
         "sp":  3.0,
-        "parent":  "POK-40379",
+        "parent":  "POK-41940",
         "due":  "",
         "indEnd":  "",
         "summary":  "US Q2 JDK - poker_hhprocservice - Phase 0-3 (Core Migration)"
@@ -1523,7 +1523,7 @@
         "status":  "Open",
         "assignee":  "Nilakantam Nehasree",
         "sp":  1.0,
-        "parent":  "POK-40379",
+        "parent":  "POK-41940",
         "due":  "",
         "indEnd":  "",
         "summary":  "US Q2 JDK - poker_hhprocservice - Advanced Migration \u0026 Optimization"
@@ -1729,7 +1729,7 @@
     {
         "key":  "POK-41184",
         "type":  "Story",
-        "status":  "In Progress",
+        "status":  "Closed",
         "assignee":  "Nilakantam Nehasree",
         "sp":  1.0,
         "parent":  "POK-40379",
@@ -1740,7 +1740,7 @@
     {
         "key":  "POK-41185",
         "type":  "Story",
-        "status":  "In Progress",
+        "status":  "Closed",
         "assignee":  "Nilakantam Nehasree",
         "sp":  3.0,
         "parent":  "POK-40379",
@@ -1762,7 +1762,7 @@
     {
         "key":  "POK-41187",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Nilakantam Nehasree",
         "sp":  2.0,
         "parent":  "POK-40379",
@@ -1773,7 +1773,7 @@
     {
         "key":  "POK-41188",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Nilakantam Nehasree",
         "sp":  3.0,
         "parent":  "POK-40379",
@@ -1784,7 +1784,7 @@
     {
         "key":  "POK-41190",
         "type":  "Story",
-        "status":  "In Progress",
+        "status":  "Closed",
         "assignee":  "Nilakantam Nehasree",
         "sp":  1.0,
         "parent":  "POK-40379",
@@ -1905,7 +1905,7 @@
     {
         "key":  "POK-41275",
         "type":  "Bug",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Priyabrata Rout",
         "sp":  null,
         "parent":  "POK-40379",
@@ -2172,7 +2172,7 @@
         "status":  "Open",
         "assignee":  "Unassigned",
         "sp":  2.0,
-        "parent":  "POK-40379",
+        "parent":  "POK-42057",
         "due":  "",
         "indEnd":  "",
         "summary":  ".COM Q2 JDK - Connection Service - US deployment support"
@@ -2183,7 +2183,7 @@
         "status":  "Open",
         "assignee":  "Unassigned",
         "sp":  2.0,
-        "parent":  "POK-40379",
+        "parent":  "POK-42057",
         "due":  "",
         "indEnd":  "",
         "summary":  ".COM Q2 JDK - Connection Service - Dublin deployment support"
@@ -2227,7 +2227,7 @@
         "status":  "Open",
         "assignee":  "Unassigned",
         "sp":  2.0,
-        "parent":  "POK-40379",
+        "parent":  "POK-42057",
         "due":  "",
         "indEnd":  "",
         "summary":  ".COM Q2 JDK - ConnectionServiceNG - Dublin deployment support"
@@ -2238,7 +2238,7 @@
         "status":  "Open",
         "assignee":  "Unassigned",
         "sp":  2.0,
-        "parent":  "POK-40379",
+        "parent":  "POK-42057",
         "due":  "",
         "indEnd":  "",
         "summary":  ".COM Q2 JDK - ConnectionServiceNG - US deployment support"
@@ -2895,7 +2895,7 @@
     {
         "key":  "POK-41526",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Vithal Mavuluri",
         "sp":  null,
         "parent":  "POK-40379",
@@ -2906,7 +2906,7 @@
     {
         "key":  "POK-41527",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Unassigned",
         "sp":  null,
         "parent":  "POK-40379",
@@ -2942,7 +2942,7 @@
         "status":  "Open",
         "assignee":  "Unassigned",
         "sp":  0.0,
-        "parent":  "POK-40379",
+        "parent":  "POK-42065",
         "due":  "",
         "indEnd":  "",
         "summary":  ".COM Q2 JDK - poker_crm_layer - Dublin Deployment and Testing"
@@ -2953,7 +2953,7 @@
         "status":  "Open",
         "assignee":  "Unassigned",
         "sp":  0.0,
-        "parent":  "POK-40379",
+        "parent":  "POK-42065",
         "due":  "",
         "indEnd":  "",
         "summary":  ".COM Q2 JDK - poker_crm_layer - US Deployment and Testing"
@@ -3041,7 +3041,7 @@
         "status":  "Open",
         "assignee":  "Unassigned",
         "sp":  2.0,
-        "parent":  "POK-40379",
+        "parent":  "POK-42071",
         "due":  "",
         "indEnd":  "",
         "summary":  ".COM Q2 JDK - PokerClubManager - US Deployment and Testing"
@@ -3368,7 +3368,7 @@
     {
         "key":  "POK-41939",
         "type":  "Epic",
-        "status":  "Implementation",
+        "status":  "Closed",
         "assignee":  "Ramesh Sriramula",
         "sp":  null,
         "parent":  "PERF-1052",
@@ -3445,7 +3445,7 @@
     {
         "key":  "POK-41946",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Abhishek Bhaskaran",
         "sp":  1.0,
         "parent":  "POK-41939",
@@ -3467,7 +3467,7 @@
     {
         "key":  "POK-41948",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Unassigned",
         "sp":  2.0,
         "parent":  "POK-41939",
@@ -3511,7 +3511,7 @@
     {
         "key":  "POK-41952",
         "type":  "Epic",
-        "status":  "Implementation",
+        "status":  "Closed",
         "assignee":  "Ramesh Sriramula",
         "sp":  null,
         "parent":  "PERF-1052",
@@ -3522,7 +3522,7 @@
     {
         "key":  "POK-41953",
         "type":  "Epic",
-        "status":  "Implementation",
+        "status":  "Closed",
         "assignee":  "Ramesh Sriramula",
         "sp":  null,
         "parent":  "PERF-1052",
@@ -3533,7 +3533,7 @@
     {
         "key":  "POK-41954",
         "type":  "Epic",
-        "status":  "Implementation",
+        "status":  "Closed",
         "assignee":  "Ramesh Sriramula",
         "sp":  null,
         "parent":  "PERF-1052",
@@ -3544,7 +3544,7 @@
     {
         "key":  "POK-41955",
         "type":  "Epic",
-        "status":  "Implementation",
+        "status":  "Closed",
         "assignee":  "Ramesh Sriramula",
         "sp":  null,
         "parent":  "PERF-1052",
@@ -3555,7 +3555,7 @@
     {
         "key":  "POK-41956",
         "type":  "Epic",
-        "status":  "Implementation",
+        "status":  "Closed",
         "assignee":  "Ramesh Sriramula",
         "sp":  null,
         "parent":  "PERF-1052",
@@ -3599,7 +3599,7 @@
     {
         "key":  "POK-41960",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Unassigned",
         "sp":  2.0,
         "parent":  "POK-41939",
@@ -4116,7 +4116,7 @@
     {
         "key":  "POK-42010",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Shiva Krishna Reddy Kamireddy",
         "sp":  1.0,
         "parent":  "POK-41952",
@@ -4149,7 +4149,7 @@
     {
         "key":  "POK-42013",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Shiva Krishna Reddy Kamireddy",
         "sp":  2.0,
         "parent":  "POK-41952",
@@ -4160,7 +4160,7 @@
     {
         "key":  "POK-42014",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Shiva Krishna Reddy Kamireddy",
         "sp":  2.0,
         "parent":  "POK-41952",
@@ -4215,7 +4215,7 @@
     {
         "key":  "POK-42019",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Unassigned",
         "sp":  2.0,
         "parent":  "POK-41953",
@@ -4226,7 +4226,7 @@
     {
         "key":  "POK-42020",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Unassigned",
         "sp":  2.0,
         "parent":  "POK-41953",
@@ -4237,7 +4237,7 @@
     {
         "key":  "POK-42021",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Shiva Krishna Reddy Kamireddy",
         "sp":  1.0,
         "parent":  "POK-41954",
@@ -4248,7 +4248,7 @@
     {
         "key":  "POK-42022",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Shiva Krishna Reddy Kamireddy",
         "sp":  1.0,
         "parent":  "POK-41954",
@@ -4259,7 +4259,7 @@
     {
         "key":  "POK-42023",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Shiva Krishna Reddy Kamireddy",
         "sp":  1.0,
         "parent":  "POK-41954",
@@ -4270,7 +4270,7 @@
     {
         "key":  "POK-42024",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Shiva Krishna Reddy Kamireddy",
         "sp":  1.0,
         "parent":  "POK-41954",
@@ -4281,7 +4281,7 @@
     {
         "key":  "POK-42025",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Shiva Krishna Reddy Kamireddy",
         "sp":  2.0,
         "parent":  "POK-41954",
@@ -4292,7 +4292,7 @@
     {
         "key":  "POK-42026",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Shiva Krishna Reddy Kamireddy",
         "sp":  2.0,
         "parent":  "POK-41954",
@@ -4347,8 +4347,8 @@
     {
         "key":  "POK-42031",
         "type":  "Story",
-        "status":  "Open",
-        "assignee":  "Unassigned",
+        "status":  "Closed",
+        "assignee":  "Ramesh Sriramula",
         "sp":  2.0,
         "parent":  "POK-41955",
         "due":  "",
@@ -4358,8 +4358,8 @@
     {
         "key":  "POK-42032",
         "type":  "Story",
-        "status":  "Open",
-        "assignee":  "Unassigned",
+        "status":  "Closed",
+        "assignee":  "Ramesh Sriramula",
         "sp":  2.0,
         "parent":  "POK-41955",
         "due":  "",
@@ -4413,7 +4413,7 @@
     {
         "key":  "POK-42037",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Abhishek Bhaskaran",
         "sp":  2.0,
         "parent":  "POK-41956",
@@ -4820,7 +4820,7 @@
     {
         "key":  "POK-42075",
         "type":  "Epic",
-        "status":  "Implementation",
+        "status":  "Closed",
         "assignee":  "Ramesh Sriramula",
         "sp":  null,
         "parent":  "PERF-1052",
@@ -7482,7 +7482,7 @@
     {
         "key":  "POK-43718",
         "type":  "Bug",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Naupada Kishan Patnaik",
         "sp":  null,
         "parent":  "POK-41939",
@@ -7493,7 +7493,7 @@
     {
         "key":  "POK-43719",
         "type":  "Bug",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Shiva Krishna Reddy Kamireddy",
         "sp":  null,
         "parent":  "POK-41939",
@@ -7581,7 +7581,7 @@
     {
         "key":  "POK-43910",
         "type":  "Bug",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Shiva Krishna Reddy Kamireddy",
         "sp":  null,
         "parent":  "POK-41939",
@@ -7612,45 +7612,12 @@
         "summary":  "Tournaments are moving to crash pause after loading tables from BO in staging "
     },
     {
-        "key":  "POK-43955",
-        "type":  "Story",
-        "status":  "Open",
-        "assignee":  "Vithal Mavuluri",
-        "sp":  2.0,
-        "parent":  "POK-40379",
-        "due":  "",
-        "indEnd":  "",
-        "summary":  "COM Q2 JDK - pokerboadmin - Phase 0-2"
-    },
-    {
-        "key":  "POK-43957",
-        "type":  "Story",
-        "status":  "Open",
-        "assignee":  "Vithal Mavuluri",
-        "sp":  2.0,
-        "parent":  "POK-40379",
-        "due":  "",
-        "indEnd":  "",
-        "summary":  ".COM Q2 JDK - pokerboadmin - Phase 3"
-    },
-    {
-        "key":  "POK-43958",
-        "type":  "Story",
-        "status":  "Open",
-        "assignee":  "Vithal Mavuluri",
-        "sp":  2.0,
-        "parent":  "POK-40379",
-        "due":  "",
-        "indEnd":  "",
-        "summary":  ".COM Q2 JDK - pokerboadmin - Phase 4"
-    },
-    {
         "key":  "POK-43979",
         "type":  "Story",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Goutham Pogaku",
         "sp":  2.0,
-        "parent":  "POK-40379",
+        "parent":  "POK-41938",
         "due":  "",
         "indEnd":  "",
         "summary":  ".COM Q2 JDK - PWFS - US Deployment and Testing ( US only Revert changes / Bug fix)"
@@ -8175,7 +8142,7 @@
     {
         "key":  "POK-46061",
         "type":  "Bug",
-        "status":  "Open",
+        "status":  "Closed",
         "assignee":  "Prem Kumar Adepu",
         "sp":  null,
         "parent":  "POK-41956",
@@ -8424,5 +8391,16 @@
         "due":  "",
         "indEnd":  "",
         "summary":  "HandHistory Migration in Dublin Production"
+    },
+    {
+        "key":  "POK-46417",
+        "type":  "Story",
+        "status":  "Open",
+        "assignee":  "Banisetty Avinash",
+        "sp":  1.0,
+        "parent":  "POK-40379",
+        "due":  "",
+        "indEnd":  "",
+        "summary":  "JDK - Remaining JRE tickets "
     }
 ]

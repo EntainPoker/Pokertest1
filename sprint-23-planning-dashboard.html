@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POK .COM Team — Sprint 23 Planning Dashboard</title>
+<style>
+  :root {
+    --bg: #f4f5f7;
+    --panel: #ffffff;
+    --ink: #172b4d;
+    --ink-soft: #5e6c84;
+    --line: #dfe1e6;
+    --accent: #0052cc;
+    --todo-bg: #dfe1e6;   --todo-ink: #42526e;
+    --prog-bg: #fff0b3;   --prog-ink: #7f5f01;
+    --done-bg: #d3f1e0;   --done-ink: #006644;
+    --block-bg: #ffebe6;  --block-ink: #bf2600;
+    --warn-bg: #fffae6;   --warn-line: #ffc400;
+    --dup-bg: #ffebe6;    --dup-ink: #bf2600;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px;
+    background: var(--bg); color: var(--ink);
+    font: 14px/1.5 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 1400px; margin: 0 auto; }
+  header.page { margin-bottom: 20px; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  .sub { color: var(--ink-soft); font-size: 13px; }
+
+  .cards { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+  .card {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 6px; padding: 12px 16px; min-width: 150px;
+  }
+  .card .n { font-size: 26px; font-weight: 600; }
+  .card .l { color: var(--ink-soft); font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+
+  .phase {
+    margin: 0 0 8px; padding: 12px 18px; border-radius: 6px;
+    background: linear-gradient(135deg, #243357, #2f2b57); color: #fff;
+    font-size: 20px; font-weight: 700; letter-spacing: .3px;
+  }
+  .phase.review { background: linear-gradient(135deg, #42526e, #5e6c84); }
+  .phase-sub { color: var(--ink-soft); font-size: 13px; margin: 0 0 18px; }
+
+  section.block { margin: 28px 0; }
+  section.block > h2 {
+    font-size: 18px; margin: 0 0 4px;
+    padding-bottom: 8px; border-bottom: 2px solid var(--ink);
+  }
+  section.block > .hint { color: var(--ink-soft); font-size: 13px; margin: 6px 0 14px; }
+
+  .note {
+    background: var(--warn-bg); border-left: 4px solid var(--warn-line);
+    padding: 10px 14px; border-radius: 4px; font-size: 13px; margin: 0 0 16px;
+  }
+
+  .person {
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 6px; margin-bottom: 16px; overflow: hidden;
+  }
+  .person > h3 {
+    margin: 0; padding: 10px 14px;
+    background: #fafbfc; border-bottom: 1px solid var(--line);
+    font-size: 14px; display: flex; justify-content: space-between; gap: 12px;
+  }
+  .person > h3 .meta { color: var(--ink-soft); font-weight: 400; }
+
+  table { width: 100%; border-collapse: collapse; background: var(--panel); }
+  th, td { padding: 9px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  thead th {
+    font-size: 11px; text-transform: uppercase; letter-spacing: .05em;
+    color: var(--ink-soft); background: #fafbfc;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #f7f8f9; }
+  td.key { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.sp, th.sp { text-align: right; white-space: nowrap; }
+  a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  a:hover, a:focus { text-decoration: underline; }
+
+  .pill {
+    display: inline-block; padding: 2px 8px; border-radius: 10px;
+    font-size: 12px; font-weight: 600; white-space: nowrap;
+  }
+  .s-todo { background: var(--todo-bg); color: var(--todo-ink); }
+  .s-prog { background: var(--prog-bg); color: var(--prog-ink); }
+  .s-done { background: var(--done-bg); color: var(--done-ink); }
+  .s-block { background: var(--block-bg); color: var(--block-ink); }
+  .tag {
+    display: inline-block; margin-left: 6px; padding: 1px 6px;
+    border-radius: 3px; font-size: 11px; font-weight: 600;
+    background: var(--dup-bg); color: var(--dup-ink);
+  }
+  .tag.grey { background: var(--todo-bg); color: var(--todo-ink); }
+  .tag.blue { background: #deebff; color: #0747a6; }
+  .tag.amber { background: #fff0b3; color: #7f5f01; }
+  .none { color: var(--ink-soft); font-style: italic; padding: 12px 14px; }
+  tfoot td { font-weight: 600; background: #fafbfc; border-top: 2px solid var(--line); }
+
+  .pagebreak { border: 0; border-top: 3px dashed var(--line); margin: 40px 0; }
+
+  footer.page { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 12px; }
+  code { background: #f0f1f3; padding: 1px 5px; border-radius: 3px; font-size: 12px; }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    thead th { position: static; }
+    .person, .card, table { break-inside: avoid; }
+    .pagebreak { break-before: page; border: 0; margin: 0; }
+    .phase { break-before: page; }
+    .phase.review { break-before: auto; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="page">
+  <h1>POK .COM Team — Sprint 23 Planning</h1>
+  <p class="sub">
+    Sprint 22 review plus Sprint 23 carry-over and proposed new intake.
+    Sprint 22 runs 28 Oct – 10 Nov 2026 (board 520, sprint 51934) and is still active. Live Jira data pulled 9 Nov 2026. Project POK, Entain Jira Cloud.
+  </p>
+</header>
+
+<!-- ============================================================ -->
+<!-- PART 1 — SPRINT 22 REVIEW                                     -->
+<!-- ============================================================ -->
+<div class="phase review">📋 Sprint 22 Review</div>
+<p class="phase-sub">What was committed at the start of Sprint 22 (28 Oct), what was added mid-sprint, and what was removed after the sprint started.</p>
+
+<div class="cards">
+  <div class="card"><div class="n">13</div><div class="l">Committed at start</div></div>
+  <div class="card"><div class="n">4</div><div class="l">Added mid-sprint</div></div>
+  <div class="card"><div class="n">0</div><div class="l">Removed after start</div></div>
+  <div class="card"><div class="n">17</div><div class="l">On S22 board</div></div>
+</div>
+
+<section class="block">
+  <h2>Tickets committed to Sprint 22 (at start)</h2>
+  <p class="hint">Confirmed from the Sprint 22 report (sprint 51934) and the Jira Sprint-field changelog: tickets on the board at the start click (28 Oct 2026 15:05 UTC), excluding those added mid-sprint. 13 tickets. Sorted Closed → Ready for Rollout → Testing in Progress → Fix In Progress → In Progress → Open.</p>
+  <table>
+    <thead>
+      <tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee</th><th class="sp">Pts</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="pill s-done">Closed</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46163">POK-46163</a></td><td>Bitrise Step Update for iOS and AN - Native mobile</td><td>Lloyd Watts2</td><td class="sp">1</td></tr>
+      <tr><td><span class="pill s-done">Closed</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46210">POK-46210</a></td><td>KO Series April Back Office ID</td><td>Gayathri Devi Nuggu</td><td class="sp">1</td></tr>
+      <tr><td><span class="pill s-done">Closed</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46257">POK-46257</a></td><td>INC2460480 - P3 - Poker hand histories are missing</td><td>Naupada Kishan Patnaik</td><td class="sp">2</td></tr>
+      <tr><td><span class="pill s-prog">Ready for Rollout</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46208">POK-46208</a></td><td>KO Series Nov 2026 Promo Tab, Watermark, Theme, tab config - VC</td><td>Gayathri Devi Nuggu</td><td class="sp">5</td></tr>
+      <tr><td><span class="pill s-prog">Ready for Rollout</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46256">POK-46256</a></td><td>Poker Native Mobile reCAPTCHA - Label Approach - Testing iOS</td><td>Pandhiri Bharath</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">Testing in Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46209">POK-46209</a></td><td>KO series Nov 2026 - AN, iOS - Filter Category</td><td>Bharani Kumar Adusumilli</td><td class="sp">5</td></tr>
+      <tr><td><span class="pill s-prog">Testing in Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46263">POK-46263</a></td><td>[QA] [Partypoker.com] Dynamic Promo Changes - Testing (Promo Tab, Table Logo, Tab Config, Watermark) - VC</td><td>Gayathri Devi Nuggu</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">Fix In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-45773">POK-45773</a></td><td>INC2504095 - P4 - Single Player issue: Poker client crashes during active gameplay // Optibet.lt</td><td>Sampath Kumar Koninti</td><td class="sp">2</td></tr>
+      <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46255">POK-46255</a></td><td>Regeneration of PMU events for 2023 and 2024 for list of players</td><td>Rajendra Prasad Kathera</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46262">POK-46262</a></td><td>Spike - Migrate Terracotta to Redis</td><td>Vithal Mavuluri</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46074">POK-46074</a></td><td>JDK Upgrade — Java7 to 8 - Code Sync between Prod to Git <span class="tag grey">carried from S21</span></td><td>Vithal Mavuluri</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46254">POK-46254</a></td><td>[QA] [Partypoker.com] Dynamic Promo Changes - Testing (Promo Tab, Table Logo, Tab Config, Watermark) - MAC</td><td>Saikrishna Muthoju</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46258">POK-46258</a></td><td>JDK Upgrade — Java7 to 8 - qa2ha/audit setup stability</td><td>Naupada Kishan Patnaik</td><td class="sp">2</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="4">Committed at start — 13 tickets &middot; 3 Closed, 2 Ready for Rollout, 2 Testing in Progress, 1 Fix In Progress, 2 In Progress, 3 Open</td><td class="sp">36</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<section class="block">
+  <h2>New tickets added mid Sprint 22</h2>
+  <p class="hint">Confirmed from the Sprint 22 report's "added during sprint" list and the Jira Sprint-field changelog: POK-44488 on 30 Oct (from the Refinement Bucket), POK-46314 created in-sprint on 2 Nov, POK-46372 on 6 Nov, POK-46290 moved from Sprint 23 into Sprint 22 on 6 Nov. Sorted Closed → Testing → In Progress.</p>
+  <table>
+    <thead>
+      <tr><th>Status</th><th>Ticket</th><th>Description</th><th>Added to S22</th><th>Assignee</th><th class="sp">Pts</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="pill s-done">Closed</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46290">POK-46290</a></td><td>oe_Q9V6Fzi5kL grimming logs <span class="tag grey">moved from S23</span></td><td>06 Nov 09:56</td><td>Naupada Kishan Patnaik</td><td class="sp">1</td></tr>
+      <tr><td><span class="pill s-prog">Testing in Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46314">POK-46314</a></td><td>KO Series April Back Office ID - MAC</td><td>in-sprint (created 02 Nov)</td><td>Saikrishna Muthoju</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-44488">POK-44488</a></td><td>iPoker DB Code sync, Merge and Deployment in UDC <span class="tag grey">from older backlog</span></td><td>30 Oct 13:51</td><td>Rajendra Prasad Kathera</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46372">POK-46372</a></td><td>We are not receiving poker_hand_completion_event to loyalty.destination (e7)</td><td>06 Nov 09:54</td><td>Naupada Kishan Patnaik</td><td class="sp">1</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="5">Added mid-sprint — 4 tickets (confirmed via Sprint 22 report + Jira Sprint-field changelog)</td><td class="sp">8</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<section class="block">
+  <h2>Tickets removed from Sprint 22 (were on at start, later removed)</h2>
+  <p class="hint">The Sprint 22 report's removed (punted) bucket is empty. Nothing has been taken out of Sprint 22 since the 28 Oct start.</p>
+  <div class="note">
+    <strong>Planned for Sprint 22 but not on the board at start</strong>: these were on the Sprint 22 planning page and the changelog shows why they're missing.
+    <strong>POK-44447</strong> and <strong>POK-43442</strong> were added to Sprint 22 on 28 Oct, then moved to Sprint 23 at 14:59 and 12:48 UTC, before the 15:05 start, so they already sit in Sprint 23.
+    <strong>POK-45293</strong> and <strong>POK-45830</strong> were never added and are still in the Refinement Bucket.
+    <strong>POK-45864</strong> is Cancelled; POK-46257 replaced it.
+    <strong>POK-44959</strong>, <strong>POK-46065</strong> and <strong>POK-46169</strong> were all closed on 28 Oct, inside Sprint 21.
+  </div>
+  <table>
+    <thead>
+      <tr><th>Status</th><th>Ticket</th><th>Description</th><th>Removed from S22</th><th>Assignee</th><th class="sp">Pts</th></tr>
+    </thead>
+    <tbody>
+      <tr><td colspan="6" class="none">None. No tickets removed after the 28 Oct start.</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="5">Removed after start — 0 tickets</td><td class="sp">0</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<section class="block">
+  <h2>Older backlog — pulled out of a sprint, SP never credited</h2>
+  <p class="hint">Carried forward from the Sprint 22 page with live Jira statuses (9 Nov). These tickets were <strong>punted (removed)</strong> from a sprint between Sprint 15 and Sprint 22 and never reached any sprint's completed bucket, so their story points were never credited to a closed sprint. They're candidates to pull into a live sprint and close. Changes since the Sprint 22 page: <strong>POK-43665</strong> is now Closed, so it's dropped. <strong>POK-44488</strong> was pulled into Sprint 22, so it now shows under Added mid-sprint. Sorted On Hold → New → Open.</p>
+  <table>
+    <thead>
+      <tr><th>Status</th><th>Ticket</th><th>Description</th><th>Punted from</th><th>Assignee</th><th class="sp">Pts</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="pill s-block">On Hold</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-39784">POK-39784</a></td><td>INC2377155 - P4 - Single Player Issue: Player experiencing poker cash game freeze <span class="tag blue">reassigned from Goutham</span></td><td>Sprint 17</td><td>Vithal Mavuluri</td><td class="sp">1</td></tr>
+      <tr><td><span class="pill s-block">On Hold</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43684">POK-43684</a></td><td>QA2 Setup stability - Connection Service</td><td>Sprint 17</td><td>Naupada Kishan Patnaik</td><td class="sp">2</td></tr>
+      <tr><td><span class="pill s-block">On Hold</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-42164">POK-42164</a></td><td>[E7] QA Testing — PCM — Phase 4</td><td>Sprint 20</td><td>Pandhiri Bharath</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-todo">New</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-40962">POK-40962</a></td><td>INC2402944 - P16 - Tourney Pause Issue: Mystery Bounty Tournament Game Play Error <span class="tag amber">Goutham → iPoker, reassign</span></td><td>Sprint 17</td><td>Goutham Pogaku</td><td class="sp">1</td></tr>
+      <tr><td><span class="pill s-todo">New</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-41359">POK-41359</a></td><td>INC2421455 - P4 - Tournament check user pp_JordzQc <span class="tag amber">Goutham → iPoker, reassign</span></td><td>Sprint 17</td><td>Goutham Pogaku</td><td class="sp">1</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-42139">POK-42139</a></td><td>[E7] Deployment — LBS — Phase 4</td><td>Sprint 20</td><td>Naupada Kishan Patnaik</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-42145">POK-42145</a></td><td>[E7] Deployment — PDS — Phase 4</td><td>Sprint 20</td><td>Naupada Kishan Patnaik</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43955">POK-43955</a></td><td>.COM Q2 JDK - pokerboadmin - Phase 0-2</td><td>Sprint 18</td><td>Vithal Mavuluri</td><td class="sp">2</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43957">POK-43957</a></td><td>.COM Q2 JDK - pokerboadmin - Phase 3</td><td>Sprint 18</td><td>Vithal Mavuluri</td><td class="sp">2</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43958">POK-43958</a></td><td>.COM Q2 JDK - pokerboadmin - Phase 4</td><td>Sprint 18</td><td>Vithal Mavuluri</td><td class="sp">2</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43979">POK-43979</a></td><td>.COM Q2 JDK - PWFS - US Deployment and Testing (US only revert / bug fix) <span class="tag amber">Goutham → iPoker, reassign</span></td><td>Sprint 17</td><td>Goutham Pogaku</td><td class="sp">2</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43980">POK-43980</a></td><td>QA2 Setup stability - Generic services</td><td>Sprint 17</td><td>Naupada Kishan Patnaik</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43984">POK-43984</a></td><td>INC2318759 - Cash Game Issue: Real Name Cash Game Tables 200 NL Missing (Server) <span class="tag amber">Goutham → iPoker, reassign</span></td><td>Sprint 17</td><td>Goutham Pogaku</td><td class="sp">1</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="5">Older backlog — 13 tickets (POK-43665 Closed and POK-44488 now in S22 removed; 4 still assigned to Goutham Pogaku, who has moved to iPoker)</td><td class="sp">26</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<hr class="pagebreak">
+
+<!-- ============================================================ -->
+<!-- PART 2 — SPRINT 22 OUTCOME (completed vs still open)          -->
+<!-- ============================================================ -->
+<div class="phase review">✅ Sprint 22 Outcome</div>
+<p class="phase-sub">Where the Sprint 22 board stands <strong>as of 9 Nov</strong> (the sprint ends 10 Nov at 15:04 UTC): completed work versus work still open or active, covering both committed and mid-sprint tickets. Anything that closes before the sprint ends will move from Still open to Completed.</p>
+
+<section class="block">
+  <h2>Sprint 22 — Completed (Closed)</h2>
+  <p class="hint">Tickets in the Sprint 22 report's completed bucket (sprint 51934) as of 9 Nov. 4 tickets.</p>
+  <table>
+    <thead>
+      <tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee</th><th class="sp">Pts</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="pill s-done">Closed</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46163">POK-46163</a></td><td>Bitrise Step Update for iOS and AN - Native mobile</td><td>Lloyd Watts2</td><td class="sp">1</td></tr>
+      <tr><td><span class="pill s-done">Closed</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46210">POK-46210</a></td><td>KO Series April Back Office ID</td><td>Gayathri Devi Nuggu</td><td class="sp">1</td></tr>
+      <tr><td><span class="pill s-done">Closed</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46257">POK-46257</a></td><td>INC2460480 - P3 - Poker hand histories are missing</td><td>Naupada Kishan Patnaik</td><td class="sp">2</td></tr>
+      <tr><td><span class="pill s-done">Closed</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46290">POK-46290</a></td><td>oe_Q9V6Fzi5kL grimming logs <span class="tag blue">mid-sprint add</span></td><td>Naupada Kishan Patnaik</td><td class="sp">1</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="4">Completed — 4 tickets (as of 9 Nov)</td><td class="sp">5</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<section class="block">
+  <h2>Sprint 22 — Still open / active</h2>
+  <p class="hint">Tickets on the Sprint 22 board that are still Open, In Progress, in Testing or Ready for Rollout as of 9 Nov. Unless they close by 10 Nov, they carry into Sprint 23. 13 tickets.</p>
+  <table>
+    <thead>
+      <tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee</th><th class="sp">Pts</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="pill s-prog">Ready for Rollout</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46208">POK-46208</a></td><td>KO Series Nov 2026 Promo Tab, Watermark, Theme, tab config - VC</td><td>Gayathri Devi Nuggu</td><td class="sp">5</td></tr>
+      <tr><td><span class="pill s-prog">Ready for Rollout</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46256">POK-46256</a></td><td>Poker Native Mobile reCAPTCHA - Label Approach - Testing iOS</td><td>Pandhiri Bharath</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">Testing in Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46209">POK-46209</a></td><td>KO series Nov 2026 - AN, iOS - Filter Category</td><td>Bharani Kumar Adusumilli</td><td class="sp">5</td></tr>
+      <tr><td><span class="pill s-prog">Testing in Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46263">POK-46263</a></td><td>[QA] [Partypoker.com] Dynamic Promo Changes - Testing - VC</td><td>Gayathri Devi Nuggu</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">Testing in Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46314">POK-46314</a></td><td>KO Series April Back Office ID - MAC <span class="tag blue">mid-sprint add</span></td><td>Saikrishna Muthoju</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">Fix In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-45773">POK-45773</a></td><td>INC2504095 - P4 - Poker client crashes during active gameplay // Optibet.lt</td><td>Sampath Kumar Koninti</td><td class="sp">2</td></tr>
+      <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-44488">POK-44488</a></td><td>iPoker DB Code sync, Merge and Deployment in UDC <span class="tag blue">mid-sprint add</span></td><td>Rajendra Prasad Kathera</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46255">POK-46255</a></td><td>Regeneration of PMU events for 2023 and 2024 for list of players</td><td>Rajendra Prasad Kathera</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46262">POK-46262</a></td><td>Spike - Migrate Terracotta to Redis</td><td>Vithal Mavuluri</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46372">POK-46372</a></td><td>We are not receiving poker_hand_completion_event to loyalty.destination (e7) <span class="tag blue">mid-sprint add</span></td><td>Naupada Kishan Patnaik</td><td class="sp">1</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46074">POK-46074</a></td><td>JDK Upgrade — Java7 to 8 - Code Sync between Prod to Git</td><td>Vithal Mavuluri</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46254">POK-46254</a></td><td>[QA] [Partypoker.com] Dynamic Promo Changes - Testing - MAC</td><td>Saikrishna Muthoju</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46258">POK-46258</a></td><td>JDK Upgrade — Java7 to 8 - qa2ha/audit setup stability</td><td>Naupada Kishan Patnaik</td><td class="sp">2</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="4">Still open / active — 13 tickets (as of 9 Nov)</td><td class="sp">39</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<hr class="pagebreak">
+
+<!-- ============================================================ -->
+<!-- PART 3 — SPRINT 23 PLANNING                                   -->
+<!-- ============================================================ -->
+<div class="phase">🚀 Sprint 23 Planning</div>
+<p class="phase-sub">Carry-over from Sprint 22 plus proposed new intake and manual adds for the Sprint 23 planning session (Jira sprint 52226).</p>
+
+<div class="cards">
+  <div class="card"><div class="n">13</div><div class="l">Carried over</div></div>
+  <div class="card"><div class="n">39</div><div class="l">Carry-over pts</div></div>
+  <div class="card"><div class="n">13</div><div class="l">Candidate tickets</div></div>
+  <div class="card"><div class="n">19</div><div class="l">Candidate pts</div></div>
+</div>
+
+<section class="block">
+  <h2>Carried over from Sprint 22</h2>
+  <p class="hint">Every ticket still open or active on the Sprint 22 board as of 9 Nov. These roll into Sprint 23 by default. Anything that closes before the 10 Nov sprint end drops off this list.</p>
+  <table>
+    <thead>
+      <tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee</th><th class="sp">Pts</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><span class="pill s-prog">Ready for Rollout</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46208">POK-46208</a></td><td>KO Series Nov 2026 Promo Tab, Watermark, Theme, tab config - VC</td><td>Gayathri Devi Nuggu</td><td class="sp">5</td></tr>
+      <tr><td><span class="pill s-prog">Ready for Rollout</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46256">POK-46256</a></td><td>Poker Native Mobile reCAPTCHA - Label Approach - Testing iOS</td><td>Pandhiri Bharath</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">Testing in Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46209">POK-46209</a></td><td>KO series Nov 2026 - AN, iOS - Filter Category</td><td>Bharani Kumar Adusumilli</td><td class="sp">5</td></tr>
+      <tr><td><span class="pill s-prog">Testing in Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46263">POK-46263</a></td><td>[QA] Partypoker.com Dynamic Promo Changes - Testing - VC</td><td>Gayathri Devi Nuggu</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">Testing in Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46314">POK-46314</a></td><td>KO Series April Back Office ID - MAC</td><td>Saikrishna Muthoju</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">Fix In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-45773">POK-45773</a></td><td>INC2504095 - P4 - Poker client crashes during active gameplay // Optibet.lt <span class="tag grey">3rd sprint</span></td><td>Sampath Kumar Koninti</td><td class="sp">2</td></tr>
+      <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-44488">POK-44488</a></td><td>iPoker DB Code sync, Merge and Deployment in UDC</td><td>Rajendra Prasad Kathera</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46255">POK-46255</a></td><td>Regeneration of PMU events for 2023 and 2024 for list of players</td><td>Rajendra Prasad Kathera</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46262">POK-46262</a></td><td>Spike - Migrate Terracotta to Redis</td><td>Vithal Mavuluri</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46372">POK-46372</a></td><td>We are not receiving poker_hand_completion_event to loyalty.destination (e7)</td><td>Naupada Kishan Patnaik</td><td class="sp">1</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46074">POK-46074</a></td><td>JDK Upgrade — Java7 to 8 - Code Sync between Prod to Git <span class="tag grey">3rd sprint</span></td><td>Vithal Mavuluri</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46254">POK-46254</a></td><td>[QA] Partypoker.com Dynamic Promo Changes - Testing - MAC</td><td>Saikrishna Muthoju</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46258">POK-46258</a></td><td>JDK Upgrade — Java7 to 8 - qa2ha/audit setup stability</td><td>Naupada Kishan Patnaik</td><td class="sp">2</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="4">Carry-over subtotal — 13 tickets</td><td class="sp">39</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<section class="block">
+  <h2>New tickets to pull into Sprint 23</h2>
+  <p class="hint">Nothing was punted from Sprint 22 after it started, so this list has three parts. First, tickets <strong>already in Sprint 23 in Jira</strong>, including POK-44447 and POK-43442, which were pulled out of Sprint 22 before it started. Second, tickets <strong>planned for Sprint 22 but never added</strong>, which are still in the Refinement Bucket. Third, the <strong>manual adds</strong> for Sprint 23. P-levels for the INCs come from ServiceNow.</p>
+  <table>
+    <thead>
+      <tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee</th><th class="sp">Pts</th></tr>
+    </thead>
+    <tbody>
+      <tr><td colspan="5" class="none">already in Sprint 23 in Jira ↓</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-44447">POK-44447</a></td><td>Client .COM Asset Optimisation <span class="tag grey">pulled from S22 pre-start</span></td><td>Sampath Kumar Koninti</td><td class="sp">3</td></tr>
+      <tr><td><span class="pill s-todo">New</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43442">POK-43442</a></td><td>INC2455287 - P4 - Single customer issue: Cards not dealt in poker <span class="tag grey">pulled from S22 pre-start</span></td><td>Naupada Kishan Patnaik</td><td class="sp">—</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46260">POK-46260</a></td><td>JDK Upgrade — Aux services Phase 4 deployment</td><td>Naupada Kishan Patnaik</td><td class="sp">2</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46259">POK-46259</a></td><td>JDK Upgrade — Java7 to 8 - qa2ha/audit Java upgrade</td><td>Naupada Kishan Patnaik</td><td class="sp">—</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46120">POK-46120</a></td><td>JDK Upgrade - Java 7 to 8 E7 - Release Support</td><td>Vithal Mavuluri</td><td class="sp">—</td></tr>
+      <tr><td colspan="5" class="none">planned for Sprint 22, never added (Refinement Bucket) ↓</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-45293">POK-45293</a></td><td>Poker Mobile Native login Recaptcha implementation - Ladbrokes AN <span class="tag grey">pulled from S21</span></td><td>Simhadri Madhavi</td><td class="sp">5</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-45830">POK-45830</a></td><td>INC2470167 - Poker Player Notes for Optibet - follow up issue <span class="tag grey">pulled from S21</span></td><td>Sampath Kumar Koninti</td><td class="sp">2</td></tr>
+      <tr><td colspan="5" class="none">manual adds for Sprint 23 planning ↓</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46313">POK-46313</a></td><td>Migration page for Ontario mobile clients - IOS <span class="tag">manual add</span></td><td>Simhadri Madhavi</td><td class="sp">5</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43158">POK-43158</a></td><td>UKGC - Server Side analysis phase 2 <span class="tag">manual add</span></td><td>Naupada Kishan Patnaik</td><td class="sp">2</td></tr>
+      <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46419">POK-46419</a></td><td>Spike - Kafka messaging to BI for all poker events <span class="tag">manual add</span></td><td>Rajendra Prasad Kathera</td><td class="sp">—</td></tr>
+      <tr><td><span class="pill s-todo">New</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-44869">POK-44869</a></td><td>INC2489747 - P4 - Poker tables freezing <span class="tag">manual add</span></td><td>Naupada Kishan Patnaik</td><td class="sp">—</td></tr>
+      <tr><td><span class="pill s-todo">No Jira</span></td><td class="key"><a href="https://entain.service-now.com/nav_to.do?uri=incident.do?sysparm_query=number=INC2505773">INC2505773</a></td><td>P3 - partypoker.com Brazil users are not able to login and download the app <span class="tag">manual add</span> <span class="tag amber">No Jira yet</span></td><td>Unassigned</td><td class="sp">—</td></tr>
+      <tr><td><span class="pill s-todo">No Jira</span></td><td class="key"><a href="https://entain.service-now.com/nav_to.do?uri=incident.do?sysparm_query=number=INC2501650">INC2501650</a></td><td>P3 - PartyPoker Site Crash and Service Disruption Process <span class="tag">manual add</span> <span class="tag amber">No Jira yet</span></td><td>Unassigned</td><td class="sp">—</td></tr>
+    </tbody>
+    <tfoot>
+      <tr><td colspan="4">Backlog candidates — 13 items (5 already in S23 + 2 never added to S22 + 6 manual adds). POK-43442, POK-46259, POK-46120, POK-46419, POK-44869 and the 2 INCs have no estimate.</td><td class="sp">19</td></tr>
+    </tfoot>
+  </table>
+</section>
+
+<section class="block">
+  <h2>Sprint 23 by person</h2>
+  <p class="hint">Carry-over from Sprint 22 plus backlog candidates and manual adds, grouped by current Jira assignee. Final allocation confirmed at planning. Points exclude tickets with no estimate.</p>
+
+  <div class="person">
+    <h3><span>Naupada Kishan Patnaik</span><span class="meta">7 tickets · 7 pts</span></h3>
+    <table>
+      <thead><tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee in Jira</th><th class="sp">Pts</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46372">POK-46372</a></td><td>poker_hand_completion_event not reaching loyalty (e7)</td><td>Naupada Kishan Patnaik</td><td class="sp">1</td></tr>
+        <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46258">POK-46258</a></td><td>JDK qa2ha/audit setup stability</td><td>Naupada Kishan Patnaik</td><td class="sp">2</td></tr>
+        <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46260">POK-46260</a></td><td>JDK Aux services Phase 4 deployment</td><td>Naupada Kishan Patnaik</td><td class="sp">2</td></tr>
+        <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46259">POK-46259</a></td><td>JDK qa2ha/audit Java upgrade</td><td>Naupada Kishan Patnaik</td><td class="sp">—</td></tr>
+        <tr><td><span class="pill s-todo">New</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43442">POK-43442</a></td><td>INC2455287 - P4 - Cards not dealt in poker</td><td>Naupada Kishan Patnaik</td><td class="sp">—</td></tr>
+        <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-43158">POK-43158</a></td><td>UKGC - Server Side analysis phase 2 <span class="tag">manual add</span></td><td>Naupada Kishan Patnaik</td><td class="sp">2</td></tr>
+        <tr><td><span class="pill s-todo">New</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-44869">POK-44869</a></td><td>INC2489747 - P4 - Poker tables freezing <span class="tag">manual add</span></td><td>Naupada Kishan Patnaik</td><td class="sp">—</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal</td><td class="sp">7</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Rajendra Prasad Kathera</span><span class="meta">3 tickets · 6 pts</span></h3>
+    <table>
+      <thead><tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee in Jira</th><th class="sp">Pts</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-44488">POK-44488</a></td><td>iPoker DB Code sync, Merge and Deployment in UDC</td><td>Rajendra Prasad Kathera</td><td class="sp">3</td></tr>
+        <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46255">POK-46255</a></td><td>Regeneration of PMU events 2023/2024</td><td>Rajendra Prasad Kathera</td><td class="sp">3</td></tr>
+        <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46419">POK-46419</a></td><td>Spike - Kafka messaging to BI for all poker events <span class="tag">manual add</span></td><td>Rajendra Prasad Kathera</td><td class="sp">—</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal</td><td class="sp">6</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Vithal Mavuluri</span><span class="meta">3 tickets · 6 pts</span></h3>
+    <table>
+      <thead><tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee in Jira</th><th class="sp">Pts</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill s-prog">In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46262">POK-46262</a></td><td>Spike - Migrate Terracotta to Redis</td><td>Vithal Mavuluri</td><td class="sp">3</td></tr>
+        <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46074">POK-46074</a></td><td>JDK Code Sync between Prod to Git</td><td>Vithal Mavuluri</td><td class="sp">3</td></tr>
+        <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46120">POK-46120</a></td><td>JDK E7 - Release Support</td><td>Vithal Mavuluri</td><td class="sp">—</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal</td><td class="sp">6</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Sampath Kumar Koninti</span><span class="meta">3 tickets · 7 pts</span></h3>
+    <table>
+      <thead><tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee in Jira</th><th class="sp">Pts</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill s-prog">Fix In Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-45773">POK-45773</a></td><td>INC2504095 - Optibet.lt client crash</td><td>Sampath Kumar Koninti</td><td class="sp">2</td></tr>
+        <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-44447">POK-44447</a></td><td>Client .COM Asset Optimisation</td><td>Sampath Kumar Koninti</td><td class="sp">3</td></tr>
+        <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-45830">POK-45830</a></td><td>INC2470167 - Optibet Player Notes follow up</td><td>Sampath Kumar Koninti</td><td class="sp">2</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal</td><td class="sp">7</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Simhadri Madhavi</span><span class="meta">2 tickets · 10 pts</span></h3>
+    <table>
+      <thead><tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee in Jira</th><th class="sp">Pts</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-45293">POK-45293</a></td><td>reCAPTCHA Ladbrokes AN</td><td>Simhadri Madhavi</td><td class="sp">5</td></tr>
+        <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46313">POK-46313</a></td><td>Migration page for Ontario mobile clients - IOS <span class="tag">manual add</span></td><td>Simhadri Madhavi</td><td class="sp">5</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal</td><td class="sp">10</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Gayathri Devi Nuggu</span><span class="meta">2 tickets · 8 pts</span></h3>
+    <table>
+      <thead><tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee in Jira</th><th class="sp">Pts</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill s-prog">Ready for Rollout</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46208">POK-46208</a></td><td>KO Series Nov 2026 Promo Tab / config - VC</td><td>Gayathri Devi Nuggu</td><td class="sp">5</td></tr>
+        <tr><td><span class="pill s-prog">Testing in Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46263">POK-46263</a></td><td>[QA] Dynamic Promo Changes - Testing - VC</td><td>Gayathri Devi Nuggu</td><td class="sp">3</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal</td><td class="sp">8</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Saikrishna Muthoju</span><span class="meta">2 tickets · 6 pts</span></h3>
+    <table>
+      <thead><tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee in Jira</th><th class="sp">Pts</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill s-prog">Testing in Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46314">POK-46314</a></td><td>KO Series April Back Office ID - MAC</td><td>Saikrishna Muthoju</td><td class="sp">3</td></tr>
+        <tr><td><span class="pill s-todo">Open</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46254">POK-46254</a></td><td>[QA] Dynamic Promo Changes - Testing - MAC</td><td>Saikrishna Muthoju</td><td class="sp">3</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal</td><td class="sp">6</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Bharani Kumar Adusumilli</span><span class="meta">1 ticket · 5 pts</span></h3>
+    <table>
+      <thead><tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee in Jira</th><th class="sp">Pts</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill s-prog">Testing in Progress</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46209">POK-46209</a></td><td>KO series Nov 2026 - AN, iOS - Filter Category</td><td>Bharani Kumar Adusumilli</td><td class="sp">5</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal</td><td class="sp">5</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Pandhiri Bharath</span><span class="meta">1 ticket · 3 pts</span></h3>
+    <table>
+      <thead><tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee in Jira</th><th class="sp">Pts</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill s-prog">Ready for Rollout</span></td><td class="key"><a href="https://entain.atlassian.net/browse/POK-46256">POK-46256</a></td><td>reCAPTCHA Label Approach - Testing iOS</td><td>Pandhiri Bharath</td><td class="sp">3</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal</td><td class="sp">3</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="person">
+    <h3><span>Unassigned (no Jira yet)</span><span class="meta">2 items · — pts</span></h3>
+    <table>
+      <thead><tr><th>Status</th><th>Ticket</th><th>Description</th><th>Assignee in Jira</th><th class="sp">Pts</th></tr></thead>
+      <tbody>
+        <tr><td><span class="pill s-todo">No Jira</span></td><td class="key"><a href="https://entain.service-now.com/nav_to.do?uri=incident.do?sysparm_query=number=INC2505773">INC2505773</a></td><td>P3 - partypoker.com Brazil users can't log in / download the app</td><td>—</td><td class="sp">—</td></tr>
+        <tr><td><span class="pill s-todo">No Jira</span></td><td class="key"><a href="https://entain.service-now.com/nav_to.do?uri=incident.do?sysparm_query=number=INC2501650">INC2501650</a></td><td>P3 - PartyPoker Site Crash and Service Disruption Process</td><td>—</td><td class="sp">—</td></tr>
+      </tbody>
+      <tfoot><tr><td colspan="4">Subtotal: a Jira ticket and estimate are needed before planning</td><td class="sp">—</td></tr></tfoot>
+    </table>
+  </div>
+
+  <div class="note">
+    <strong>Goutham Pogaku</strong> has moved to iPoker but is still the Jira assignee on 4 older-backlog tickets: POK-40962, POK-41359, POK-43979 and POK-43984 (5 pts). Reassign them before pulling any into Sprint 23.
+  </div>
+</section>
+
+<footer class="page">
+  <p>
+    Generated 9 Nov 2026 from Entain Jira Cloud, project POK, using the Jira REST API, the Jira Sprint-field changelog and the Greenhopper Sprint 22 report (board 520, sprint 51934).
+    Sprint 22 is still active (it ends 10 Nov 15:04 UTC), so the outcome and carry-over reflect 9 Nov. Point totals exclude tickets with no estimate. INC P-levels come from ServiceNow.
+  </p>
+</footer>
+
+</div>
+</body>
+</html>

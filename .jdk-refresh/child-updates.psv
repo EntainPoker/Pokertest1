@@ -86,8 +86,8 @@ POK-40416|Closed|Kavya Bandari|5
 POK-40421|Closed|Nilakantam Nehasree|
 POK-40426|Closed|Nilakantam Nehasree|
 POK-40431|Open|Unassigned|
-POK-40436|Open|Unassigned|
-POK-40441|Open|Unassigned|
+POK-40436|Closed|Unassigned|
+POK-40441|Closed|Unassigned|
 POK-40446|Open|Unassigned|
 POK-40451|Closed|Shaik Rajiya|
 POK-40456|Open|Unassigned|
@@ -114,8 +114,8 @@ POK-40974|Closed|Nilakantam Nehasree|5
 POK-41047|Closed|Vithal Mavuluri|1
 POK-41048|Closed|Vithal Mavuluri|2
 POK-41049|Open|Vithal Mavuluri|
-POK-41050|Open|Unassigned|
-POK-41051|Open|Unassigned|
+POK-41050|Closed|Unassigned|
+POK-41051|Closed|Unassigned|
 POK-41053|Closed|Shaik Rajiya|1
 POK-41054|Closed|Shaik Rajiya|2
 POK-41055|Closed|Prem Kumar Adepu|2
@@ -152,12 +152,12 @@ POK-41180|Closed|Prem Kumar Adepu|3
 POK-41181|Closed|Prem Kumar Adepu|3
 POK-41182|Closed|Prem Kumar Adepu|2
 POK-41183|Closed|Prem Kumar Adepu|2
-POK-41184|In Progress|Nilakantam Nehasree|1
-POK-41185|In Progress|Nilakantam Nehasree|3
+POK-41184|Closed|Nilakantam Nehasree|1
+POK-41185|Closed|Nilakantam Nehasree|3
 POK-41186|Closed|Shaik Rajiya|5
-POK-41187|Open|Nilakantam Nehasree|2
-POK-41188|Open|Nilakantam Nehasree|3
-POK-41190|In Progress|Nilakantam Nehasree|1
+POK-41187|Closed|Nilakantam Nehasree|2
+POK-41188|Closed|Nilakantam Nehasree|3
+POK-41190|Closed|Nilakantam Nehasree|1
 POK-41191|Closed|Shaik Rajiya|3
 POK-41192|Closed|Shaik Rajiya|1
 POK-41193|Closed|Shaik Rajiya|2
@@ -168,7 +168,7 @@ POK-41197|Closed|Prem Kumar Adepu|2
 POK-41198|Closed|Prem Kumar Adepu|2
 POK-41199|Closed|Prem Kumar Adepu|2
 POK-41246|Closed|Ramesh Sriramula|1
-POK-41275|Open|Priyabrata Rout|
+POK-41275|Closed|Priyabrata Rout|
 POK-41347|Closed|Gayathri Devi Nuggu|
 POK-41369|Closed|Vithal Mavuluri|3
 POK-41387|Closed|Vithal Mavuluri|5
@@ -258,8 +258,8 @@ POK-41522|Closed|Vithal Mavuluri|1
 POK-41523|Closed|Gayathri Devi Nuggu|2
 POK-41524|Closed|Vithal Mavuluri|3
 POK-41525|In Progress|Vithal Mavuluri|2
-POK-41526|Open|Vithal Mavuluri|
-POK-41527|Open|Unassigned|
+POK-41526|Closed|Vithal Mavuluri|
+POK-41527|Closed|Unassigned|
 POK-41529|Closed|Goutham Pogaku|2
 POK-41530|Closed|Goutham Pogaku|2
 POK-41531|Open|Unassigned|0
@@ -301,10 +301,10 @@ POK-41936|Closed|Naupada Kishan Patnaik|1
 POK-41937|Open|Naupada Kishan Patnaik|1
 POK-41944|Closed|Abhishek Bhaskaran|1
 POK-41945|Closed|Abhishek Bhaskaran|1
-POK-41946|Open|Abhishek Bhaskaran|1
+POK-41946|Closed|Abhishek Bhaskaran|1
 POK-41947|Closed|Abhishek Bhaskaran|1
-POK-41948|Open|Unassigned|2
-POK-41960|Open|Unassigned|2
+POK-41948|Closed|Unassigned|2
+POK-41960|Closed|Unassigned|2
 POK-41961|Closed|Naupada Kishan Patnaik|
 POK-41962|Closed|Naupada Kishan Patnaik|
 POK-41963|Closed|Bharani Kumar Adusumilli|
@@ -351,34 +351,34 @@ POK-42003|Closed|Naupada Kishan Patnaik|
 POK-42004|Closed|Naupada Kishan Patnaik|
 POK-42007|Closed|Naupada Kishan Patnaik|
 POK-42009|Closed|Shiva Krishna Reddy Kamireddy|1
-POK-42010|Open|Shiva Krishna Reddy Kamireddy|1
+POK-42010|Closed|Shiva Krishna Reddy Kamireddy|1
 POK-42011|Closed|Shiva Krishna Reddy Kamireddy|1
 POK-42012|Closed|Shiva Krishna Reddy Kamireddy|1
-POK-42013|Open|Shiva Krishna Reddy Kamireddy|2
-POK-42014|Open|Shiva Krishna Reddy Kamireddy|2
+POK-42013|Closed|Shiva Krishna Reddy Kamireddy|2
+POK-42014|Closed|Shiva Krishna Reddy Kamireddy|2
 POK-42015|Closed|Abhishek Bhaskaran|1
 POK-42016|Closed|Abhishek Bhaskaran|1
 POK-42017|Closed|Abhishek Bhaskaran|1
 POK-42018|Closed|Abhishek Bhaskaran|1
-POK-42019|Open|Unassigned|2
-POK-42020|Open|Unassigned|2
-POK-42021|Open|Shiva Krishna Reddy Kamireddy|1
-POK-42022|Open|Shiva Krishna Reddy Kamireddy|1
-POK-42023|Open|Shiva Krishna Reddy Kamireddy|1
-POK-42024|Open|Shiva Krishna Reddy Kamireddy|1
-POK-42025|Open|Shiva Krishna Reddy Kamireddy|2
-POK-42026|Open|Shiva Krishna Reddy Kamireddy|2
+POK-42019|Closed|Unassigned|2
+POK-42020|Closed|Unassigned|2
+POK-42021|Closed|Shiva Krishna Reddy Kamireddy|1
+POK-42022|Closed|Shiva Krishna Reddy Kamireddy|1
+POK-42023|Closed|Shiva Krishna Reddy Kamireddy|1
+POK-42024|Closed|Shiva Krishna Reddy Kamireddy|1
+POK-42025|Closed|Shiva Krishna Reddy Kamireddy|2
+POK-42026|Closed|Shiva Krishna Reddy Kamireddy|2
 POK-42027|Closed|Kavya Bandari|1
 POK-42028|Closed|Kavya Bandari|1
 POK-42029|Closed|Kavya Bandari|1
 POK-42030|Closed|Kavya Bandari|1
-POK-42031|Open|Unassigned|2
-POK-42032|Open|Unassigned|2
+POK-42031|Closed|Ramesh Sriramula|2
+POK-42032|Closed|Ramesh Sriramula|2
 POK-42033|Closed|Abhishek Bhaskaran|1
 POK-42034|Closed|Abhishek Bhaskaran|1
 POK-42035|Closed|Abhishek Bhaskaran|1
 POK-42036|Closed|Abhishek Bhaskaran|1
-POK-42037|Open|Abhishek Bhaskaran|2
+POK-42037|Closed|Abhishek Bhaskaran|2
 POK-42038|Closed|Abhishek Bhaskaran|2
 POK-42039|Closed|Prem Kumar Adepu|
 POK-42040|Closed|Prem Kumar Adepu|
@@ -596,8 +596,8 @@ POK-43555|Closed|Pandhiri Bharath|
 POK-43564|Closed|Kavya Bandari|5
 POK-43591|Closed|Unassigned|
 POK-43716|Closed|Shaik Rajiya|8
-POK-43718|Open|Naupada Kishan Patnaik|
-POK-43719|Open|Shiva Krishna Reddy Kamireddy|
+POK-43718|Closed|Naupada Kishan Patnaik|
+POK-43719|Closed|Shiva Krishna Reddy Kamireddy|
 POK-43724|Closed|Chinthalapati Sravani|2
 POK-43726|Closed|Nilakantam Nehasree|3
 POK-43844|Closed|Gayathri Devi Nuggu|
@@ -605,13 +605,10 @@ POK-43849|Closed|Gayathri Devi Nuggu|
 POK-43851|Open|Vithal Mavuluri|
 POK-43852|Closed|Gayathri Devi Nuggu|
 POK-43853|Open|Vithal Mavuluri|
-POK-43910|Open|Shiva Krishna Reddy Kamireddy|
+POK-43910|Closed|Shiva Krishna Reddy Kamireddy|
 POK-43913|Closed|Vithal Mavuluri|
 POK-43932|Closed|Vithal Mavuluri|
-POK-43955|Open|Vithal Mavuluri|2
-POK-43957|Open|Vithal Mavuluri|2
-POK-43958|Open|Vithal Mavuluri|2
-POK-43979|Open|Goutham Pogaku|2
+POK-43979|Closed|Goutham Pogaku|2
 POK-43994|Closed|Nilakantam Nehasree|3
 POK-43996|Closed|Nilakantam Nehasree|3
 POK-44034|Closed|Naupada Kishan Patnaik|
@@ -658,7 +655,7 @@ POK-45968|Open|Vithal Mavuluri|
 POK-45971|Open|Vithal Mavuluri|
 POK-46028|Closed|Nilakantam Nehasree|2
 POK-46050|Open|Prem Kumar Adepu|
-POK-46061|Open|Prem Kumar Adepu|
+POK-46061|Closed|Prem Kumar Adepu|
 POK-46067|Closed|Prem Kumar Adepu|3
 POK-46068|Closed|Prem Kumar Adepu|2
 POK-46100|Closed|Shaik Rajiya|2
@@ -681,3 +678,4 @@ POK-46223|Open|Mahesh Eerla|
 POK-46224|Open|Mahesh Eerla|
 POK-46225|Open|Mahesh Eerla|
 POK-46284|In Progress|Nilakantam Nehasree|3
+POK-46417|Open|Banisetty Avinash|1

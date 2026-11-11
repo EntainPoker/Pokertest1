@@ -50,6 +50,7 @@ Windows Scheduled Task **`PokerIncidentReport`** runs `run-report.cmd` **daily a
   1. `powershell -ExecutionPolicy Bypass -File "pull-live.ps1"` — pulls all ~717 JDK tickets to `.live-pull.json` (read-only).
   2. `node refresh-from-live.js` — regenerates epics.psv, targets.psv, child-updates.psv, new-children.psv, summaries.psv, data-as-of.txt.
   3. `node build.js` — rebuilds `poker-jdk-epic-dashboard.html` (keeps a backup).
+  4. `node build-confluence.js` — writes `poker-jdk-epic-dashboard-confluence.html` (Confluence copy-paste version: same sections/epic tables, no child rows, inline Confluence-palette colours, text progress bars). Paste target: Confluence space INIPOK → page "Poker JDK Migration".
 
 ### CRITICAL — correct Jira host (the #1 cause of "auth failing")
 - Direct REST/Basic auth MUST use **`https://entain.atlassian.net`** — the host from `JIRA_URL` in `~/.kiro/settings/mcp.json`.
