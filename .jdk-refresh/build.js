@@ -82,6 +82,8 @@ for (const raw of blocks) {
       });
     }
   }
+  // Guard: an epic must only appear once (POK-40379 was once rendered in two sections).
+  if (epics.some(x => x.key === e.key)) continue;
   epics.push(e);
 }
 
