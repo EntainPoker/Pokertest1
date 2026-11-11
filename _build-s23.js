@@ -333,7 +333,7 @@ ${table(['Status', 'Ticket', 'Description', 'Punted from', 'Assignee', 'Pts'], o
 <!-- PART 2 — SPRINT 22 OUTCOME                                    -->
 <!-- ============================================================ -->
 <div class="phase review">✅ Sprint 22 Outcome</div>
-<p class="phase-sub">${s22Closed ? `<strong>Final outcome</strong>: Sprint 22 closed ${dTime(s22End)} UTC.` : `Where the Sprint 22 board stands <strong>as of ${asOfShort}</strong> (the sprint ends ${dTime(s22End)} UTC).`} Completed work versus work not completed, covering both committed and mid-sprint tickets.</p>
+<p class="phase-sub">${s22Closed ? `<strong>Final outcome</strong>: Sprint 22 closed ${dTime(s22End)} UTC.` : s22Overdue ? `Where the Sprint 22 board stands <strong>as of ${asOfShort}</strong>. The sprint passed its end date (${dTime(s22End)} UTC) but has not been closed in Jira yet, so this is near-final.` : `Where the Sprint 22 board stands <strong>as of ${asOfShort}</strong> (the sprint ends ${dTime(s22End)} UTC).`} Completed work versus work not completed, covering both committed and mid-sprint tickets.</p>
 
 <section class="block">
   <h2>Sprint 22 — Completed</h2>
