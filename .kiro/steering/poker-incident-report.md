@@ -60,6 +60,13 @@ Windows Scheduled Task **`PokerIncidentReport`** runs `run-report.cmd` **daily a
 - The `token.txt` used here is the SAME Jira API token as the incident report (Kiro Incident Reports folder). The MCP `JIRA_API_TOKEN` value in mcp.json is the same string but is a PROXY credential for the MCP gateway — for the *script* just read `token.txt`.
 - SP field = `customfield_10042`; indicative end = `customfield_10452`.
 
+### Epic moves / new epics (fixed 11 Nov 2026)
+- build.js parses each epic's child list from the PREVIOUS HTML. It now **re-homes every child to its live parent** from `.live-pull.json` (step 2b), so tickets moved between epics in Jira move on the dashboard too. Dry-run: `node build.js --rehome-dry`; list moves: `--rehome-verbose`.
+- **New epics are NOT auto-discovered**: the pull scope is the fixed key list in `export-jql.txt` (both the `key in (...)` AND `parent in (...)` lists). Add new JDK epic keys to BOTH lists. Added 11 Nov: POK-46416 (BKO), POK-46168, POK-46063. build.js creates a row for any epic in the pull that isn't on the page yet.
+- To spot missing epics: search `project = POK AND issuetype = Epic AND (summary ~ "JDK" OR summary ~ "Java")` and compare with the list.
+- POK-40379 (Original JDK Epic) was Closed in Jira on 11 Nov; build.js keeps it only in the Original section (excluded from Obsolete) and de-dupes epics on parse.
+- Known non-live rows kept as-is: COR-90769, COR-93024 (COR project, still under POK-40379); POK-42335/42333/42248 under epics 42334/42332/42247, which no longer return from Jira (deleted or no access).
+
 ### Pending SP rules
 - Child-level orange Pending SP shows for every OPEN ticket that has SP.
 - Epic-level Pending SP total shows ONLY for epics assigned to **Lloyd Watts2** or **Rajendra Prasad Kathera** (`isPendingOwner` in build.js) — not Neha/Shaik/others.
@@ -77,7 +84,10 @@ Windows Scheduled Task **`PokerIncidentReport`** runs `run-report.cmd` **daily a
 - **Between sprints** (last sprint closed, next not started) there is NO active sprint. `$currentComSprint` (added 11 Nov 2026) falls back to the next future sprint so the current-sprint incident pull still works; the status pull skips cleanly when there are no keys. Before this fix it threw two `400 Bad Request` errors. Backup of the pre-fix script: `build-com-dashboard.ps1.bak-11Nov`.
 - **Baselines + live additions** (do not "simplify" to live-only): Avg P3 = 15 hand-verified to end of S20 + new P3-in-title INCs created since 14 Oct not in `$everP3`; Avg Staging Login = 19 hand-counted to 28 Sep + login/sign-in staging tickets raised since. A pure keyword count gives 11, not 19.
 - Mahesh Eerla and Goutham Pogaku moved to iPoker: removed from the squad roster and `$comSquadNames`; their incidents show in section 3 of the .COM Full INC Backlog (`$movedSquadNames`). Goutham stays in the SP-per-developer history.
-- Still NOT live: the ServiceNow no-Jira list `$snOpsData` and `$snPriByInc` (no `servicenow-secret.txt`). Refresh by hand via the ServiceNow MCP.
+- Still NOT live: the ServiceNow no-Jira list `$snOpsData` and `$snPriByInc` (no `servicenow-secret.txt`). Refresh by hand via the ServiceNow MCP. Last cross-check **12 Nov 2026** (`$snAsOf`): all 14 visible entries still active; INC2485319 and INC2481132 no longer returned by ServiceNow (not .COM, no effect).
+- **New-incident check (how to):** (1) SN `assignment_group.name=LO-Poker (LO-POK)^active=true^opened_at>=<last check>`; (2) SN `active=true^assigned_to.nameIN<squad names>`; compare each INC against the Full INC Backlog tab. New SN incidents normally get a Jira POK ticket automatically ("Jira Incident created" work note), so they arrive via the live Jira pull.
+- **"Jira Assigned Team" column** (added 12 Nov 2026) on the .COM Full INC Backlog section 2 table ("All Other .COM Incidents"): live Jira `customfield_10449` for each row's POK key, green text; grey "Not set" if blank; "-" if no Jira. It is NOT the "Assigned Team" column next to it (that one is the dashboard's .COM categorisation, always POK>.com Poker). Section 2 has its own `$comFullHeader` / `$comFullColgroup`; the shared `$tableHeader` / `$colgroup` are unchanged. Pre-change script: `build-com-dashboard.ps1.bak-12Nov`.
+- **Known classification gap:** Jira incidents with NO Assigned Team default to .COM unless the Jira title contains a market keyword (`Get-SuggestedTeam`). The ServiceNow label (e.g. BetMGM, on.partypoker.ca) is not used. Example 12 Nov: INC2535810 (BetMGM NJ/MI/PA/WV) and INC2534264 (on.partypoker.ca, Ontario → US per the keyword rule) show as suggested .COM.
 
 ### Refresh sequence (run from `Kiro Incident Reports\`)
 Two helper scripts produce cached JSON that `build-com-dashboard.ps1` reads. Run them first if you want those numbers refreshed, then run the main build (or just run `run-com-dashboard.cmd`):
