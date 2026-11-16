@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>German SAFE - Max 4 Tables Gameplay</title>
+<style>
+  :root {
+    --bg: #f4f5f7; --panel: #ffffff; --ink: #172b4d; --soft: #5e6c84; --line: #dfe1e6;
+    --answer: #0747a6; --answer-bg: #deebff;
+    --confirm: #974f0c; --confirm-bg: #fff4e5; --confirm-line: #ff991f;
+    --risk: #bf2600; --risk-bg: #ffebe6;
+    --ok: #006644; --ok-bg: #e3fcef;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px; background: var(--bg); color: var(--ink);
+         font: 14px/1.55 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .wrap { max-width: 1100px; margin: 0 auto; }
+  header.page { background: linear-gradient(135deg, #243357, #2f2b57); color: #fff;
+                border-radius: 8px; padding: 20px 24px; margin-bottom: 20px; }
+  header.page h1 { margin: 0 0 6px; font-size: 24px; }
+  header.page p { margin: 0; color: #c9d1e6; font-size: 13px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 20px; font-size: 12px; }
+  .legend span { padding: 4px 10px; border-radius: 4px; font-weight: 600; }
+  .lg-q { background: var(--panel); border: 1px solid var(--line); }
+  .lg-a { background: var(--answer-bg); color: var(--answer); }
+  .lg-c { background: var(--confirm-bg); color: var(--confirm); }
+  .lg-r { background: var(--risk-bg); color: var(--risk); }
+  section.block { background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+                  padding: 18px 22px; margin-bottom: 20px; }
+  section.block > h2 { margin: 0 0 4px; font-size: 18px; padding-bottom: 8px; border-bottom: 2px solid var(--ink); }
+  .scenario { color: var(--soft); font-style: italic; margin: 10px 0 16px; }
+  .q { margin: 16px 0 6px; font-weight: 600; }
+  .q::before { content: "\2022  "; }
+  .a { margin: 0 0 6px 16px; padding: 10px 14px; background: var(--answer-bg); color: var(--answer);
+       border-left: 4px solid var(--answer); border-radius: 4px; }
+  .a p { margin: 0 0 6px; } .a p:last-child { margin-bottom: 0; }
+  .confirm { display: block; margin-top: 8px; padding: 6px 10px; background: var(--confirm-bg); color: var(--confirm);
+             border-left: 3px solid var(--confirm-line); border-radius: 3px; font-size: 13px; }
+  .evidence { display: block; margin-top: 8px; padding: 8px 12px; background: #eae6ff; color: #403294;
+              border-left: 3px solid #6554c0; border-radius: 3px; font-size: 13px; }
+  .evidence b.tag { display: block; margin-bottom: 4px; }
+  .evidence ul { margin: 0; padding-left: 18px; } .evidence li { margin-bottom: 3px; }
+  .lg-e { background: #eae6ff; color: #403294; }
+  .gt { margin: 6px 0 0; } .gt td, .gt th { padding: 6px 10px; font-size: 13px; }
+  .gt td { color: var(--answer); } .gt th { color: var(--soft); }
+  .risk { display: block; margin-top: 8px; padding: 6px 10px; background: var(--risk-bg); color: var(--risk);
+          border-left: 3px solid var(--risk); border-radius: 3px; font-size: 13px; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+  th, td { padding: 9px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+  thead th { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--soft); background: #fafbfc; }
+  td.ans { color: var(--answer); }
+  td.cf { color: var(--confirm); font-size: 13px; }
+  .pill { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px; font-weight: 600; }
+  .p-ok { background: var(--ok-bg); color: var(--ok); }
+  .p-no { background: var(--risk-bg); color: var(--risk); }
+  .p-cf { background: var(--confirm-bg); color: var(--confirm); }
+  ul.sc { margin: 8px 0 0; padding-left: 20px; } ul.sc li { margin-bottom: 8px; }
+  ol.ns li { margin-bottom: 6px; }
+  footer.page { color: var(--soft); font-size: 12px; margin-top: 10px; }
+  @media print { body { background: #fff; padding: 0; } section.block { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="page">
+  <h1>German SAFE - Max 4 Tables Gameplay</h1>
+  <p>Questions about special OP scenarios (general exchange OP &ndash; no violations on the part of Entain). Draft answers prepared 13 Nov 2026 for Ganesh and Florian.</p>
+  <p>Source: <i>German Toleration Regime &ndash; Poker Impact (pp.de, bwin.de, bpremium.de)</i>, v1.8, 1 Oct 2020 (A. R. Pimenta, Kiran Kumar Chowdhary).</p>
+</header>
+
+<div class="legend">
+  <span class="lg-q">Question (from the regulator)</span>
+  <span class="lg-a">Answer (per the 2020 spec)</span>
+  <span class="lg-c">&#9888; To confirm with Engineering / Compliance</span>
+  <span class="lg-e">&#10071; Evidence needed (screen recording)</span>
+  <span class="lg-r">Risk to flag</span>
+</div>
+
+<!-- ============================================================ -->
+<section class="block">
+  <h2>1. Handling Player Sit-Out</h2>
+  <p class="scenario">Scenario: Player registers for 3 tournaments in the evening (9 p.m.). Shortly before the start of the tournaments, the player is already playing cash games at two tables.</p>
+
+  <div class="q">How is it ensured that the player can only play at four tables at the same time at 9 p.m.?</div>
+  <div class="a">
+    <p>A player can have a maximum of <b>4 Poker tables open at the same time</b>, across Cash, Fast Forward, Sit &amp; Go and MTT. At 9 p.m. the player already has 2 cash tables open, so 2 of the tournament tables can open (4 in total). The 3rd tournament table does <b>not</b> open.</p>
+    <p>The check runs in the poker client, before any request is sent to the server.</p>
+    <span class="confirm">&#9888; Confirm the limit is still enforced the same way today, and whether it is counted per client/device or across the player's whole account.</span>
+    <span class="evidence"><b class="tag">&#10071; Screen recording confirmation needed:</b>
+      <ul>
+        <li>Player with 2 cash tables open, registered for 3 MTTs that start at the same time: only 2 tournament tables open (4 in total) and the 3rd does not open.</li>
+        <li>Player with 4 tables open tries to open a 5th <b>cash</b> table: it cannot be opened.</li>
+        <li>Player with 4 tables open tries to open a 5th <b>FF</b> table: it cannot be opened.</li>
+      </ul>
+    </span>
+  </div>
+
+  <div class="q">Is the player informed about this or is a game automatically &ldquo;paused&rdquo; or closed.</div>
+  <div class="a">
+    <p>The player is <b>informed</b>. A pop-up tells them they already have 4 Poker tables open, that they need to close one to open the new tournament table, and that they can open the tournament from <b>My Tourneys</b>.</p>
+    <p>The spec does <b>not</b> describe any game being automatically paused or closed.</p>
+    <span class="confirm">&#9888; Confirm no automatic pause or close exists in the current platform.</span>
+    <span class="evidence"><b class="tag">&#10071; Screen recording confirmation needed:</b>
+      <ul>
+        <li>The pop-up shown when a tournament starts and 4 tables are already open.</li>
+        <li>The warning shown when registering for an MTT / SNG with 4 tables open, and what happens when the player clicks <b>Yes</b>.</li>
+        <li>That no open cash, FF or tournament table is paused or closed by the platform when the limit is reached.</li>
+        <li>The player opening the waiting tournament from <b>My Tourneys</b> after closing a table.</li>
+        <li>With 4 tables active, the player tries to join another <b>cash game</b> and is <b>blocked</b> from joining a 5th table, including the message shown.</li>
+        <li>End-to-end: with 4 tables active, the 5th table (an MTT that has started) is blocked and the player is <b>being blinded out</b> on it. The player then <b>closes one active table</b> and <b>opens the previously blocked MTT table</b>, showing the blinds already lost.</li>
+      </ul>
+    </span>
+  </div>
+
+  <div class="q">If a sit-out occurs automatically, how is it decided which table or game is &ldquo;paused&rdquo; or closed?</div>
+  <div class="a">
+    <p>The platform does not choose and does not pause or close a table itself. To free a space, the <b>player closes one of their open tables</b>, then opens the waiting tournament from <b>My Tourneys</b>. There is no separate &ldquo;switch table&rdquo; option; closing a table is the only way to free a space.</p>
+    <p>The only way a player can end up with more than 4 tables is through <b>registered tournaments starting</b>. What happens depends on the game type:</p>
+    <table class="gt">
+      <thead><tr><th style="width:18%">Game type</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><td><b>MTT</b></td><td>The tournament whose table did not open: the player is <b>sat out</b>, blinds and antes are <b>posted automatically</b> and hands are auto-folded, so the player is gradually <b>blinded out</b> until they open the table or are eliminated.</td></tr>
+        <tr><td><b>Cash</b></td><td>Not applicable. It is <b>not possible to load a cash table when 4 tables are active</b>, so a cash table is never sat out because of the limit.</td></tr>
+        <tr><td><b>Fast Forward</b></td><td>Not applicable. It is <b>not possible to load an FF table when 4 tables are active</b> (the FF lobby also caps a player at 4), so an FF table is never sat out because of the limit.</td></tr>
+      </tbody>
+    </table>
+    <span class="confirm">&#9888; The spec sets the 4-table cap for Cash, FF, SNG and MTT, and the only override it describes is the Yes option when registering for an SNG / MTT. It does not separately describe the cash / FF join being blocked, so this is covered by the Q1 recordings (5th cash and 5th FF table cannot be opened).</span>
+    <span class="evidence"><b class="tag">&#10071; Screen recording confirmation needed:</b>
+      <ul>
+        <li><b>Cash game tables:</b> it is not possible to load a cash table with 4 tables active.</li>
+        <li><b>FF cash game tables:</b> it is not possible to load an FF table with 4 tables active.</li>
+        <li><b>MTT tournament tables:</b> what happens to the tournament whose table could not open. Is the player sitting out and blinded out?</li>
+        <li>The player closing one open table to free a space, then opening the waiting tournament from <b>My Tourneys</b>.</li>
+      </ul>
+    </span>
+    <span class="risk">For MTTs, the player holds a 5th seat (being blinded out) even though only 4 tables are open. Compliance should decide whether that counts as &ldquo;playing&rdquo; at a 5th table.</span>
+  </div>
+
+  <div class="q">How is a potential automatic pause reported to the Safe Server?</div>
+  <div class="a">
+    <p>Not covered by the spec. In 2020 no reporting to the regulator was required until a licence was issued (&ldquo;XMLs will need to be sent when this comes through in 2022&rdquo;).</p>
+    <span class="confirm">&#9888; Engineering / Platform to provide the current Safe Server events: table open/close, sit-out, auto-fold and tournament seating.</span>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section class="block">
+  <h2>2. Tournament Registration and Non-Attendance</h2>
+  <p class="scenario">Scenario: A player registers for a tournament scheduled to start at 8:00 p.m. but does not attend when the tournament begins and has not cancelled the registration beforehand.</p>
+  <p class="q" style="margin-bottom:0">The regulators have asked:</p>
+
+  <div class="q">How is the player's tournament registration handled in this situation?</div>
+  <div class="a">
+    <p>The spec does not change normal behaviour, so the player <b>stays registered</b>. Registration is not cancelled automatically when the player does not show up.</p>
+    <span class="evidence"><b class="tag">&#10071; Screen recording confirmation needed:</b>
+      <ul>
+        <li>How the player's tournament registration is handled in this situation (player registered, does not attend, has not cancelled).</li>
+      </ul>
+    </span>
+  </div>
+
+  <div class="q">Is the player still automatically seated at a tournament table, in line with typical industry behaviour?</div>
+  <div class="a">
+    <p>Expected <b>yes</b>, in line with industry standard. The player is seated at the start, blinds and antes are posted for them and their hands are auto-folded until they return or are eliminated.</p>
+    <span class="evidence"><b class="tag">&#10071; Screen recording confirmation needed:</b>
+      <ul>
+        <li>The player is still automatically seated at a tournament table, in line with typical industry behaviour.</li>
+      </ul>
+    </span>
+  </div>
+
+  <div class="q">At what point is the registration considered active &mdash; when the player registers, when the buy-in is processed, or when the tournament begins?</div>
+  <div class="a">
+    <p>Not stated in the spec.</p>
+    <span class="confirm">&#9888; Engineering to confirm.</span>
+  </div>
+
+  <div class="q">Is an active participation or registration event reported to the German Safe Server even though the player has not attended or actively participated?</div>
+  <div class="a">
+    <p>Not covered by the spec.</p>
+    <span class="confirm">&#9888; Engineering to confirm.</span>
+  </div>
+</section>
+
+<!-- ============================================================ -->
+<section class="block">
+  <h2>3. How the 4-table limit works by game type</h2>
+  <table>
+    <thead><tr><th style="width:15%">Game type</th><th style="width:12%">Offered on .DE</th><th style="width:43%">Per the 2020 spec</th><th>To confirm</th></tr></thead>
+    <tbody>
+      <tr><td><b>MTT</b></td><td><span class="pill p-ok">Yes</span></td>
+          <td class="ans">Registration is <b>not blocked</b>. A player can register for 10+ MTTs. At 4 open tables the client warns them; if they click <b>Yes</b> they are still registered. Only 4 tables can be open at once.</td>
+          <td class="cf">What happens to a seat whose table is not open.</td></tr>
+      <tr><td><b>Sit &amp; Go / MTSG</b></td><td><span class="pill p-ok">Yes</span></td>
+          <td class="ans">Same as MTT. The original cap of 4 SNG registrations was removed because the total open-table check replaced it.</td>
+          <td class="cf">SNGs start as soon as they fill, so a 5th start can happen at any time.</td></tr>
+      <tr><td><b>Cash</b></td><td><span class="pill p-ok">Yes</span></td>
+          <td class="ans">Grouped tables only (player cannot pick a table). Counts towards the 4.</td>
+          <td class="cf">Recording to show a cash table cannot be loaded with 4 tables active.</td></tr>
+      <tr><td><b>Fast Forward cash</b></td><td><span class="pill p-ok">Yes</span></td>
+          <td class="ans">1 FF table counts as 1 cash table. The FF lobby allows a maximum of 4.</td>
+          <td class="cf">Recording to show an FF table cannot be loaded with 4 tables active (FF counts in the same total as cash and tournaments).</td></tr>
+      <tr><td><b>Satellites</b></td><td><span class="pill p-cf">Assumed</span></td>
+          <td class="ans">Not mentioned in the spec. Assumed to follow MTT / SNG rules.</td>
+          <td class="cf">Whether winning a satellite auto-registers the player for the target event without the warning.</td></tr>
+      <tr><td><b>Spins</b></td><td><span class="pill p-no">No</span></td>
+          <td class="ans">Not offered on .DE.</td>
+          <td class="cf">Confirm still true.</td></tr>
+      <tr><td><b>Shortdeck</b></td><td><span class="pill p-no">No</span></td>
+          <td class="ans">Not offered on .DE.</td>
+          <td class="cf">Confirm still true.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============================================================ -->
+<section class="block">
+  <h2>4. Scenarios where a player could be active on more than 4 tables</h2>
+  <p class="scenario">The limit controls how many tables are <b>open</b>, not how many <b>seats</b> a player holds. These are the cases where a player could hold more than 4 seats.</p>
+  <ul class="sc">
+    <li><b>Registers for 5+ MTTs and clicks Yes at the warning.</b> All start: 4 tables open, the rest stay seated server-side and are auto-folded.</li>
+    <li><b>2 MTT + 2 Cash + 1 FF.</b> All 5 cannot be open at once. But if 2 cash and 1 FF are open first and then 2 MTTs start, the 2nd MTT does not open while the player still holds its seat &ndash; 5 seats. <span style="color:var(--confirm)">&#9888;</span></li>
+    <li><b>2 cash tables open, then 3 MTTs start</b> (the regulator's own scenario): 4 open + 1 seated but closed.</li>
+    <li><b>An SNG fills while 4 tables are already open.</b> It starts immediately but cannot be opened.</li>
+    <li><b>Late registration</b> into an MTT while 4 tables are open: Yes at the warning seats the player straight away.</li>
+    <li><b>Desktop and mobile at the same time.</b> If the count is kept per client/device rather than per account, the player could exceed 4. <span style="color:var(--confirm)">&#9888;</span></li>
+    <li><b>Satellite win that auto-registers</b> the player for the target event, without the warning. <span style="color:var(--confirm)">&#9888;</span></li>
+    <li><b>Two tournaments starting at the same second</b> could both pass the check. <span style="color:var(--confirm)">&#9888;</span></li>
+    <li><b>Multi-day / flighted events:</b> each flight is a separate registration.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ -->
+<section class="block">
+  <h2>5. Known limitations</h2>
+  <ul class="sc">
+    <li>The limit is on <b>open tables</b>, not on <b>seats held</b> server-side.</li>
+    <li>At registration it is a <b>warning the player can override</b>, not a block.</li>
+    <li>The check runs <b>in the client</b>, so it may not hold across several devices.</li>
+    <li>The source spec dates from <b>October 2020</b>, before the GGL licence and the Safe Server. Current behaviour may differ.</li>
+  </ul>
+</section>
+
+<!-- ============================================================ -->
+<section class="block">
+  <h2>6. Next steps</h2>
+  <ol class="ns">
+    <li><b>Engineering</b> (Kiran Kumar Chowdhary as spec co-author, Rajendra Prasad Kathera): confirm every &#9888; item. Most urgent: screen recordings of the MTT seat being sat out and blinded out, and of a cash / FF table not loading with 4 tables active.</li>
+    <li><b>Engineering / Platform:</b> list the Safe Server events for table open/close, sit-out, auto-fold, registration and seating.</li>
+    <li><b>Compliance:</b> validate the regulatory interpretation &ndash; in particular whether a seat being auto-folded counts as &ldquo;playing&rdquo;.</li>
+    <li><b>Ganesh and Florian:</b> brief before the discussion once answers are in.</li>
+  </ol>
+</section>
+
+<footer class="page">
+  Draft for internal review only. Not to be used externally until Compliance has validated the regulatory interpretation.
+</footer>
+
+</div>
+</body>
+</html>
