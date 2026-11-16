@@ -79,8 +79,9 @@
 <section class="block">
   <h2>1. Handling Player Sit-Out</h2>
   <p class="scenario">Scenario: A player registers for three tournaments scheduled to start at 9:00 p.m. Shortly before those tournaments begin, the player is already participating in cash games at two tables.</p>
+  <p class="q" style="margin-bottom:0">The regulators have asked:</p>
 
-  <div class="q">How is it ensured that the player can only play at four tables at the same time at 9 p.m.?</div>
+  <div class="q">How is it ensured that the player can only actively participate in four tables simultaneously when the tournaments begin at 9:00 p.m.?</div>
   <div class="a">
     <p>The poker client limits every player to a maximum of <b>4 Poker tables open at the same time</b>, counted across Cash, Fast Forward, Spins and MTT combined. A 5th table cannot be opened.</p>
     <p>When a player who already has 4 tables open tries to register for a further tournament, they are warned: <i>&ldquo;You can only play 4 tables concurrently. Do you want to proceed?&rdquo;</i></p>
@@ -96,7 +97,7 @@
     </span>
   </div>
 
-  <div class="q">Is the player informed about this or is a game automatically &ldquo;paused&rdquo; or closed.</div>
+  <div class="q">Is the player informed that the limit has been reached, or is a game automatically paused or closed?</div>
   <div class="a">
     <p>The player is <b>informed</b>. No game is automatically paused or closed by the platform.</p>
     <p>When a registered tournament starts while the player already has 4 tables open, a pop-up tells them they have reached the 4-table maximum, that they need to close one of their open tables to play the new tournament, and that they can open it from <b>My Tourneys</b>.</p>
@@ -111,7 +112,7 @@
     </span>
   </div>
 
-  <div class="q">If a sit-out occurs automatically, how is it decided which table or game is &ldquo;paused&rdquo; or closed?</div>
+  <div class="q">If an automatic sit-out occurs, how does the platform determine which table or game is paused, closed or placed into auto-fold?</div>
   <div class="a">
     <p>The platform does not choose and does not pause or close a table itself. To free a space, the <b>player closes one of their open tables</b>, then opens the waiting tournament from <b>My Tourneys</b>. There is no separate &ldquo;switch table&rdquo; option; closing a table is the only way to free a space.</p>
     <p>The only way a player can end up with more than 4 tables is through <b>registered tournaments starting</b>. What happens depends on the game type:</p>
@@ -125,10 +126,11 @@
     <span class="confirmed">&#10004; Confirmed.</span>
   </div>
 
-  <div class="q">How is a potential automatic pause reported to the Safe Server?</div>
+  <div class="q">How is any automatic pause or sit-out event reported to the German Safe Server?</div>
   <div class="a">
     <p>It is <b>not reported</b>. A tournament table blocked by the 4-table limit, and the player being sat out and blinded out on it, are not sent to the Safe Server as a pause event.</p>
-    <span class="confirmed">&#10004; Confirmed.</span>
+    <span class="confirmed">&#10004; Confirmed for a pause.</span>
+    <span class="confirm">&#9888; To confirm with Engineering: whether a <b>sit-out / auto-fold</b> event is reported to the Safe Server (the answer above covers a pause only).</span>
   </div>
 </section>
 
