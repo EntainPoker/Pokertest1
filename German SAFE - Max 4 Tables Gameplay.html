@@ -44,6 +44,8 @@
   .lg-e { background: #eae6ff; color: #403294; }
   .gt { margin: 6px 0 0; } .gt td, .gt th { padding: 6px 10px; font-size: 13px; }
   .gt td { color: var(--answer); } .gt th { color: var(--soft); }
+  .confirmed { display: block; margin-top: 8px; padding: 6px 10px; background: var(--ok-bg); color: var(--ok); border-left: 3px solid var(--ok); border-radius: 3px; font-size: 13px; font-weight: 600; }
+  .lg-ok { background: var(--ok-bg); color: var(--ok); }
   .risk { display: block; margin-top: 8px; padding: 6px 10px; background: var(--risk-bg); color: var(--risk);
           border-left: 3px solid var(--risk); border-radius: 3px; font-size: 13px; font-weight: 600; }
   table { width: 100%; border-collapse: collapse; margin-top: 10px; }
@@ -74,6 +76,7 @@
   <span class="lg-q">Question (from the regulator)</span>
   <span class="lg-a">Answer (per the 2020 spec)</span>
   <span class="lg-c">&#9888; To confirm with Engineering / Compliance</span>
+  <span class="lg-ok">&#10004; Confirmed</span>
   <span class="lg-e">&#10071; Evidence needed (screen recording)</span>
   <span class="lg-r">Risk to flag</span>
 </div>
@@ -85,7 +88,7 @@
 
   <div class="q">How is it ensured that the player can only play at four tables at the same time at 9 p.m.?</div>
   <div class="a">
-    <p>A player can have a maximum of <b>4 Poker tables open at the same time</b>, across Cash, Fast Forward, Sit &amp; Go and MTT. At 9 p.m. the player already has 2 cash tables open, so 2 of the tournament tables can open (4 in total). The 3rd tournament table does <b>not</b> open.</p>
+    <p>A player can have a maximum of <b>4 Poker tables open at the same time</b>, across Cash, Fast Forward, Sit &amp; Go, Spins and MTT. At 9 p.m. the player already has 2 cash tables open, so 2 of the tournament tables can open (4 in total). The 3rd tournament table does <b>not</b> open.</p>
     <p>The check runs in the poker client, before any request is sent to the server.</p>
     <span class="confirm">&#9888; Confirm the limit is still enforced the same way today, and whether it is counted per client/device or across the player's whole account.</span>
     <span class="evidence"><b class="tag">&#10071; Screen recording confirmation needed:</b>
@@ -105,7 +108,7 @@
     <span class="evidence"><b class="tag">&#10071; Screen recording confirmation needed:</b>
       <ul>
         <li>The pop-up shown when a tournament starts and 4 tables are already open.</li>
-        <li>The warning shown when registering for an MTT / SNG with 4 tables open, and what happens when the player clicks <b>Yes</b>.</li>
+        <li>The warning shown when registering for an MTT / SNG / Spins with 4 tables open, and what happens when the player clicks <b>Yes</b>.</li>
         <li>That no open cash, FF or tournament table is paused or closed by the platform when the limit is reached.</li>
         <li>The player opening the waiting tournament from <b>My Tourneys</b> after closing a table.</li>
         <li>With 4 tables active, the player tries to join another <b>cash game</b> and is <b>blocked</b> from joining a 5th table, including the message shown.</li>
@@ -126,7 +129,7 @@
         <tr><td><b>Fast Forward</b></td><td>Not applicable. It is <b>not possible to load an FF table when 4 tables are active</b> (the FF lobby also caps a player at 4), so an FF table is never sat out because of the limit.</td></tr>
       </tbody>
     </table>
-    <span class="confirm">&#9888; The spec sets the 4-table cap for Cash, FF, SNG and MTT, and the only override it describes is the Yes option when registering for an SNG / MTT. It does not separately describe the cash / FF join being blocked, so this is covered by the Q1 recordings (5th cash and 5th FF table cannot be opened).</span>
+    <span class="confirm">&#9888; The 4-table cap covers Cash, FF, SNG, Spins and MTT, and the only override is the Yes option when registering for an SNG / Spins / MTT. It does not separately describe the cash / FF join being blocked, so this is covered by the Q1 recordings (5th cash and 5th FF table cannot be opened).</span>
     <span class="evidence"><b class="tag">&#10071; Screen recording confirmation needed:</b>
       <ul>
         <li><b>Cash game tables:</b> it is not possible to load a cash table with 4 tables active.</li>
@@ -140,8 +143,8 @@
 
   <div class="q">How is a potential automatic pause reported to the Safe Server?</div>
   <div class="a">
-    <p>Not covered by the spec. In 2020 no reporting to the regulator was required until a licence was issued (&ldquo;XMLs will need to be sent when this comes through in 2022&rdquo;).</p>
-    <span class="confirm">&#9888; Engineering / Platform to provide the current Safe Server events: table open/close, sit-out, auto-fold and tournament seating.</span>
+    <p>It is <b>not reported</b>. A tournament table blocked by the 4-table limit, and the player being sat out and blinded out on it, are not sent to the Safe Server as a pause event.</p>
+    <span class="confirmed">&#10004; Confirmed.</span>
   </div>
 </section>
 
@@ -173,14 +176,14 @@
 
   <div class="q">At what point is the registration considered active &mdash; when the player registers, when the buy-in is processed, or when the tournament begins?</div>
   <div class="a">
-    <p>Not stated in the spec.</p>
-    <span class="confirm">&#9888; Engineering to confirm.</span>
+    <p>When the <b>tournament begins</b> &ndash; the point at which the player's tournament table would load (or would load if it were not blocked by the 4-table limit).</p>
+    <span class="confirmed">&#10004; Confirmed.</span>
   </div>
 
   <div class="q">Is an active participation or registration event reported to the German Safe Server even though the player has not attended or actively participated?</div>
   <div class="a">
-    <p>Not covered by the spec.</p>
-    <span class="confirm">&#9888; Engineering to confirm.</span>
+    <p><b>Yes.</b> This is considered <b>active participation</b>, even though the player has not attended or actively played.</p>
+    <span class="confirmed">&#10004; Confirmed.</span>
   </div>
 </section>
 
@@ -205,9 +208,9 @@
       <tr><td><b>Satellites</b></td><td><span class="pill p-cf">Assumed</span></td>
           <td class="ans">Not mentioned in the spec. Assumed to follow MTT / SNG rules.</td>
           <td class="cf">Whether winning a satellite auto-registers the player for the target event without the warning.</td></tr>
-      <tr><td><b>Spins</b></td><td><span class="pill p-no">No</span></td>
-          <td class="ans">Not offered on .DE.</td>
-          <td class="cf">Confirm still true.</td></tr>
+      <tr><td><b>Spins</b></td><td><span class="pill p-ok">Yes</span></td>
+          <td class="ans">Offered (the 2020 spec said Spins would not be offered; this has changed). Same as MTT / SNG: with 4 tables active the player is <b>warned</b> they already have 4 tables active, but <b>can still register</b>. Counts towards the 4.</td>
+          <td class="cf">Recording to show the warning and the player still being able to register.</td></tr>
       <tr><td><b>Shortdeck</b></td><td><span class="pill p-no">No</span></td>
           <td class="ans">Not offered on .DE.</td>
           <td class="cf">Confirm still true.</td></tr>
@@ -223,7 +226,7 @@
     <li><b>Registers for 5+ MTTs and clicks Yes at the warning.</b> All start: 4 tables open, the rest stay seated server-side and are auto-folded.</li>
     <li><b>2 MTT + 2 Cash + 1 FF.</b> All 5 cannot be open at once. But if 2 cash and 1 FF are open first and then 2 MTTs start, the 2nd MTT does not open while the player still holds its seat &ndash; 5 seats. <span style="color:var(--confirm)">&#9888;</span></li>
     <li><b>2 cash tables open, then 3 MTTs start</b> (the regulator's own scenario): 4 open + 1 seated but closed.</li>
-    <li><b>An SNG fills while 4 tables are already open.</b> It starts immediately but cannot be opened.</li>
+    <li><b>An SNG or Spins fills while 4 tables are already open.</b> It starts immediately but cannot be opened, and the player is blinded out.</li>
     <li><b>Late registration</b> into an MTT while 4 tables are open: Yes at the warning seats the player straight away.</li>
     <li><b>Desktop and mobile at the same time.</b> If the count is kept per client/device rather than per account, the player could exceed 4. <span style="color:var(--confirm)">&#9888;</span></li>
     <li><b>Satellite win that auto-registers</b> the player for the target event, without the warning. <span style="color:var(--confirm)">&#9888;</span></li>
@@ -248,7 +251,7 @@
   <h2>6. Next steps</h2>
   <ol class="ns">
     <li><b>Engineering</b> (Kiran Kumar Chowdhary as spec co-author, Rajendra Prasad Kathera): confirm every &#9888; item. Most urgent: screen recordings of the MTT seat being sat out and blinded out, and of a cash / FF table not loading with 4 tables active.</li>
-    <li><b>Engineering / Platform:</b> list the Safe Server events for table open/close, sit-out, auto-fold, registration and seating.</li>
+    <li><b>Engineering / Platform:</b> provide evidence of the Safe Server reporting &ndash; no pause event for a blocked table; a no-show reported as active participation from tournament start.</li>
     <li><b>Compliance:</b> validate the regulatory interpretation &ndash; in particular whether a seat being auto-folded counts as &ldquo;playing&rdquo;.</li>
     <li><b>Ganesh and Florian:</b> brief before the discussion once answers are in.</li>
   </ol>
