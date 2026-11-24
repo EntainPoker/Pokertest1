@@ -199,6 +199,20 @@ export interface ServerToClientEvents {
   'game:end': (payload: TournamentResult) => void;
   'player:disconnect': (payload: PlayerDisconnectPayload) => void;
   'auth:expired': () => void;
+  'game:emote': (payload: GameEmotePayload) => void;
+}
+
+/** Table emotes a player can send (the character says the phrase). */
+export const EMOTE_IDS = ['haha', 'so-sick', 'nice-stack'] as const;
+export type EmoteId = (typeof EMOTE_IDS)[number];
+
+/** Server-to-client: a player at the table sent an emote. */
+export interface GameEmotePayload {
+  gameId: string;
+  playerId: string;
+  emoteId: EmoteId;
+  /** Server timestamp (ms) — lets clients tell repeated emotes apart. */
+  at: number;
 }
 
 /** Client-to-server WebSocket events */
