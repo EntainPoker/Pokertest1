@@ -1,15 +1,21 @@
+// Diagnose token.txt without printing the token.
 const fs = require('fs');
-const TOKEN = fs.readFileSync('C:/Users/Lloyd.Watts2/OneDrive - Entain Group/Desktop/Kiro Incident Reports/token.txt', 'utf8').trim();
-const H = { Authorization: 'Basic ' + Buffer.from('lloyd.watts2@entaingroup.com:' + TOKEN).toString('base64'), Accept: 'application/json', 'Accept-Language': 'en-GB' };
+const p = 'C:/Users/Lloyd.Watts2/OneDrive - Entain Group/Desktop/Kiro Incident Reports/token.txt';
+const st = fs.statSync(p);
+const buf = fs.readFileSync(p);
+const raw = buf.toString('utf8');
+const hasBom = buf[0] === 0xEF && buf[1] === 0xBB && buf[2] === 0xBF;
+const utf16 = (buf[0] === 0xFF && buf[1] === 0xFE) || (buf[0] === 0xFE && buf[1] === 0xFF);
+const tok = raw.replace(/^\uFEFF/, '').trim();
+const lines = raw.split(/\r?\n/).filter(l => l.trim());
+console.log('file saved   : ' + st.mtime.toISOString());
+console.log('bytes        : ' + buf.length + ' | BOM: ' + hasBom + ' | UTF-16: ' + utf16);
+console.log('non-empty lines: ' + lines.length);
+console.log('token length : ' + tok.length + ' | starts ATATT: ' + tok.startsWith('ATATT') + ' | spaces inside: ' + /\s/.test(tok) + ' | quotes: ' + /["']/.test(tok));
 (async () => {
-  const me = await fetch('https://entain.atlassian.net/rest/api/3/myself', { headers: H });
-  console.log('/myself -> HTTP ' + me.status + (me.ok ? ' | ' + (await me.json()).displayName : ' | ' + (await me.text()).slice(0, 150)));
-  for (const k of ['POK-46254', 'POK-46263', 'POK-46453']) {
-    const r = await fetch('https://entain.atlassian.net/rest/api/3/issue/' + k + '?fields=summary,status', { headers: H });
-    const b = r.ok ? await r.json() : null;
-    console.log(k + ' -> HTTP ' + r.status + (b ? ' | ' + b.fields.status.name + ' | ' + b.fields.summary : ' | ' + (await r.text()).slice(0, 150)));
+  for (const host of ['https://entain.atlassian.net']) {
+    const H = { Authorization: 'Basic ' + Buffer.from('lloyd.watts2@entaingroup.com:' + tok).toString('base64'), Accept: 'application/json' };
+    const r = await fetch(host + '/rest/api/3/myself', { headers: H });
+    console.log(host + '/myself -> HTTP ' + r.status + (r.ok ? ' | ' + (await r.json()).displayName : ''));
   }
-  const s = await fetch('https://entain.atlassian.net/rest/api/3/search/jql', { method: 'POST', headers: { ...H, 'Content-Type': 'application/json' }, body: JSON.stringify({ jql: 'key = POK-46254', maxResults: 1, fields: ['summary', 'status'] }) });
-  const sb = await s.json();
-  console.log('search key = POK-46254 -> HTTP ' + s.status + ' | issues: ' + ((sb.issues || []).length) + (sb.errorMessages ? ' | ' + sb.errorMessages.join(' ') : ''));
 })();
