@@ -221,6 +221,7 @@ export interface ClientToServerEvents {
   'lobby:subscribe': () => void;
   'lobby:unsubscribe': () => void;
   'game:join': (payload: { gameId: string }) => void;
+  'game:emote': (payload: { gameId: string; playerId: string; emoteId: EmoteId }) => void;
 }
 
 // WebSocket event payloads
