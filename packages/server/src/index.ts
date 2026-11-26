@@ -180,6 +180,39 @@ io.on('connection', (socket) => {
     handlePlayerAction(data.gameId, data.playerId, data.action);
   });
 
+  // Handle game:emote — player sends a table emote, relayed to that table only
+  socket.on('game:emote', (data: { gameId: string; playerId: string; emoteId: EmoteId }) => {
+    if (!data?.gameId || !data?.playerId || !data?.emoteId) {
+      return;
+    }
+    // Only the three known emotes; never echo arbitrary client input back to a room.
+    if (!(EMOTE_IDS as readonly string[]).includes(data.emoteId)) {
+      return;
+    }
+    // The sender must be seated at the table they are emoting into, otherwise a
+    // client could spray emotes into any game it knows the id of.
+    const state = activeGameStates.get(data.gameId);
+    const seated = state?.handState?.players?.some((p) => p.playerId === data.playerId);
+    if (!seated) {
+      return;
+    }
+    // Cooldown per player per table, so the bubble cannot be used to spam.
+    const now = Date.now();
+    const emoteKey = `${data.playerId}:${data.gameId}`;
+    const lastEmote = emoteTimestamps.get(emoteKey) || 0;
+    if (now - lastEmote < EMOTE_COOLDOWN_MS) {
+      return;
+    }
+    emoteTimestamps.set(emoteKey, now);
+
+    io.to(`game:${data.gameId}`).emit('game:emote', {
+      gameId: data.gameId,
+      playerId: data.playerId,
+      emoteId: data.emoteId,
+      at: now,
+    });
+  });
+
   // Handle disconnect — don't remove player connections for in-progress games
   // The server turn timer handles timeouts; player can reconnect
   socket.on('disconnect', () => {
