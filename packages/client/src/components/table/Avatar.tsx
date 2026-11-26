@@ -85,16 +85,20 @@ export function Avatar({
           username,
         )} ${ringClass} ${dimmed ? 'opacity-40 grayscale' : ''}`}
       >
-        {imageFailed ? (
-          <span>{letter}</span>
-        ) : (
+        {showImage ? (
           <img
+            key={src}
             src={src}
             alt={`${username} avatar`}
             className="w-full h-full object-cover"
-            onError={() => setImageFailed(true)}
+            onError={() => {
+              missingArt.add(src);
+              setImageFailed(true);
+            }}
             draggable={false}
           />
+        ) : (
+          <span>{letter}</span>
         )}
       </div>
     </div>
