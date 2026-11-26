@@ -1,0 +1,276 @@
+=========== POK-46208 ===========
+summary : KO Series Nov 2026 Promo Tab , Watermark , Theme, tab config - VC
+type=Story priority=High sp=5.0 assignee=Gayathri Devi Nuggu <712020:b2cae6af-2651-4610-9a0a-bde7dd329cb4>
+parent=POK-45438 team=POK>.com Poker due= labels= components= fixVersions=KO series 17th Nov 2026
+description:
+*As* poker room
+
+*I need* the KO Series promo tab adding to the .COM desktop clients
+
+*So that* players can find all KO Series tournaments in a consolidated place
+
+*Channels*: VC
+
+*Labels*: All .COM
+
+
+
+h3. *Acceptance Criteria*
+
+Theme
+
+# KO Series theme mapped to the respective back office tab and shows at the tables as per the Figma link below
+# This should be the promotional theme
+#  KO Series theme needs to be added into the dropdown menu in settings
+# Should appear in the right-click menu item on the table in the first position
+
+*Promo Tab*
+
+# Add the KO Series  promo tab to the .COM desktop clients, as per the assets in the Figma link below.
+
+*Watermark*
+
+# Add the KO Series watermark to the .COM desktop clients, as per the mocks in the Figma in this story.
+
+The watermark should have *no dates* and *no guarantee.*
+
+# This should be the promotional watermark
+
+*Tab Config*
+
+# The KO Series tab config should been added under the Tourneys tab in the .COM desktop clients
+
+KO Series should appear directly underneath "All"
+
+
+
+We can remove/hide the following; 
+
+Anniversary Series can be removed
+
+ 
+
+*Figma:*[+*KO_Series – Figma*+|https://www.figma.com/design/W00YrDSItOlTfd6mjJCFlW/KO_Series?node-id=1977-2&p=f&t=mKmQAD6DSoBAFw6m-0]
+
+*Back Office Tab IDs*
+
+  All(KO SERIES)
+  Events(KO SERIES)
+  Satellites(KO SERIES)
+  KO SERIES
+
+*Go Live Date:* 17th Nov 2026 
+
+=========== POK-46209 ===========
+summary : KO series Nov 2026 - AN, iOS - Filter Category
+type=Story priority=High sp=5.0 assignee=Bharani Kumar Adusumilli <712020:83f9397d-29f9-48a1-8916-d4d1e937fc06>
+parent=POK-45438 team=POK>.com Poker due= labels= components= fixVersions=KO series 17th Nov 2026
+description:
+h2. Description
+
+*As a* poker player
+
+*I need* a KO Series  filter category adding to the .COM mobile app within the Tourney filters
+
+*So that* players can easily find all Micro Series  tournaments in a consolidated place
+
+*Channels*: AN, iOS
+
+*Labels*: *Labels:* All .COM labels
+
+h3. *Acceptance criteria*
+
+# The KO Series  category filter should be added under the Tourney filters in the .com mobile apps
+
+KO Series  should appear directly underneath "All"
+
+Remove Anniversary Series
+
+*Back Office Tab IDs*
+
+     All( KO Series )
+  Events (KO Series )
+    Satellites (KO Series )
+  KO Series
+
+*Go Live Date:* 17th Nov 2026
+
+=========== POK-46210 ===========
+summary : KO Series April Back Office ID
+type=Story priority=High sp=1.0 assignee=Gayathri Devi Nuggu <712020:b2cae6af-2651-4610-9a0a-bde7dd329cb4>
+parent=POK-45438 team=POK>.com Poker due= labels= components= fixVersions=
+description:
+KO Series back office ID 
+
+ 
+
+We need to create KO Series back office ID so we can create the required tab config to filter the events 
+
+=========== POK-46211 ===========
+summary : KO Series April Tab Config - MAC
+type=Story priority=High sp=2.0 assignee=Anurag Gusain <712020:2f81400b-950f-4fd7-8c60-1045dcc5c7c2>
+parent=POK-45438 team=POK>.com Poker due= labels= components= fixVersions=KO series 17th Nov 2026
+description:
+*As* poker room
+
+*I need*  KO Series config adding to the .COM desktop client underneath the Tourneys tab replacing Millions. 
+
+*So that* players can easily find all KO Series tournaments in a consolidated place
+
+*Channels*: Mac
+
+*Labels:* All .COM
+
+h3. *Acceptance criteria*
+
+# The KO Series tab config should been added under the Tourneys tab in the .COM desktop client
+
+KO Series should appear replacing where Anniversary Series currently is.
+
+2,  We can remove/hide the following; 
+
+Anniversary Series can be removed
+
+*Back Office Tab IDs*
+
+  All(KO SERIES)
+  Events(KO SERIES)
+  Satellites(KO SERIES)
+  KO SERIES
+
+*Go Live Date:* 17th Nov 2026
+
+=========== POK-46212 ===========
+summary : KO Series April Promo Tab - MAC
+type=Story priority=High sp=2.0 assignee=Anurag Gusain <712020:2f81400b-950f-4fd7-8c60-1045dcc5c7c2>
+parent=POK-45438 team=POK>.com Poker due= labels= components= fixVersions=KO series 17th Nov 2026
+description:
+*As* poker room
+
+*I need* the KO Series promo tab adding to the .COM desktop clients
+
+*So that* players can find all KO Series tournaments in a consolidated place
+
+*Channels*: MAC
+
+*Labels*: All .COM
+
+h3. *Acceptance criteria*
+
+# Add the KO Series promo tab to the .COM desktop clients, as per the assets in the Figma link below.
+
+The promo tab should appear after the MTTs on Demand tab, replacing where the Anniversary series promo tab currently is
+
+*Figma:*[+*KO_Series – Figma*+|https://www.figma.com/design/W00YrDSItOlTfd6mjJCFlW/KO_Series?node-id=1977-2&p=f&t=mKmQAD6DSoBAFw6m-0]
+
+The categories underneath the promo tab should be as below:
+
+All
+Events
+Satellites
+
+# We can remove/hide the following; 
+
+Anniversary Series can be removed
+
+ 
+
+*Back Office Tab IDs*
+
+  All(KO SERIES)
+  Events(KO SERIES)
+  Satellites(KO SERIES)
+  KO SERIES
+
+ 
+
+*Go Live Date:* 17th Nov 2026
+
+=========== POK-46213 ===========
+summary : KO Series April Watermark - MAC
+type=Story priority=High sp=2.0 assignee=Anurag Gusain <712020:2f81400b-950f-4fd7-8c60-1045dcc5c7c2>
+parent=POK-45438 team=POK>.com Poker due= labels= components= fixVersions=KO series 17th Nov 2026
+description:
+*As a* product manager
+
+*I need* the KO series watermark adding to .COM desktop clients
+
+*So that* the correct watermark is showing on the desired tables
+
+*Channels*: Mac
+
+*Labels*: All .COM
+
+h3. *Acceptance criteria*
+
+# Add the KO Series watermark to the .COM desktop client, as per the mocks in the Figma in this story.
+
+The watermark should have *no dates* and *no guarantee.*
+
+# This should be the promotional watermark
+
+*Figma:* [+KO_Series – Figma+|https://www.figma.com/design/W00YrDSItOlTfd6mjJCFlW/KO_Series?node-id=1977-2&p=f&t=xSAMHvqtcSTc6hG7-0]
+
+*Go Live Date:* 17th Nov 2026
+
+=========== POK-46214 ===========
+summary : KO Series April Theme - MAC
+type=Story priority=High sp=2.0 assignee=Anurag Gusain <712020:2f81400b-950f-4fd7-8c60-1045dcc5c7c2>
+parent=POK-45438 team=POK>.com Poker due= labels= components= fixVersions=KO series 17th Nov 2026
+description:
+*As a* poker player
+
+*I would like* the KO Series theme adding to the .COM desktop client
+
+*So that* I can use the custom theme when playing that series
+
+*Channel:* Mac
+
+*Labels:* All .COM
+
+h3. *Acceptance Criteria*
+
+# KO Series theme mapped to the respective back office tab and shows at the KO Series tables as per the Figma link below
+# This should be the promotional theme
+# KO Series theme needs to be added into the dropdown menu in settings
+# Should appear in the right-click menu item on the table in the first position
+
+*Figma:* [+*KO_Series – Figma*+|https://www.figma.com/design/W00YrDSItOlTfd6mjJCFlW/KO_Series?node-id=1977-2&p=f&t=xSAMHvqtcSTc6hG7-0]
+
+*Back Office Tab IDs*
+
+  All(KO SERIES)
+  Events(KO SERIES)
+  Satellites(KO SERIES)
+  KO SERIES
+
+*Go Live Date:* 17th Nov 2026
+
+=========== POK-46314 ===========
+summary : KO Series April Back Office ID - MAC
+type=Story priority=High sp=3.0 assignee=Saikrishna Muthoju <712020:7fae96e0-1de2-4ed1-a359-576b4d5d6b58>
+parent=POK-45438 team=POK>.com Poker due= labels= components= fixVersions=
+description:
+(empty)
+
+=========== POK-46482 ===========
+summary : KO Series - Mobile Release support
+type=Story priority=Medium sp=1.0 assignee=Bharani Kumar Adusumilli <712020:83f9397d-29f9-48a1-8916-d4d1e937fc06>
+parent=POK-45438 team=POK>.com Poker due=2026-11-17 labels= components= fixVersions=
+description:
+KO Series - Mobile Release support
+
+=========== POK-46481 ===========
+summary : VC Release support - KO Series
+type=Story priority=Medium sp=1.0 assignee=Sampath Kumar Koninti <712020:92bffdac-5a67-448c-90d7-4c26780713e0>
+parent=POK-45438 team=POK>.com Poker due=2026-11-17 labels= components= fixVersions=
+description:
+(empty)
+
+=========== POK-46480 ===========
+summary : KO Series MAC Testing + Release support
+type=Story priority=Medium sp=2.0 assignee=Saikrishna Muthoju <712020:7fae96e0-1de2-4ed1-a359-576b4d5d6b58>
+parent=POK-45438 team=POK>.com Poker due=2026-11-17 labels= components= fixVersions=
+description:
+MAC testing and release support
+

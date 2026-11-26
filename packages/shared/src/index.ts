@@ -206,6 +206,43 @@ export interface ServerToClientEvents {
 export const EMOTE_IDS = ['haha', 'so-sick', 'nice-stack'] as const;
 export type EmoteId = (typeof EMOTE_IDS)[number];
 
+/** What the character says. The client draws this; it is never baked into art. */
+export const EMOTE_PHRASES: Record<EmoteId, string> = {
+  haha: 'Haha!',
+  'so-sick': 'So sick!',
+  'nice-stack': 'Nice stack!',
+};
+
+/** Label on the emote button. */
+export const EMOTE_LABELS: Record<EmoteId, string> = {
+  haha: '😂 Haha',
+  'so-sick': '🤒 So sick',
+  'nice-stack': '👏 Nice stack',
+};
+
+/** Minimum gap between one player's emotes. Enforced server-side, mirrored in the UI. */
+export const EMOTE_COOLDOWN_MS = 3000;
+
+/** How long an emote bubble and expression stay on screen. */
+export const EMOTE_DISPLAY_MS = 4000;
+
+/**
+ * Avatar characters, one per colour slot. The index matters: it lines up with
+ * the six gradients in the table components, so a player's character and their
+ * colour always agree. See AVATAR_PROMPTS.md for the art brief.
+ */
+export const AVATAR_CHARACTERS = ['ace', 'duchess', 'rookie', 'shark', 'granite', 'nova'] as const;
+export type AvatarCharacterId = (typeof AVATAR_CHARACTERS)[number];
+
+/**
+ * Pick a character for a username. Deterministic, so a player keeps the same
+ * face across sessions and every client agrees without any server round-trip.
+ */
+export function getAvatarCharacter(username: string): AvatarCharacterId {
+  if (!username) return AVATAR_CHARACTERS[0];
+  return AVATAR_CHARACTERS[username.charCodeAt(0) % AVATAR_CHARACTERS.length];
+}
+
 /** Server-to-client: a player at the table sent an emote. */
 export interface GameEmotePayload {
   gameId: string;

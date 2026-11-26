@@ -1,0 +1,532 @@
+﻿[
+    {
+        "number":  "INC2186045",
+        "priority":  "P5",
+        "state":  "Awaiting",
+        "assignee":  "Vithal Mavuluri",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "PartyPoker.com",
+        "desc":  "INTON2024PT: Unsupported JBoss Web Server"
+    },
+    {
+        "number":  "INC2219475",
+        "priority":  "P4",
+        "state":  "Awaiting",
+        "assignee":  "Kavya Bandari",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Account.Web",
+        "label":  "bwin.fr, bwin.es, PartyPoker.fr, PartyPoker.es",
+        "desc":  "iPoker/Portal: iPoker ARC lvl 3/4 journeys can\u0027t be dismissed"
+    },
+    {
+        "number":  "INC2308796",
+        "priority":  "P5",
+        "state":  "Awaiting",
+        "assignee":  "Shiva Krishna Reddy Kamireddy",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Poker.Cashgames.Real",
+        "label":  "PartyPoker.es",
+        "desc":  "iPoker/Portal: SPAIN -0 transactions are not displaying in the transaction history when player registers or unregisters with tournament euros"
+    },
+    {
+        "number":  "INC2333312",
+        "priority":  "P5",
+        "state":  "Awaiting",
+        "assignee":  "Vithal Mavuluri",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "No Labels",
+        "desc":  "[Claranet] Unsupported Server Software"
+    },
+    {
+        "number":  "INC2385947",
+        "priority":  "P4",
+        "state":  "In progress",
+        "assignee":  "Ramesh Sriramula",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Poker.Frontend",
+        "label":  "PartyPoker.com",
+        "desc":  "iPoker/Portal: Single Player Tickets Issue: User pp_Morkwa555 has issues with his tickets section on his phone app"
+    },
+    {
+        "number":  "INC2419402",
+        "priority":  "P5",
+        "state":  "Resolved",
+        "assignee":  "Vishal Tiwari",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Poker.Tournaments.Real",
+        "label":  "PartyPoker.com",
+        "desc":  "Unknown error message upon registration"
+    },
+    {
+        "number":  "INC2450638",
+        "priority":  "P5",
+        "state":  "In progress",
+        "assignee":  "Anurag Gusain",
+        "group":  "LO-US POKER CLIENT",
+        "sub":  "Poker.Mac",
+        "label":  "PartyPoker.com",
+        "desc":  "Single Player Issue: pp_YukonHunter - MAC Tahoe Client Compatibility Issue"
+    },
+    {
+        "number":  "INC2453387",
+        "priority":  "P5",
+        "state":  "In progress",
+        "assignee":  "Banisetty Avinash",
+        "group":  "LO-US POKER CLIENT",
+        "sub":  "N/A_Service Unkown",
+        "label":  "co.betmgm.com",
+        "desc":  "[Pentest CO2026PT] SSL Certificate Signed Using Weak Hashing Algorithm"
+    },
+    {
+        "number":  "INC2456624",
+        "priority":  "P5",
+        "state":  "In progress",
+        "assignee":  "Ramesh Sriramula",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Account.Web",
+        "label":  "PartyPoker.fr",
+        "desc":  "iPoker/Portal: Remember Me login feature not functioning correctly"
+    },
+    {
+        "number":  "INC2469399",
+        "priority":  "P5",
+        "state":  "In progress",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Platform.Wallet",
+        "label":  "PartyCasino.com",
+        "desc":  "Single Player Issue: pp_Kevsrevs80 stuck funds in play"
+    },
+    {
+        "number":  "INC2476758",
+        "priority":  "P3",
+        "state":  "Resolved",
+        "assignee":  "Ramesh Sriramula",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Login.Real",
+        "label":  "PartyPoker.es, PartyPoker.fr",
+        "desc":  "iPoker/Portal: Players Facing Login Issue related to PartyPoker.es Desktop App"
+    },
+    {
+        "number":  "INC2477527",
+        "priority":  "P4",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-US POKER CLIENT",
+        "sub":  "Poker.Admin",
+        "label":  "giocodigitale.it",
+        "desc":  "Poker - Gioco Digitale - Production issue"
+    },
+    {
+        "number":  "INC2479010",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Account.Web",
+        "label":  "PartyPoker.com",
+        "desc":  "Single player issue - Cx pp_TrishaM90 unable to view hand replays"
+    },
+    {
+        "number":  "INC2480692",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Admintools.Web",
+        "label":  "No Labels",
+        "desc":  "Vulnerable Session management"
+    },
+    {
+        "number":  "INC2481132",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Workplace.User.Account",
+        "label":  "No Labels",
+        "desc":  "Poker process list data is not available since the 2nd of August in whitepages (https://realpoker.prod.partygaming.local/adm/cs/SearchRunningProcesses.htm)"
+    },
+    {
+        "number":  "INC2482260",
+        "priority":  "P4",
+        "state":  "In progress",
+        "assignee":  "Unassigned",
+        "group":  "LO-US POKER CLIENT",
+        "sub":  "Poker.Admin",
+        "label":  "pa.betmgm.com",
+        "desc":  "Poker Player Is Unable to See Tournament Dollars Balance "
+    },
+    {
+        "number":  "INC2485319",
+        "priority":  "P5",
+        "state":  "In progress",
+        "assignee":  "Ramesh Sriramula",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Workplace.User.Account",
+        "label":  "No Labels",
+        "desc":  "iPoker/Portal: fr_Voodoomamajujuu 2 steps verification"
+    },
+    {
+        "number":  "INC2485697",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Admintools.Web",
+        "label":  "No Labels",
+        "desc":  "Server banner disclosure"
+    },
+    {
+        "number":  "INC2485766",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Admintools.Web",
+        "label":  "No Labels",
+        "desc":  "Concurrent user login"
+    },
+    {
+        "number":  "INC2485783",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Admintools.Web",
+        "label":  "No Labels",
+        "desc":  "Stack Trace Disclosure"
+    },
+    {
+        "number":  "INC2485799",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Admintools.Web",
+        "label":  "No Labels",
+        "desc":  "Account Lockout missing after multiple failed login attempts"
+    },
+    {
+        "number":  "INC2485812",
+        "priority":  "P5",
+        "state":  "In progress",
+        "assignee":  "Simhadri Madhavi",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Admintools.Web",
+        "label":  "No Labels",
+        "desc":  "Insecure App Transport Security(ATS)"
+    },
+    {
+        "number":  "INC2485819",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Admintools.Web",
+        "label":  "No Labels",
+        "desc":  "Session not invalidated after password change"
+    },
+    {
+        "number":  "INC2485845",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Admintools.Web",
+        "label":  "No Labels",
+        "desc":  "Session timeout missing for inactive session"
+    },
+    {
+        "number":  "INC2485856",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Admintools.Web",
+        "label":  "No Labels",
+        "desc":  "Sensitive information (SSO) in GET request "
+    },
+    {
+        "number":  "INC2485869",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Admintools.Web",
+        "label":  "No Labels",
+        "desc":  "User enumeration"
+    },
+    {
+        "number":  "INC2485881",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Admintools.Web",
+        "label":  "No Labels",
+        "desc":  "Sensitive Information Stored in Log Files"
+    },
+    {
+        "number":  "INC2485889",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Admintools.Web",
+        "label":  "No Labels",
+        "desc":  "Session Not Expired After User Logout"
+    },
+    {
+        "number":  "INC2485989",
+        "priority":  "P5",
+        "state":  "Awaiting",
+        "assignee":  "Mahesh Eerla",
+        "group":  "LO-US POKER CLIENT",
+        "sub":  "Poker.Mac",
+        "label":  "pa.betmgm.com",
+        "desc":  "Last Login Is Missing On The PLP Page, And The Sports Tab Opens In The Browser Instead Of The Client"
+    },
+    {
+        "number":  "INC2490993",
+        "priority":  "P5",
+        "state":  "In progress",
+        "assignee":  "Unassigned",
+        "group":  "LO-US POKER CLIENT",
+        "sub":  "Workplace",
+        "label":  "No Labels",
+        "desc":  "Login Not Working Across All US Labels"
+    },
+    {
+        "number":  "INC2491495",
+        "priority":  "P4",
+        "state":  "Awaiting",
+        "assignee":  "Puneet Mehta",
+        "group":  "LO-US POKER CLIENT",
+        "sub":  "Cashier.Web",
+        "label":  "pa.betmgm.com, pa.borgataonline.com",
+        "desc":  "Incorrect Wagering Limit Error Message is Shown for Multi-Product Gameplay"
+    },
+    {
+        "number":  "INC2495153",
+        "priority":  "P5",
+        "state":  "In progress",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "No Labels",
+        "desc":  "[Tenable 182252] Apache Log4j SEoL (\u003c= 1.x)"
+    },
+    {
+        "number":  "INC2495218",
+        "priority":  "P5",
+        "state":  "In progress",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "No Labels",
+        "desc":  "[Tenable 64816] Oracle Java JRE Unsupported Version Detection (Unix)"
+    },
+    {
+        "number":  "INC2495265",
+        "priority":  "P5",
+        "state":  "Resolved",
+        "assignee":  "Vulnerability  Integration",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "No Labels",
+        "desc":  "[Tenable 171342] Apache Tomcat SEoL (8.0.x)"
+    },
+    {
+        "number":  "INC2498016",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Workplace",
+        "label":  "No Labels",
+        "desc":  "Anniversary Series - bwincasino.be"
+    },
+    {
+        "number":  "INC2501650",
+        "priority":  "P3",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Poker.Frontend",
+        "label":  "No Labels",
+        "desc":  "PartyPoker Site Crash and Service Disruption Process"
+    },
+    {
+        "number":  "INC2505773",
+        "priority":  "P3",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Account.Web",
+        "label":  "PartyPoker.com",
+        "desc":  "partypoker.com Brazil users are not able to login and download the app"
+    },
+    {
+        "number":  "INC2508587",
+        "priority":  "P4",
+        "state":  "In progress",
+        "assignee":  "Patel Sravya",
+        "group":  "LO-US POKER CLIENT",
+        "sub":  "Poker.Admin",
+        "label":  "on.betmgm.ca",
+        "desc":  "BetMGM Ontario Poker Hand Histories Not Working For Player"
+    },
+    {
+        "number":  "INC2512613",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "No Labels",
+        "desc":  "[Tenable 155999] Apache Log4j \u003c 2.15.0 Remote Code Execution (Nix)"
+    },
+    {
+        "number":  "INC2513681",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "No Labels",
+        "desc":  "[Tenable 182252] Apache Log4j SEoL (\u003c= 1.x)"
+    },
+    {
+        "number":  "INC2514123",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "",
+        "desc":  "[Pentest EXTALB2026PT] ICMP Timestamp Request Remote Date Disclosure"
+    },
+    {
+        "number":  "INC2514133",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "",
+        "desc":  "[Pentest EXTALB2026PT] SSL Certificate Expired"
+    },
+    {
+        "number":  "INC2514333",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "",
+        "desc":  "[Pentest EXTALB2026PT] Unsupported Web Server Detection"
+    },
+    {
+        "number":  "INC2523600",
+        "priority":  "P3",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Account.Web",
+        "label":  "PartyCasino.com",
+        "desc":  "Players are not able to open their cases from \"Party Cases\" promo "
+    },
+    {
+        "number":  "INC2526948",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "",
+        "desc":  "[Pentest WVINTEXT2026PT] Unsupported Web Server Detection"
+    },
+    {
+        "number":  "INC2526975",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "",
+        "desc":  "[Pentest WVINTEXT2026PT] SSL Certificate Expired"
+    },
+    {
+        "number":  "INC2526987",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "",
+        "desc":  "[Pentest WVINTEXT2026PT] ICMP Timestamp Request Remote Date Disclosure"
+    },
+    {
+        "number":  "INC2527180",
+        "priority":  "P5",
+        "state":  "In progress",
+        "assignee":  "Mahesh Eerla",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Workplace",
+        "label":  "No Labels",
+        "desc":  "iPoker/Portal: missing data on mygame. (poker)"
+    },
+    {
+        "number":  "INC2546581",
+        "priority":  "P4",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "Infrastructure",
+        "label":  "No Labels",
+        "desc":  "Alert and Notification Instructions: PEG ALERT::R5003::Application Not running::ie1p1xrpgs049.ie01.bpty::call PEG APP::10"
+    },
+    {
+        "number":  "INC2546845",
+        "priority":  "P4",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-US POKER CLIENT",
+        "sub":  "Poker.Admin",
+        "label":  "pa.betmgm.com",
+        "desc":  "Poker Client Launching with Black Screen for BetMGM PA User"
+    },
+    {
+        "number":  "INC2547453",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "No Labels",
+        "desc":  "[Tenable 382540] Azul Zulu Java Multiple Vulnerabilities (2026-11-17)"
+    },
+    {
+        "number":  "INC2547454",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "No Labels",
+        "desc":  "[Tenable 182252] Apache Log4j SEoL (\u003c= 1.x)"
+    },
+    {
+        "number":  "INC2547485",
+        "priority":  "P5",
+        "state":  "New",
+        "assignee":  "Unassigned",
+        "group":  "LO-Poker (LO-POK)",
+        "sub":  "N/A_Service Unkown",
+        "label":  "No Labels",
+        "desc":  "[Tenable 382681] OpenJDK 8 \u003c= 8u512 / 11.0.0 \u003c= 11.0.33 / 17.0.0 \u003c= 17.0.21.0.3 / 21.0.0 \u003c= 21.0.13.0.3 / 25.0.0 \u003c= 25.0.5.0.3 / 27.0.0 \u003c= 27.0.1.0.3 Multiple V"
+    }
+]

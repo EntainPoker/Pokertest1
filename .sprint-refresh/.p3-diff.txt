@@ -1,0 +1,20 @@
+not-counted list INC2505773    01-10-2026 23:58:32  New         PartyPoker.com                     partypoker.com Brazil users are not able to login and download the app
+not-counted list INC2505846    02-10-2026 08:37:51  Closed      PartyPoker.com                     SPINS Leaderboard not working correctly
+*** MISSING ***  INC2510950    08-10-2026 06:16:44  In progress bwin.es                            iPoker/Portal: Spain SAFE Issue #355
+*** MISSING ***  INC2358157    09-03-2026 19:49:43  Closed      pa.betmgm.com, mi.betmgm.com       Poker Software Being Flagged By Antivirus Software
+IN LEDGER        INC2465646    10-08-2026 22:04:02  Closed      PartyPoker.com, bwin.de            Partypoker.com users unable to view tournaments in their accounts
+*** MISSING ***  INC2466181    11-08-2026 15:00:52  In progress PartyPoker.fr                      iPoker/Portal: Partypoker.fr / fr_Mr.Liu / Technical issue - "Session not validated" error {IN1341529}
+not-counted list INC2514593    13-10-2026 08:25:14  In progress No Labels                          Google reCAPTCHA on iOS & Android Poker native clients
+*** MISSING ***  INC2383646    15-04-2026 12:48:35  Closed      on.betmgm.ca                       Poker Data Missing In Kibana For BetMGM Ontario, Post ON-DWS Release
+*** MISSING ***  INC2363834    17-03-2026 13:59:58  Closed      PartyPoker.com, PartyPoker.es, Coral.co.uk, Ladbrokes.com, bwin.de Multiplayer My Tickets Issue: Poker Tickets Page Issue
+IN LEDGER        INC2470167    17-08-2026 14:39:18  Closed      optibet.ee, optibet.lt, optibet.lv Poker Notes to be disappeared on Optibet
+IN LEDGER        INC2493942    18-09-2026 23:34:31  Closed      borgataonline.com, mi.betmgm.com, nj.betmgm.com, nj.partypoker.com, on.betmgm.ca, pa.betmgm.com, pa.borgataonline.com Poker ACQ Landing Pages Are Experiencing Technical Errors
+*** MISSING ***  INC2493943    19-09-2026 00:18:06  Closed      borgatapoker.com, mi.betmgm.com, nj.partypoker.com, on.betmgm.ca, pa.betmgm.com, pa.borgataonline.com, nj.betmgm.com Poker Software Getting Flagged by Microsoft Windows
+IN LEDGER        INC2410678    22-05-2026 14:56:52  Closed      PartyPoker.com                     Stuck FF Tables: Stuck Fast Forward tables after INC2410169 
+*** MISSING ***  INC2523600    24-10-2026 23:48:49  New         PartyCasino.com                    Players are not able to open their cases from "Party Cases" promo 
+*** MISSING ***  INC2476298    25-08-2026 19:24:23  Closed      PartyPoker.fr                      iPoker/Portal: Partypoker.fr users unable to login in the application 
+*** MISSING ***  INC2476758    26-08-2026 11:38:38  Resolved    PartyPoker.es, PartyPoker.fr       iPoker/Portal: Players Facing Login Issue related to PartyPoker.es Desktop App
+IN LEDGER        INC2476932    26-08-2026 14:24:03  Closed      Ladbrokes.com, Coral.co.uk, bwin.com Issue with our Poker Client
+not-counted list INC2500145    27-09-2026 20:17:30  Closed      No Labels                          Kafka Alert for consumer:PokerLugasKafkaConsumer and destination:lugas.messages.destination
+not-counted list INC2501650    29-09-2026 15:34:11  New         No Labels                          PartyPoker Site Crash and Service Disruption Process
+*** MISSING ***  INC2373154    30-03-2026 15:48:23  Closed      bwin.com                           Multiple Player Client Captcha Issue: Bulgarian players unable to complete CAPTCHA in Poker Client bwin.com

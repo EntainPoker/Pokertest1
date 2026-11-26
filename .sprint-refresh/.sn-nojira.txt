@@ -1,0 +1,54 @@
+active=167  withJira=114  noJira=53
+INC2476758|P3|Resolved|Ramesh Sriramula|LO-Poker (LO-POK)|PartyPoker.es, PartyPoker.fr|iPoker/Portal: Players Facing Login Issue related to PartyPoker.es Desktop App
+INC2501650|P3|New|Unassigned|LO-Poker (LO-POK)|No Labels|PartyPoker Site Crash and Service Disruption Process
+INC2505773|P3|New|Unassigned|LO-Poker (LO-POK)|PartyPoker.com|partypoker.com Brazil users are not able to login and download the app
+INC2523600|P3|New|Unassigned|LO-Poker (LO-POK)|PartyCasino.com|Players are not able to open their cases from "Party Cases" promo 
+INC2219475|P4|Awaiting|Kavya Bandari|LO-Poker (LO-POK)|bwin.fr, bwin.es, PartyPoker.fr, PartyPoker.es|iPoker/Portal: iPoker ARC lvl 3/4 journeys can't be dismissed
+INC2385947|P4|In progress|Ramesh Sriramula|LO-Poker (LO-POK)|PartyPoker.com|iPoker/Portal: Single Player Tickets Issue: User pp_Morkwa555 has issues with his tickets section on his phone app
+INC2477527|P4|New|Unassigned|LO-US POKER CLIENT|giocodigitale.it|Poker - Gioco Digitale - Production issue
+INC2482260|P4|In progress|Unassigned|LO-US POKER CLIENT|pa.betmgm.com|Poker Player Is Unable to See Tournament Dollars Balance 
+INC2491495|P4|Awaiting|Puneet Mehta|LO-US POKER CLIENT|pa.betmgm.com, pa.borgataonline.com|Incorrect Wagering Limit Error Message is Shown for Multi-Product Gameplay
+INC2508587|P4|In progress|Patel Sravya|LO-US POKER CLIENT|on.betmgm.ca|BetMGM Ontario Poker Hand Histories Not Working For Player
+INC2546581|P4|New|Unassigned|LO-Poker (LO-POK)|No Labels|Alert and Notification Instructions: PEG ALERT::R5003::Application Not running::ie1p1xrpgs049.ie01.bpty::call PEG APP::10
+INC2546845|P4|New|Unassigned|LO-US POKER CLIENT|pa.betmgm.com|Poker Client Launching with Black Screen for BetMGM PA User
+INC2186045|P5|Awaiting|Vithal Mavuluri|LO-Poker (LO-POK)|PartyPoker.com|INTON2024PT: Unsupported JBoss Web Server
+INC2308796|P5|Awaiting|Shiva Krishna Reddy Kamireddy|LO-Poker (LO-POK)|PartyPoker.es|iPoker/Portal: SPAIN -0 transactions are not displaying in the transaction history when player registers or unregisters with tournament euros
+INC2333312|P5|Awaiting|Vithal Mavuluri|LO-Poker (LO-POK)|No Labels|[Claranet] Unsupported Server Software
+INC2419402|P5|Resolved|Vishal Tiwari|LO-Poker (LO-POK)|PartyPoker.com|Unknown error message upon registration
+INC2450638|P5|In progress|Anurag Gusain|LO-US POKER CLIENT|PartyPoker.com|Single Player Issue: pp_YukonHunter - MAC Tahoe Client Compatibility Issue
+INC2453387|P5|In progress|Banisetty Avinash|LO-US POKER CLIENT|co.betmgm.com|[Pentest CO2026PT] SSL Certificate Signed Using Weak Hashing Algorithm
+INC2456624|P5|In progress|Ramesh Sriramula|LO-Poker (LO-POK)|PartyPoker.fr|iPoker/Portal: Remember Me login feature not functioning correctly
+INC2469399|P5|In progress|Unassigned|LO-Poker (LO-POK)|PartyCasino.com|Single Player Issue: pp_Kevsrevs80 stuck funds in play
+INC2479010|P5|New|Unassigned|LO-Poker (LO-POK)|PartyPoker.com|Single player issue - Cx pp_TrishaM90 unable to view hand replays
+INC2480692|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|Vulnerable Session management
+INC2481132|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|Poker process list data is not available since the 2nd of August in whitepages (https://realpoker.prod.partygaming.local/adm/cs/SearchRunningProcesses.htm)
+INC2485319|P5|In progress|Ramesh Sriramula|LO-Poker (LO-POK)|No Labels|iPoker/Portal: fr_Voodoomamajujuu 2 steps verification
+INC2485697|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|Server banner disclosure
+INC2485766|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|Concurrent user login
+INC2485783|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|Stack Trace Disclosure
+INC2485799|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|Account Lockout missing after multiple failed login attempts
+INC2485812|P5|In progress|Simhadri Madhavi|LO-Poker (LO-POK)|No Labels|Insecure App Transport Security(ATS)
+INC2485819|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|Session not invalidated after password change
+INC2485845|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|Session timeout missing for inactive session
+INC2485856|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|Sensitive information (SSO) in GET request 
+INC2485869|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|User enumeration
+INC2485881|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|Sensitive Information Stored in Log Files
+INC2485889|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|Session Not Expired After User Logout
+INC2485989|P5|Awaiting|Mahesh Eerla|LO-US POKER CLIENT|pa.betmgm.com|Last Login Is Missing On The PLP Page, And The Sports Tab Opens In The Browser Instead Of The Client
+INC2490993|P5|In progress|Unassigned|LO-US POKER CLIENT|No Labels|Login Not Working Across All US Labels
+INC2495153|P5|In progress|Unassigned|LO-Poker (LO-POK)|No Labels|[Tenable 182252] Apache Log4j SEoL (<= 1.x)
+INC2495218|P5|In progress|Unassigned|LO-Poker (LO-POK)|No Labels|[Tenable 64816] Oracle Java JRE Unsupported Version Detection (Unix)
+INC2495265|P5|Resolved|Vulnerability  Integration|LO-Poker (LO-POK)|No Labels|[Tenable 171342] Apache Tomcat SEoL (8.0.x)
+INC2498016|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|Anniversary Series - bwincasino.be
+INC2512613|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|[Tenable 155999] Apache Log4j < 2.15.0 Remote Code Execution (Nix)
+INC2513681|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|[Tenable 182252] Apache Log4j SEoL (<= 1.x)
+INC2514123|P5|New|Unassigned|LO-Poker (LO-POK)||[Pentest EXTALB2026PT] ICMP Timestamp Request Remote Date Disclosure
+INC2514133|P5|New|Unassigned|LO-Poker (LO-POK)||[Pentest EXTALB2026PT] SSL Certificate Expired
+INC2514333|P5|New|Unassigned|LO-Poker (LO-POK)||[Pentest EXTALB2026PT] Unsupported Web Server Detection
+INC2526948|P5|New|Unassigned|LO-Poker (LO-POK)||[Pentest WVINTEXT2026PT] Unsupported Web Server Detection
+INC2526975|P5|New|Unassigned|LO-Poker (LO-POK)||[Pentest WVINTEXT2026PT] SSL Certificate Expired
+INC2526987|P5|New|Unassigned|LO-Poker (LO-POK)||[Pentest WVINTEXT2026PT] ICMP Timestamp Request Remote Date Disclosure
+INC2527180|P5|In progress|Mahesh Eerla|LO-Poker (LO-POK)|No Labels|iPoker/Portal: missing data on mygame. (poker)
+INC2547453|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|[Tenable 382540] Azul Zulu Java Multiple Vulnerabilities (2026-11-17)
+INC2547454|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|[Tenable 182252] Apache Log4j SEoL (<= 1.x)
+INC2547485|P5|New|Unassigned|LO-Poker (LO-POK)|No Labels|[Tenable 382681] OpenJDK 8 <= 8u512 / 11.0.0 <= 11.0.33 / 17.0.0 <= 17.0.21.0.3 / 21.0.0 <= 21.0.13.0.3 / 25.0.0 <= 25.0.5.0.3 / 27.0.0 <= 27.0.1.0.3 Multiple V

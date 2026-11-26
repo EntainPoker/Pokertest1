@@ -1,0 +1,379 @@
+﻿[
+    {
+        "source":  "POK-46208",
+        "summary":  "Winter Poker Championship Promo Tab , Watermark , Theme, tab config - VC",
+        "assignee":  "Gayathri Devi Nuggu",
+        "priority":  "High",
+        "sp":  5.0,
+        "due":  null,
+        "fields":  {
+                       "customfield_10042":  5.0,
+                       "assignee":  {
+                                        "id":  "712020:b2cae6af-2651-4610-9a0a-bde7dd329cb4"
+                                    },
+                       "issuetype":  {
+                                         "name":  "Story"
+                                     },
+                       "project":  {
+                                       "key":  "POK"
+                                   },
+                       "parent":  {
+                                      "key":  "POK-45439"
+                                  },
+                       "description":  "*As* poker room\n\n*I need* the Winter Poker Championship promo tab adding to the .COM desktop clients\n\n*So that* players can find all Winter Poker Championship tournaments in a consolidated place\n\n*Channels*: VC\n\n*Labels*: All .COM\n\n\n\nh3. *Acceptance Criteria*\n\nTheme\n\n# Winter Poker Championship theme mapped to the respective back office tab and shows at the tables as per the Figma link below\n# This should be the promotional theme\n#  Winter Poker Championship theme needs to be added into the dropdown menu in settings\n# Should appear in the right-click menu item on the table in the first position\n\n*Promo Tab*\n\n# Add the Winter Poker Championship  promo tab to the .COM desktop clients, as per the assets in the Figma link below.\n\n*Watermark*\n\n# Add the Winter Poker Championship watermark to the .COM desktop clients, as per the mocks in the Figma in this story.\n\nThe watermark should have *no dates* and *no guarantee.*\n\n# This should be the promotional watermark\n\n*Tab Config*\n\n# The Winter Poker Championship tab config should been added under the Tourneys tab in the .COM desktop clients\n\nWinter Poker Championship should appear directly underneath \"All\"\n\n\n\nWe can remove/hide the following; \n\nAnniversary Series can be removed\n\n \n\n*Figma:*[+*Winter Poker Championship – Figma*+|https://www.figma.com/design/iieQctya9PLI6g7k1SQMHy/Winter-Online-Champions?node-id=7006-6]\n\n*Back Office Tab IDs*\n\n  All(WINTER POKER CHAMPIONSHIP)\n  Events(WINTER POKER CHAMPIONSHIP)\n  Satellites(WINTER POKER CHAMPIONSHIP)\n  WINTER POKER CHAMPIONSHIP\n\n*Go Live Date:* 8th Dec 2026 ",
+                       "priority":  {
+                                        "id":  "10073"
+                                    },
+                       "summary":  "Winter Poker Championship Promo Tab , Watermark , Theme, tab config - VC",
+                       "customfield_10449":  {
+                                                 "value":  "POK\u003e.com Poker"
+                                             },
+                       "reporter":  {
+                                        "id":  "712020:5d46d0f1-eb18-4e17-bb2b-858f743da588"
+                                    }
+                   }
+    },
+    {
+        "source":  "POK-46209",
+        "summary":  "Winter Poker Championship - AN, iOS - Filter Category",
+        "assignee":  "Bharani Kumar Adusumilli",
+        "priority":  "High",
+        "sp":  5.0,
+        "due":  null,
+        "fields":  {
+                       "customfield_10042":  5.0,
+                       "assignee":  {
+                                        "id":  "712020:83f9397d-29f9-48a1-8916-d4d1e937fc06"
+                                    },
+                       "issuetype":  {
+                                         "name":  "Story"
+                                     },
+                       "project":  {
+                                       "key":  "POK"
+                                   },
+                       "parent":  {
+                                      "key":  "POK-45439"
+                                  },
+                       "description":  "h2. Description\n\n*As a* poker player\n\n*I need* a Winter Poker Championship  filter category adding to the .COM mobile app within the Tourney filters\n\n*So that* players can easily find all Micro Series  tournaments in a consolidated place\n\n*Channels*: AN, iOS\n\n*Labels*: *Labels:* All .COM labels\n\nh3. *Acceptance criteria*\n\n# The Winter Poker Championship  category filter should be added under the Tourney filters in the .com mobile apps\n\nWinter Poker Championship  should appear directly underneath \"All\"\n\nRemove Anniversary Series\n\n*Back Office Tab IDs*\n\n     All( Winter Poker Championship )\n  Events (Winter Poker Championship )\n    Satellites (Winter Poker Championship )\n  Winter Poker Championship\n\n*Go Live Date:* 8th Dec 2026",
+                       "priority":  {
+                                        "id":  "10073"
+                                    },
+                       "summary":  "Winter Poker Championship - AN, iOS - Filter Category",
+                       "customfield_10449":  {
+                                                 "value":  "POK\u003e.com Poker"
+                                             },
+                       "reporter":  {
+                                        "id":  "712020:5d46d0f1-eb18-4e17-bb2b-858f743da588"
+                                    }
+                   }
+    },
+    {
+        "source":  "POK-46210",
+        "summary":  "Winter Poker Championship Back Office ID",
+        "assignee":  "Gayathri Devi Nuggu",
+        "priority":  "High",
+        "sp":  1.0,
+        "due":  null,
+        "fields":  {
+                       "customfield_10042":  1.0,
+                       "assignee":  {
+                                        "id":  "712020:b2cae6af-2651-4610-9a0a-bde7dd329cb4"
+                                    },
+                       "issuetype":  {
+                                         "name":  "Story"
+                                     },
+                       "project":  {
+                                       "key":  "POK"
+                                   },
+                       "parent":  {
+                                      "key":  "POK-45439"
+                                  },
+                       "description":  "Winter Poker Championship back office ID \n\n \n\nWe need to create Winter Poker Championship back office ID so we can create the required tab config to filter the events ",
+                       "priority":  {
+                                        "id":  "10073"
+                                    },
+                       "summary":  "Winter Poker Championship Back Office ID",
+                       "customfield_10449":  {
+                                                 "value":  "POK\u003e.com Poker"
+                                             },
+                       "reporter":  {
+                                        "id":  "712020:5d46d0f1-eb18-4e17-bb2b-858f743da588"
+                                    }
+                   }
+    },
+    {
+        "source":  "POK-46211",
+        "summary":  "Winter Poker Championship Tab Config - MAC",
+        "assignee":  "Anurag Gusain",
+        "priority":  "High",
+        "sp":  2.0,
+        "due":  null,
+        "fields":  {
+                       "customfield_10042":  2.0,
+                       "assignee":  {
+                                        "id":  "712020:2f81400b-950f-4fd7-8c60-1045dcc5c7c2"
+                                    },
+                       "issuetype":  {
+                                         "name":  "Story"
+                                     },
+                       "project":  {
+                                       "key":  "POK"
+                                   },
+                       "parent":  {
+                                      "key":  "POK-45439"
+                                  },
+                       "description":  "*As* poker room\n\n*I need*  Winter Poker Championship config adding to the .COM desktop client underneath the Tourneys tab replacing Millions. \n\n*So that* players can easily find all Winter Poker Championship tournaments in a consolidated place\n\n*Channels*: Mac\n\n*Labels:* All .COM\n\nh3. *Acceptance criteria*\n\n# The Winter Poker Championship tab config should been added under the Tourneys tab in the .COM desktop client\n\nWinter Poker Championship should appear replacing where Anniversary Series currently is.\n\n2,  We can remove/hide the following; \n\nAnniversary Series can be removed\n\n*Back Office Tab IDs*\n\n  All(WINTER POKER CHAMPIONSHIP)\n  Events(WINTER POKER CHAMPIONSHIP)\n  Satellites(WINTER POKER CHAMPIONSHIP)\n  WINTER POKER CHAMPIONSHIP\n\n*Go Live Date:* 8th Dec 2026",
+                       "priority":  {
+                                        "id":  "10073"
+                                    },
+                       "summary":  "Winter Poker Championship Tab Config - MAC",
+                       "customfield_10449":  {
+                                                 "value":  "POK\u003e.com Poker"
+                                             },
+                       "reporter":  {
+                                        "id":  "712020:5d46d0f1-eb18-4e17-bb2b-858f743da588"
+                                    }
+                   }
+    },
+    {
+        "source":  "POK-46212",
+        "summary":  "Winter Poker Championship Promo Tab - MAC",
+        "assignee":  "Anurag Gusain",
+        "priority":  "High",
+        "sp":  2.0,
+        "due":  null,
+        "fields":  {
+                       "customfield_10042":  2.0,
+                       "assignee":  {
+                                        "id":  "712020:2f81400b-950f-4fd7-8c60-1045dcc5c7c2"
+                                    },
+                       "issuetype":  {
+                                         "name":  "Story"
+                                     },
+                       "project":  {
+                                       "key":  "POK"
+                                   },
+                       "parent":  {
+                                      "key":  "POK-45439"
+                                  },
+                       "description":  "*As* poker room\n\n*I need* the Winter Poker Championship promo tab adding to the .COM desktop clients\n\n*So that* players can find all Winter Poker Championship tournaments in a consolidated place\n\n*Channels*: MAC\n\n*Labels*: All .COM\n\nh3. *Acceptance criteria*\n\n# Add the Winter Poker Championship promo tab to the .COM desktop clients, as per the assets in the Figma link below.\n\nThe promo tab should appear after the MTTs on Demand tab, replacing where the Anniversary series promo tab currently is\n\n*Figma:*[+*Winter Poker Championship – Figma*+|https://www.figma.com/design/iieQctya9PLI6g7k1SQMHy/Winter-Online-Champions?node-id=7006-6]\n\nThe categories underneath the promo tab should be as below:\n\nAll\nEvents\nSatellites\n\n# We can remove/hide the following; \n\nAnniversary Series can be removed\n\n \n\n*Back Office Tab IDs*\n\n  All(WINTER POKER CHAMPIONSHIP)\n  Events(WINTER POKER CHAMPIONSHIP)\n  Satellites(WINTER POKER CHAMPIONSHIP)\n  WINTER POKER CHAMPIONSHIP\n\n \n\n*Go Live Date:* 8th Dec 2026",
+                       "priority":  {
+                                        "id":  "10073"
+                                    },
+                       "summary":  "Winter Poker Championship Promo Tab - MAC",
+                       "customfield_10449":  {
+                                                 "value":  "POK\u003e.com Poker"
+                                             },
+                       "reporter":  {
+                                        "id":  "712020:5d46d0f1-eb18-4e17-bb2b-858f743da588"
+                                    }
+                   }
+    },
+    {
+        "source":  "POK-46213",
+        "summary":  "Winter Poker Championship Watermark - MAC",
+        "assignee":  "Anurag Gusain",
+        "priority":  "High",
+        "sp":  2.0,
+        "due":  null,
+        "fields":  {
+                       "customfield_10042":  2.0,
+                       "assignee":  {
+                                        "id":  "712020:2f81400b-950f-4fd7-8c60-1045dcc5c7c2"
+                                    },
+                       "issuetype":  {
+                                         "name":  "Story"
+                                     },
+                       "project":  {
+                                       "key":  "POK"
+                                   },
+                       "parent":  {
+                                      "key":  "POK-45439"
+                                  },
+                       "description":  "*As a* product manager\n\n*I need* the Winter Poker Championship watermark adding to .COM desktop clients\n\n*So that* the correct watermark is showing on the desired tables\n\n*Channels*: Mac\n\n*Labels*: All .COM\n\nh3. *Acceptance criteria*\n\n# Add the Winter Poker Championship watermark to the .COM desktop client, as per the mocks in the Figma in this story.\n\nThe watermark should have *no dates* and *no guarantee.*\n\n# This should be the promotional watermark\n\n*Figma:* [+Winter Poker Championship – Figma+|https://www.figma.com/design/iieQctya9PLI6g7k1SQMHy/Winter-Online-Champions?node-id=7006-6]\n\n*Go Live Date:* 8th Dec 2026",
+                       "priority":  {
+                                        "id":  "10073"
+                                    },
+                       "summary":  "Winter Poker Championship Watermark - MAC",
+                       "customfield_10449":  {
+                                                 "value":  "POK\u003e.com Poker"
+                                             },
+                       "reporter":  {
+                                        "id":  "712020:5d46d0f1-eb18-4e17-bb2b-858f743da588"
+                                    }
+                   }
+    },
+    {
+        "source":  "POK-46214",
+        "summary":  "Winter Poker Championship Theme - MAC",
+        "assignee":  "Anurag Gusain",
+        "priority":  "High",
+        "sp":  2.0,
+        "due":  null,
+        "fields":  {
+                       "customfield_10042":  2.0,
+                       "assignee":  {
+                                        "id":  "712020:2f81400b-950f-4fd7-8c60-1045dcc5c7c2"
+                                    },
+                       "issuetype":  {
+                                         "name":  "Story"
+                                     },
+                       "project":  {
+                                       "key":  "POK"
+                                   },
+                       "parent":  {
+                                      "key":  "POK-45439"
+                                  },
+                       "description":  "*As a* poker player\n\n*I would like* the Winter Poker Championship theme adding to the .COM desktop client\n\n*So that* I can use the custom theme when playing that series\n\n*Channel:* Mac\n\n*Labels:* All .COM\n\nh3. *Acceptance Criteria*\n\n# Winter Poker Championship theme mapped to the respective back office tab and shows at the Winter Poker Championship tables as per the Figma link below\n# This should be the promotional theme\n# Winter Poker Championship theme needs to be added into the dropdown menu in settings\n# Should appear in the right-click menu item on the table in the first position\n\n*Figma:* [+*Winter Poker Championship – Figma*+|https://www.figma.com/design/iieQctya9PLI6g7k1SQMHy/Winter-Online-Champions?node-id=7006-6]\n\n*Back Office Tab IDs*\n\n  All(WINTER POKER CHAMPIONSHIP)\n  Events(WINTER POKER CHAMPIONSHIP)\n  Satellites(WINTER POKER CHAMPIONSHIP)\n  WINTER POKER CHAMPIONSHIP\n\n*Go Live Date:* 8th Dec 2026",
+                       "priority":  {
+                                        "id":  "10073"
+                                    },
+                       "summary":  "Winter Poker Championship Theme - MAC",
+                       "customfield_10449":  {
+                                                 "value":  "POK\u003e.com Poker"
+                                             },
+                       "reporter":  {
+                                        "id":  "712020:5d46d0f1-eb18-4e17-bb2b-858f743da588"
+                                    }
+                   }
+    },
+    {
+        "source":  "POK-46314",
+        "summary":  "Winter Poker Championship Back Office ID - MAC",
+        "assignee":  "Saikrishna Muthoju",
+        "priority":  "High",
+        "sp":  3.0,
+        "due":  null,
+        "fields":  {
+                       "customfield_10042":  3.0,
+                       "assignee":  {
+                                        "id":  "712020:7fae96e0-1de2-4ed1-a359-576b4d5d6b58"
+                                    },
+                       "issuetype":  {
+                                         "name":  "Story"
+                                     },
+                       "project":  {
+                                       "key":  "POK"
+                                   },
+                       "parent":  {
+                                      "key":  "POK-45439"
+                                  },
+                       "description":  "Winter Poker Championship Back Office ID - MAC",
+                       "priority":  {
+                                        "id":  "10073"
+                                    },
+                       "summary":  "Winter Poker Championship Back Office ID - MAC",
+                       "customfield_10449":  {
+                                                 "value":  "POK\u003e.com Poker"
+                                             },
+                       "reporter":  {
+                                        "id":  "712020:5d46d0f1-eb18-4e17-bb2b-858f743da588"
+                                    }
+                   }
+    },
+    {
+        "source":  "POK-46482",
+        "summary":  "Winter Poker Championship - Mobile Release support",
+        "assignee":  "Bharani Kumar Adusumilli",
+        "priority":  "Medium",
+        "sp":  1.0,
+        "due":  "2026-12-08",
+        "fields":  {
+                       "customfield_10042":  1.0,
+                       "assignee":  {
+                                        "id":  "712020:83f9397d-29f9-48a1-8916-d4d1e937fc06"
+                                    },
+                       "duedate":  "2026-12-08",
+                       "issuetype":  {
+                                         "name":  "Story"
+                                     },
+                       "project":  {
+                                       "key":  "POK"
+                                   },
+                       "parent":  {
+                                      "key":  "POK-45439"
+                                  },
+                       "description":  "Winter Poker Championship - Mobile Release support",
+                       "priority":  {
+                                        "id":  "10074"
+                                    },
+                       "summary":  "Winter Poker Championship - Mobile Release support",
+                       "customfield_10449":  {
+                                                 "value":  "POK\u003e.com Poker"
+                                             },
+                       "reporter":  {
+                                        "id":  "712020:5d46d0f1-eb18-4e17-bb2b-858f743da588"
+                                    }
+                   }
+    },
+    {
+        "source":  "POK-46481",
+        "summary":  "VC Release support - Winter Poker Championship",
+        "assignee":  "Sampath Kumar Koninti",
+        "priority":  "Medium",
+        "sp":  1.0,
+        "due":  "2026-12-08",
+        "fields":  {
+                       "customfield_10042":  1.0,
+                       "assignee":  {
+                                        "id":  "712020:92bffdac-5a67-448c-90d7-4c26780713e0"
+                                    },
+                       "duedate":  "2026-12-08",
+                       "issuetype":  {
+                                         "name":  "Story"
+                                     },
+                       "project":  {
+                                       "key":  "POK"
+                                   },
+                       "parent":  {
+                                      "key":  "POK-45439"
+                                  },
+                       "description":  "VC Release support - Winter Poker Championship",
+                       "priority":  {
+                                        "id":  "10074"
+                                    },
+                       "summary":  "VC Release support - Winter Poker Championship",
+                       "customfield_10449":  {
+                                                 "value":  "POK\u003e.com Poker"
+                                             },
+                       "reporter":  {
+                                        "id":  "712020:5d46d0f1-eb18-4e17-bb2b-858f743da588"
+                                    }
+                   }
+    },
+    {
+        "source":  "POK-46480",
+        "summary":  "Winter Poker Championship MAC Testing + Release support",
+        "assignee":  "Saikrishna Muthoju",
+        "priority":  "Medium",
+        "sp":  2.0,
+        "due":  "2026-12-08",
+        "fields":  {
+                       "customfield_10042":  2.0,
+                       "assignee":  {
+                                        "id":  "712020:7fae96e0-1de2-4ed1-a359-576b4d5d6b58"
+                                    },
+                       "duedate":  "2026-12-08",
+                       "issuetype":  {
+                                         "name":  "Story"
+                                     },
+                       "project":  {
+                                       "key":  "POK"
+                                   },
+                       "parent":  {
+                                      "key":  "POK-45439"
+                                  },
+                       "description":  "MAC testing and release support",
+                       "priority":  {
+                                        "id":  "10074"
+                                    },
+                       "summary":  "Winter Poker Championship MAC Testing + Release support",
+                       "customfield_10449":  {
+                                                 "value":  "POK\u003e.com Poker"
+                                             },
+                       "reporter":  {
+                                        "id":  "712020:5d46d0f1-eb18-4e17-bb2b-858f743da588"
+                                    }
+                   }
+    }
+]
