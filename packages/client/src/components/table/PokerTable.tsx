@@ -8,6 +8,9 @@ import { LastHandSummary } from '../history/LastHandSummary';
 import { getSocket } from '../../services/socket';
 import { useGameStore } from '../../stores/gameStore';
 import { getPositionLabels } from '../../services/positionLabels';
+import { Avatar } from './Avatar';
+import { EmoteBar } from './EmoteBar';
+import { useEmotes } from '../../hooks/useEmotes';
 
 interface ShowdownResult {
   winnerId: string;
@@ -92,6 +95,7 @@ export function PokerTable({ handState, currentPlayerId, gameId, turnTimeRemaini
   const { players = [], communityCards = [], pot = 0, sidePots = [], dealerPosition = 0, currentPlayerIndex = 0 } = handState || {};
   const [showLastHand, setShowLastHand] = useState(false);
   const myHoleCards = useGameStore((s) => s.myHoleCards);
+  const { activeEmotes, sendEmote, onCooldown } = useEmotes(gameId, currentPlayerId);
 
   // Theme color classes for the oval table surface (bright green felt interior)
   const themeClasses: Record<string, string> = {
@@ -220,20 +224,6 @@ export function PokerTable({ handState, currentPlayerId, gameId, turnTimeRemaini
     handState?.bigBlindPosition ?? (dealerPosition + 2) % players.length
   );
 
-  // Avatar color helper
-  const avatarColors = [
-    'from-blue-500 to-blue-700',
-    'from-purple-500 to-purple-700',
-    'from-emerald-500 to-emerald-700',
-    'from-rose-500 to-rose-700',
-    'from-amber-500 to-amber-700',
-    'from-cyan-500 to-cyan-700',
-  ];
-
-  const getAvatarGradient = (username: string) => {
-    const colorIndex = username.charCodeAt(0) % avatarColors.length;
-    return avatarColors[colorIndex];
-  };
 
   const heroPlayer = players[bottomIndex];
   const heroActionText = heroPlayer ? playerActions[heroPlayer.playerId] : undefined;
@@ -371,9 +361,15 @@ export function PokerTable({ handState, currentPlayerId, gameId, turnTimeRemaini
                       <span className="text-[6px] sm:text-[7px] font-bold text-amber-300 bg-gray-800 px-0.5 py-0.5 rounded-sm">{actionText}</span>
                     )}
                   </div>
-                  <div className={`w-7 h-7 sm:w-9 sm:h-9 rounded-full flex items-center justify-center text-white font-bold text-[10px] sm:text-xs shadow-md bg-gradient-to-br ${getAvatarGradient(p.username)} ${
-                    currentPlayerIndex === idx ? 'ring-2 ring-poker-gold animate-pulse' : 'ring-1 ring-gray-600/50'
-                  }`}>{p.username.charAt(0).toUpperCase()}</div>
+                  <Avatar
+                    username={p.username}
+                    sizeClass="w-7 h-7 sm:w-9 sm:h-9"
+                    textClass="text-[10px] sm:text-xs"
+                    ringClass={currentPlayerIndex === idx ? 'ring-2 ring-poker-gold animate-pulse' : 'ring-1 ring-gray-600/50'}
+                    emote={activeEmotes[p.playerId] ?? null}
+                    dimmed={isFolded}
+                    bubbleSide="top"
+                  />
                 </div>
 
                 {/* Win banner — below opponent name pill */}
@@ -495,9 +491,14 @@ export function PokerTable({ handState, currentPlayerId, gameId, turnTimeRemaini
 
             {/* Avatar + Name pill */}
             <div className="flex items-center gap-1.5">
-              <div className={`w-9 h-9 sm:w-11 sm:h-11 rounded-full flex items-center justify-center text-white font-bold text-sm sm:text-base shadow-lg bg-gradient-to-br ${getAvatarGradient(heroPlayer.username)} ${
-                currentPlayerIndex === bottomIndex ? 'ring-2 ring-poker-gold' : 'ring-2 ring-gray-600/50'
-              }`}>{heroPlayer.username.charAt(0).toUpperCase()}</div>
+              <Avatar
+                username={heroPlayer.username}
+                sizeClass="w-9 h-9 sm:w-11 sm:h-11"
+                textClass="text-sm sm:text-base"
+                ringClass={currentPlayerIndex === bottomIndex ? 'ring-2 ring-poker-gold' : 'ring-2 ring-gray-600/50'}
+                emote={activeEmotes[heroPlayer.playerId] ?? null}
+                bubbleSide="top"
+              />
 
               <div className={`bg-gray-900/90 border rounded-full px-3 py-1 shadow-lg flex items-center gap-1.5 ${
                 heroIsWinner ? 'border-yellow-400/70' : currentPlayerIndex === bottomIndex ? 'border-poker-gold/70' : 'border-gray-700'
@@ -529,6 +530,13 @@ export function PokerTable({ handState, currentPlayerId, gameId, turnTimeRemaini
           </div>
         )}
       </div>
+
+      {/* Table emotes - only when seated at a live table */}
+      {gameId && currentPlayerId && (
+        <div className="shrink-0 w-full pb-1">
+          <EmoteBar onEmote={sendEmote} disabled={onCooldown} />
+        </div>
+      )}
 
       {/* ZONE 3: Betting controls (handled by ActionPanel) */}
       <div className="shrink-0 w-full">

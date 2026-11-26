@@ -1,5 +1,6 @@
-import type { HandPlayer, Card as CardType } from '@spin-and-go/shared';
+import type { HandPlayer, Card as CardType, EmoteId } from '@spin-and-go/shared';
 import { Card } from '../shared/Card';
+import { Avatar } from './Avatar';
 
 interface PlayerSeatProps {
   player: HandPlayer;
@@ -14,6 +15,8 @@ interface PlayerSeatProps {
   isWinner?: boolean;
   /** Position label (BTN, SB, BB, UTG, etc.) */
   positionLabel?: string;
+  /** Active emote above this seat, if any */
+  emote?: EmoteId | null;
 }
 
 /**
@@ -23,22 +26,11 @@ interface PlayerSeatProps {
  * Shows bet chips prominently and last action badge.
  * Satisfies Requirements 6.1, 6.2, 6.5, 6.8.
  */
-export function PlayerSeat({ player, isActive, isDealer, showCards, holeCards = [], lastAction, isWinner, positionLabel }: PlayerSeatProps) {
+export function PlayerSeat({ player, isActive, isDealer, showCards, holeCards = [], lastAction, isWinner, positionLabel, emote = null }: PlayerSeatProps) {
   const isFolded = player.status === 'folded';
   const isAllIn = player.status === 'all_in';
   const firstLetter = player.username.charAt(0).toUpperCase();
 
-  // Generate a consistent color from the username
-  const avatarColors = [
-    'from-blue-500 to-blue-700',
-    'from-purple-500 to-purple-700',
-    'from-emerald-500 to-emerald-700',
-    'from-rose-500 to-rose-700',
-    'from-amber-500 to-amber-700',
-    'from-cyan-500 to-cyan-700',
-  ];
-  const colorIndex = player.username.charCodeAt(0) % avatarColors.length;
-  const avatarGradient = avatarColors[colorIndex];
 
   return (
     <div
@@ -63,20 +55,23 @@ export function PlayerSeat({ player, isActive, isDealer, showCards, holeCards = 
         </span>
       )}
 
-      {/* Avatar circle with status ring */}
-      <div
-        className={`relative w-10 h-10 sm:w-12 sm:h-12 rounded-full flex items-center justify-center text-white font-bold text-sm sm:text-base shadow-lg bg-gradient-to-br ${avatarGradient} ${
-          isActive
-            ? 'ring-2 ring-poker-gold animate-pulse'
-            : isFolded
-            ? 'ring-1 ring-red-500/50'
-            : isWinner
-            ? 'ring-2 ring-yellow-400 animate-winner-glow'
-            : 'ring-2 ring-gray-600/50'
-        } ${isAllIn ? 'ring-2 ring-red-500' : ''}`}
-      >
-        {firstLetter}
-        {/* Fold overlay on avatar */}
+      {/* Avatar with status ring, emote bubble and FOLD overlay */}
+      <div className="relative">
+        <Avatar
+          username={player.username}
+          sizeClass="w-10 h-10 sm:w-12 sm:h-12"
+          textClass="text-sm sm:text-base"
+          ringClass={
+            isActive
+              ? 'ring-2 ring-poker-gold animate-pulse'
+              : isFolded
+              ? 'ring-1 ring-red-500/50'
+              : isWinner
+              ? 'ring-2 ring-yellow-400 animate-winner-glow'
+              : 'ring-2 ring-gray-600/50'
+          }
+          emote={emote}
+        />
         {isFolded && (
           <span className="absolute inset-0 flex items-center justify-center bg-black/50 rounded-full text-[8px] font-black text-red-400">
             FOLD
@@ -167,3 +162,4 @@ export function PlayerSeat({ player, isActive, isDealer, showCards, holeCards = 
     </div>
   );
 }
+

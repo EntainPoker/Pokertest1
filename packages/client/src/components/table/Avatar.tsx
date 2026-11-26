@@ -42,6 +42,12 @@ interface AvatarProps {
  * The emote phrase is drawn here rather than baked into the art, so one set of
  * images serves every language.
  */
+/**
+ * Art files that 404'd. Remembered for the session so a missing set costs one
+ * request per character rather than one per seat per re-render.
+ */
+const missingArt = new Set<string>();
+
 export function Avatar({
   username,
   sizeClass,
@@ -51,11 +57,14 @@ export function Avatar({
   dimmed = false,
   bubbleSide = 'top',
 }: AvatarProps) {
-  const [imageFailed, setImageFailed] = useState(false);
   const character = getAvatarCharacter(username);
   const state = emote ?? 'neutral';
   const src = `/avatars/${character}/${state}.png`;
+  const [imageFailed, setImageFailed] = useState(() => missingArt.has(src));
   const letter = username?.charAt(0).toUpperCase() ?? '?';
+
+  // A different emote means a different file, so re-test art we have not tried.
+  const showImage = !imageFailed && !missingArt.has(src);
 
   return (
     <div className="relative shrink-0">
