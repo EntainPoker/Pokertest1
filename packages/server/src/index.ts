@@ -235,6 +235,9 @@ io.on('connection', (socket) => {
 /** Rate-limiting map for action spam prevention */
 const actionTimestamps = new Map<string, number>();
 
+/** Last emote per `playerId:gameId`, enforcing EMOTE_COOLDOWN_MS */
+const emoteTimestamps = new Map<string, number>();
+
 httpServer.listen(PORT, '0.0.0.0', () => {
   console.log(`Server running on port ${PORT}`);
 });
