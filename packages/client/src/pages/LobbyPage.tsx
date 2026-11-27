@@ -4,9 +4,9 @@ import { useAuth } from '../hooks/useAuth';
 import { useSocket } from '../hooks/useSocket';
 import { LobbyView } from '../components/lobby/LobbyView';
 import { useAuthStore } from '../stores/authStore';
-import { useLobbyStore } from '../stores/lobbyStore';
 import { disconnectSocket } from '../services/socket';
 import type { GameState as GameStatePayload } from '@spin-and-go/shared';
+import { Avatar } from '../components/table/Avatar';
 
 /**
  * Lobby page — wraps LobbyView with a header (username, balance, avatar, sign-out)
