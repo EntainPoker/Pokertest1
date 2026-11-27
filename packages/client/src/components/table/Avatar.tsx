@@ -66,12 +66,14 @@ export function Avatar({
 }: AvatarProps) {
   const character = getAvatarCharacter(username);
   const state = emote ?? 'neutral';
-  const src = `/avatars/${character}/${state}.png`;
-  const [imageFailed, setImageFailed] = useState(() => missingArt.has(src));
   const letter = username?.charAt(0).toUpperCase() ?? '?';
 
-  // A different emote means a different file, so re-test art we have not tried.
-  const showImage = !imageFailed && !missingArt.has(src);
+  // Walk the extension list, skipping anything already known to be missing.
+  // Reset per state change so a new emote re-tests its own files.
+  const [extIndex, setExtIndex] = useState(0);
+  const candidates = ART_EXTENSIONS.map((ext) => `/avatars/${character}/${state}.${ext}`);
+  const firstUntried = candidates.findIndex((c, i) => i >= extIndex && !missingArt.has(c));
+  const src = firstUntried >= 0 ? candidates[firstUntried] : null;
 
   return (
     <div className="relative shrink-0">
