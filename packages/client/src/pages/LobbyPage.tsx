@@ -88,12 +88,20 @@ export function LobbyPage() {
               <button
                 type="button"
                 onClick={() => setAvatarMenuOpen((prev) => !prev)}
-                className="min-h-[44px] min-w-[44px] w-10 h-10 rounded-full bg-gradient-to-br from-poker-gold to-amber-600 flex items-center justify-center text-gray-900 font-bold text-sm hover:from-yellow-400 hover:to-amber-500 transition-all shadow-md shadow-poker-gold/20 border-2 border-poker-gold/30"
+                className="min-h-[44px] min-w-[44px] rounded-full flex items-center justify-center hover:opacity-90 transition-all"
                 aria-label="Player menu"
                 aria-expanded={avatarMenuOpen}
                 aria-haspopup="true"
               >
-                {avatarLetter}
+                {/* Same character the player gets at the table, so the identity
+                    is consistent from the lobby onwards. Falls back to the
+                    initial on a gradient when no art is available. */}
+                <Avatar
+                  username={player?.username ?? avatarLetter}
+                  sizeClass="w-10 h-10"
+                  textClass="text-sm"
+                  ringClass="ring-2 ring-poker-gold/40"
+                />
               </button>
 
               {/* Dropdown menu */}

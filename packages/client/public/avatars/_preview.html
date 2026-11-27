@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Avatar placeholder contact sheet</title>
+<style>
+  body { margin:0; padding:24px; background:#0f1115; color:#e6e8ec;
+         font:14px/1.5 -apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+  h1 { font-size:18px; margin:0 0 4px; }
+  p.sub { color:#9aa3b2; font-size:13px; margin:0 0 20px; }
+  h2 { font-size:14px; margin:26px 0 10px; color:#9aa3b2; text-transform:uppercase; letter-spacing:.05em; }
+  .row { display:flex; gap:18px; align-items:flex-end; flex-wrap:wrap; }
+  .cell { text-align:center; }
+  .cell span { display:block; font-size:10px; color:#6b7280; margin-top:4px; }
+  .circ { border-radius:50%; overflow:hidden; display:inline-block; box-shadow:0 2px 6px #0008; }
+  .ring { outline:2px solid #f5c84c; outline-offset:1px; }
+  .felts { display:flex; gap:14px; flex-wrap:wrap; margin-top:8px; }
+  .felt { padding:12px; border-radius:10px; display:flex; gap:10px; align-items:center; }
+  .f1 { background:linear-gradient(135deg,#22c55e,#15803d); }
+  .f2 { background:linear-gradient(135deg,#1d4ed8,#1e3a8a); }
+  .f3 { background:linear-gradient(135deg,#b91c1c,#7f1d1d); }
+  .f4 { background:linear-gradient(135deg,#7e22ce,#581c87); }
+  .f5 { background:linear-gradient(135deg,#ec4899,#be185d); }
+  .felt b { font-size:10px; color:#fff9; font-weight:600; }
+</style>
+</head>
+<body>
+<h1>Avatar placeholders &mdash; contact sheet</h1>
+<p class="sub">
+  Placeholder SVGs standing in until the real art from AVATAR_PROMPTS.md exists.
+  The 28&nbsp;px row is the real test: if two characters blur together there, the silhouette needs changing, not the face.
+</p>
+
+<h2>28 px &mdash; opponent seat size</h2>
+<div class="row" id="r28"></div>
+
+<h2>36 px &mdash; hero seat size</h2>
+<div class="row" id="r36"></div>
+
+<h2>96 px &mdash; all four states</h2>
+<div id="states"></div>
+
+<h2>On every felt theme (neutral, 36 px)</h2>
+<div class="felts" id="felts"></div>
+
+<script>
+  const chars = ['ace','duchess','rookie','shark','granite','nova'];
+  const states = ['neutral','haha','so-sick','nice-stack'];
+
+  function img(c, s, px, ring) {
+    return '<div class="cell"><span class="circ' + (ring ? ' ring' : '') + '" style="width:' + px + 'px;height:' + px + 'px">' +
+           '<img src="' + c + '/' + s + '.svg" width="' + px + '" height="' + px + '" alt="' + c + ' ' + s + '"></span>' +
+           '<span>' + c + '</span></div>';
+  }
+
+  document.getElementById('r28').innerHTML = chars.map(c => img(c,'neutral',28,false)).join('');
+  document.getElementById('r36').innerHTML = chars.map((c,i) => img(c,'neutral',36,i===0)).join('');
+
+  document.getElementById('states').innerHTML = chars.map(c =>
+    '<div style="margin-bottom:14px"><div class="row">' +
+    states.map(s =>
+      '<div class="cell"><span class="circ" style="width:96px;height:96px">' +
+      '<img src="' + c + '/' + s + '.svg" width="96" height="96" alt=""></span><span>' + c + ' / ' + s + '</span></div>'
+    ).join('') + '</div></div>'
+  ).join('');
+
+  document.getElementById('felts').innerHTML = ['f1','f2','f3','f4','f5'].map((f,i) =>
+    '<div class="felt ' + f + '"><b>' + ['green','blue','red','purple','pink'][i] + '</b>' +
+    chars.map(c => '<span class="circ" style="width:36px;height:36px"><img src="' + c + '/neutral.svg" width="36" height="36" alt=""></span>').join('') +
+    '</div>'
+  ).join('');
+</script>
+</body>
+</html>
