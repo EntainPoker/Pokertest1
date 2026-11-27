@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 228" width="228" height="228" role="img" aria-label="shark nice-stack">
+  <g stroke="#fdf6e3" stroke-width="6" stroke-linejoin="round" fill="none">
+    <ellipse cx="114" cy="128" rx="52" ry="58"/>
+    <path d="M62 196 Q114 170 166 196 L166 214 L62 214 Z"/>
+  </g>
+  
+    <ellipse cx="114" cy="128" rx="52" ry="58" fill="#edbd96"/>
+    <path d="M62 196 Q114 170 166 196 L166 214 L62 214 Z" fill="#be123c"/>
+  <path d="M68 96 Q70 56 114 54 Q158 56 160 96 Z" fill="#1f1b1b"/>
+      <rect x="66" y="104" width="96" height="26" rx="12" fill="#111827"/>
+      <rect x="72" y="110" width="34" height="14" rx="7" fill="#f43f5e" opacity="0.65"/>
+      <rect x="122" y="110" width="34" height="14" rx="7" fill="#f43f5e" opacity="0.65"/><path d="M74 94 Q86 84 98 92" stroke="#1f2937" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M130 92 Q142 84 154 94" stroke="#1f2937" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="86" cy="120" r="7" fill="#1f2937"/><circle cx="142" cy="120" r="7" fill="#1f2937"/><path d="M94 150 Q114 166 134 150" stroke="#1f2937" stroke-width="7" fill="none" stroke-linecap="round"/>
+</svg>

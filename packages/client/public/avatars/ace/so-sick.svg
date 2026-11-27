@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 228" width="228" height="228" role="img" aria-label="ace so-sick">
+  <g stroke="#fdf6e3" stroke-width="6" stroke-linejoin="round" fill="none">
+    <ellipse cx="114" cy="128" rx="52" ry="58"/>
+    <path d="M62 196 Q114 170 166 196 L166 214 L62 214 Z"/>
+  </g>
+  
+    <ellipse cx="114" cy="128" rx="52" ry="58" fill="#f1c9a5"/>
+    <path d="M62 196 Q114 170 166 196 L166 214 L62 214 Z" fill="#1d4ed8"/>
+  <ellipse cx="114" cy="84" rx="78" ry="14" fill="#1d4ed8"/>
+      <path d="M72 84 Q74 46 114 44 Q154 46 156 84 Z" fill="#1d4ed8"/>
+      <rect x="74" y="76" width="80" height="10" rx="5" fill="#00000033"/><path d="M72 96 Q86 88 100 96" stroke="#1f2937" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M130 92 Q144 84 156 94" stroke="#1f2937" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="86" cy="118" r="10" fill="#fff" stroke="#1f2937" stroke-width="4"/><circle cx="86" cy="118" r="5" fill="#1f2937"/><circle cx="142" cy="118" r="10" fill="#fff" stroke="#1f2937" stroke-width="4"/><circle cx="142" cy="118" r="5" fill="#1f2937"/><path d="M94 156 Q110 146 126 158 Q132 160 136 150" stroke="#1f2937" stroke-width="7" fill="none" stroke-linecap="round"/>
+</svg>

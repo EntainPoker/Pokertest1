@@ -48,6 +48,13 @@ interface AvatarProps {
  */
 const missingArt = new Set<string>();
 
+/**
+ * Final PNG art wins; the generated placeholder SVG is the stand-in until it
+ * lands. Dropping a PNG into public/avatars overrides the placeholder with no
+ * code change.
+ */
+const ART_EXTENSIONS = ['png', 'svg'] as const;
+
 export function Avatar({
   username,
   sizeClass,

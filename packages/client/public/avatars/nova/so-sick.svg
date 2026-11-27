@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 228" width="228" height="228" role="img" aria-label="nova so-sick">
+  <g stroke="#fdf6e3" stroke-width="6" stroke-linejoin="round" fill="none">
+    <ellipse cx="114" cy="128" rx="52" ry="58"/>
+    <path d="M62 196 Q114 170 166 196 L166 214 L62 214 Z"/>
+  </g>
+  
+    <ellipse cx="114" cy="128" rx="52" ry="58" fill="#f0c6a8"/>
+    <path d="M62 196 Q114 170 166 196 L166 214 L62 214 Z" fill="#0e7490"/>
+  <path d="M70 94 Q72 52 118 50 Q160 52 160 78 L132 78 Q118 78 112 94 Z" fill="#111827"/>
+      <path d="M126 52 Q152 58 158 80 L140 80 Q134 62 126 52 Z" fill="#06b6d4"/><path d="M72 96 Q86 88 100 96" stroke="#1f2937" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M130 92 Q144 84 156 94" stroke="#1f2937" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="86" cy="118" r="10" fill="#fff" stroke="#1f2937" stroke-width="4"/><circle cx="86" cy="118" r="5" fill="#1f2937"/><circle cx="142" cy="118" r="10" fill="#fff" stroke="#1f2937" stroke-width="4"/><circle cx="142" cy="118" r="5" fill="#1f2937"/><path d="M94 156 Q110 146 126 158 Q132 160 136 150" stroke="#1f2937" stroke-width="7" fill="none" stroke-linecap="round"/>
+</svg>
