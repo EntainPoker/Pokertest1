@@ -68,12 +68,14 @@ export function Avatar({
   const state = emote ?? 'neutral';
   const letter = username?.charAt(0).toUpperCase() ?? '?';
 
-  // Walk the extension list, skipping anything already known to be missing.
-  // Reset per state change so a new emote re-tests its own files.
-  const [extIndex, setExtIndex] = useState(0);
-  const candidates = ART_EXTENSIONS.map((ext) => `/avatars/${character}/${state}.${ext}`);
-  const firstUntried = candidates.findIndex((c, i) => i >= extIndex && !missingArt.has(c));
-  const src = firstUntried >= 0 ? candidates[firstUntried] : null;
+  // First candidate not already known to be missing. missingArt is keyed by
+  // URL, so this stays correct when the emote (and therefore the file) changes.
+  // failTick exists only to force a re-render after an onError.
+  const [, setFailTick] = useState(0);
+  const src =
+    ART_EXTENSIONS.map((ext) => `/avatars/${character}/${state}.${ext}`).find(
+      (candidate) => !missingArt.has(candidate),
+    ) ?? null;
 
   return (
     <div className="relative shrink-0">
