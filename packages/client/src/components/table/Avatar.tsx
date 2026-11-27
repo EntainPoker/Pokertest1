@@ -104,7 +104,7 @@ export function Avatar({
             className="w-full h-full object-cover"
             onError={() => {
               missingArt.add(src);
-              setExtIndex(firstUntried + 1);
+              setFailTick((n) => n + 1);
             }}
             draggable={false}
           />
