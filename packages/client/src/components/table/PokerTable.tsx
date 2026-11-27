@@ -8,7 +8,7 @@ import { LastHandSummary } from '../history/LastHandSummary';
 import { getSocket } from '../../services/socket';
 import { useGameStore } from '../../stores/gameStore';
 import { getPositionLabels } from '../../services/positionLabels';
-import { Avatar } from './Avatar';
+import { Avatar, AVATAR_SIZES } from './Avatar';
 import { EmoteBar } from './EmoteBar';
 import { useEmotes } from '../../hooks/useEmotes';
 
@@ -363,8 +363,8 @@ export function PokerTable({ handState, currentPlayerId, gameId, turnTimeRemaini
                   </div>
                   <Avatar
                     username={p.username}
-                    sizeClass="w-7 h-7 sm:w-9 sm:h-9"
-                    textClass="text-[10px] sm:text-xs"
+                    sizeClass={AVATAR_SIZES.opponent.size}
+                    textClass={AVATAR_SIZES.opponent.text}
                     ringClass={currentPlayerIndex === idx ? 'ring-2 ring-poker-gold animate-pulse' : 'ring-1 ring-gray-600/50'}
                     emote={activeEmotes[p.playerId] ?? null}
                     dimmed={isFolded}
@@ -493,8 +493,8 @@ export function PokerTable({ handState, currentPlayerId, gameId, turnTimeRemaini
             <div className="flex items-center gap-1.5">
               <Avatar
                 username={heroPlayer.username}
-                sizeClass="w-9 h-9 sm:w-11 sm:h-11"
-                textClass="text-sm sm:text-base"
+                sizeClass={AVATAR_SIZES.hero.size}
+                textClass={AVATAR_SIZES.hero.text}
                 ringClass={currentPlayerIndex === bottomIndex ? 'ring-2 ring-poker-gold' : 'ring-2 ring-gray-600/50'}
                 emote={activeEmotes[heroPlayer.playerId] ?? null}
                 bubbleSide="top"

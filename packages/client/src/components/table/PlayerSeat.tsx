@@ -1,6 +1,6 @@
 import type { HandPlayer, Card as CardType, EmoteId } from '@spin-and-go/shared';
 import { Card } from '../shared/Card';
-import { Avatar } from './Avatar';
+import { Avatar, AVATAR_SIZES } from './Avatar';
 
 interface PlayerSeatProps {
   player: HandPlayer;
@@ -29,7 +29,6 @@ interface PlayerSeatProps {
 export function PlayerSeat({ player, isActive, isDealer, showCards, holeCards = [], lastAction, isWinner, positionLabel, emote = null }: PlayerSeatProps) {
   const isFolded = player.status === 'folded';
   const isAllIn = player.status === 'all_in';
-  const firstLetter = player.username.charAt(0).toUpperCase();
 
 
   return (
@@ -59,8 +58,8 @@ export function PlayerSeat({ player, isActive, isDealer, showCards, holeCards = 
       <div className="relative">
         <Avatar
           username={player.username}
-          sizeClass="w-10 h-10 sm:w-12 sm:h-12"
-          textClass="text-sm sm:text-base"
+          sizeClass={AVATAR_SIZES.seat.size}
+          textClass={AVATAR_SIZES.seat.text}
           ringClass={
             isActive
               ? 'ring-2 ring-poker-gold animate-pulse'

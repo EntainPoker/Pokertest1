@@ -58,6 +58,33 @@ export default {
           '0%': { transform: 'translateX(-20px) scale(0.8)', opacity: '0' },
           '100%': { transform: 'translateX(0) scale(1)', opacity: '1' },
         },
+        // --- Deal choreography: the character reaches for the hole cards,
+        // peeks at them, then settles back into its seat slot. Transforms only
+        // (no layout properties) so it stays on the GPU and never reflows the
+        // table. See useDealAnimation for the timings these must match.
+        'avatar-reach': {
+          '0%': { transform: 'translateY(0) scale(1) rotate(0deg)' },
+          '60%': { transform: 'translateY(-18px) scale(1.22) rotate(-4deg)' },
+          '100%': { transform: 'translateY(-14px) scale(1.18) rotate(-2deg)' },
+        },
+        // Head movement while looking at the cards
+        'avatar-peek': {
+          '0%': { transform: 'translateY(-14px) scale(1.18) rotate(-2deg)' },
+          '30%': { transform: 'translateY(-10px) scale(1.18) rotate(5deg)' },
+          '65%': { transform: 'translateY(-12px) scale(1.2) rotate(-3deg)' },
+          '100%': { transform: 'translateY(-14px) scale(1.18) rotate(0deg)' },
+        },
+        'avatar-return': {
+          '0%': { transform: 'translateY(-14px) scale(1.18) rotate(0deg)' },
+          '100%': { transform: 'translateY(0) scale(1) rotate(0deg)' },
+        },
+        // The peel itself: corner lifts, card tilts up to the player, flips face up
+        'card-peel': {
+          '0%': { transform: 'perspective(600px) rotateY(180deg) rotateZ(0deg) translateY(0)' },
+          '35%': { transform: 'perspective(600px) rotateY(150deg) rotateZ(-10deg) translateY(-10px)' },
+          '70%': { transform: 'perspective(600px) rotateY(40deg) rotateZ(-6deg) translateY(-14px)' },
+          '100%': { transform: 'perspective(600px) rotateY(0deg) rotateZ(0deg) translateY(0)' },
+        },
       },
       animation: {
         'chip-to-pot': 'chip-to-pot 600ms ease-out forwards',
