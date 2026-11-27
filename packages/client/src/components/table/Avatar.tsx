@@ -86,6 +86,7 @@ export function Avatar({
   emote = null,
   dimmed = false,
   bubbleSide = 'top',
+  animationClass = '',
 }: AvatarProps) {
   const character = getAvatarCharacter(username);
   const state = emote ?? 'neutral';

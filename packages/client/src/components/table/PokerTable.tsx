@@ -11,6 +11,7 @@ import { getPositionLabels } from '../../services/positionLabels';
 import { Avatar, AVATAR_SIZES } from './Avatar';
 import { EmoteBar } from './EmoteBar';
 import { useEmotes } from '../../hooks/useEmotes';
+import { useDealAnimation, avatarPhaseClass, cardPhaseClass } from '../../hooks/useDealAnimation';
 
 interface ShowdownResult {
   winnerId: string;
@@ -96,6 +97,8 @@ export function PokerTable({ handState, currentPlayerId, gameId, turnTimeRemaini
   const [showLastHand, setShowLastHand] = useState(false);
   const myHoleCards = useGameStore((s) => s.myHoleCards);
   const { activeEmotes, sendEmote, onCooldown } = useEmotes(gameId, currentPlayerId);
+  // Deal choreography: the character reaches for the hole cards, peels them, returns to its slot.
+  const dealPhase = useDealAnimation(handState?.handNumber, myHoleCards.length);
 
   // Theme color classes for the oval table surface (bright green felt interior)
   const themeClasses: Record<string, string> = {
@@ -472,7 +475,7 @@ export function PokerTable({ handState, currentPlayerId, gameId, turnTimeRemaini
                 if (heroCards.length > 0) {
                   return heroCards.map((card, i) => (
                     <div key={i} className={`${i === 1 ? '-ml-4 sm:-ml-5' : ''}`}>
-                      <div className="scale-110 sm:scale-125 origin-bottom">
+                      <div className={`scale-110 sm:scale-125 origin-bottom ${cardPhaseClass(dealPhase)}`}>
                         <Card rank={card.rank} suit={card.suit} highlighted={heroHighlightedIndices?.has(i)} dimmed={heroIsLoser || (heroIsWinner && heroHighlightedIndices != null && !heroHighlightedIndices.has(i))} />
                       </div>
                     </div>
@@ -493,6 +496,7 @@ export function PokerTable({ handState, currentPlayerId, gameId, turnTimeRemaini
             <div className="flex items-center gap-1.5">
               <Avatar
                 username={heroPlayer.username}
+                animationClass={avatarPhaseClass(dealPhase)}
                 sizeClass={AVATAR_SIZES.hero.size}
                 textClass={AVATAR_SIZES.hero.text}
                 ringClass={currentPlayerIndex === bottomIndex ? 'ring-2 ring-poker-gold' : 'ring-2 ring-gray-600/50'}
