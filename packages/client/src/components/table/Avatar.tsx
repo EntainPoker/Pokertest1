@@ -94,7 +94,7 @@ export function Avatar({
           username,
         )} ${ringClass} ${dimmed ? 'opacity-40 grayscale' : ''}`}
       >
-        {showImage ? (
+        {src ? (
           <img
             key={src}
             src={src}
@@ -102,7 +102,7 @@ export function Avatar({
             className="w-full h-full object-cover"
             onError={() => {
               missingArt.add(src);
-              setImageFailed(true);
+              setExtIndex(firstUntried + 1);
             }}
             draggable={false}
           />
