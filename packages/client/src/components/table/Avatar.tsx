@@ -48,6 +48,12 @@ interface AvatarProps {
   dimmed?: boolean;
   /** Where the speech bubble sits relative to the avatar */
   bubbleSide?: 'top' | 'bottom';
+  /**
+   * Animation class driving the deal choreography (see useDealAnimation).
+   * Applied to the outer wrapper so the whole character moves, and so the
+   * transform does not fight the circular crop on the inner element.
+   */
+  animationClass?: string;
 }
 
 /**
