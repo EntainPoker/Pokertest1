@@ -17,9 +17,26 @@ export function getAvatarGradient(username: string): string {
   return AVATAR_GRADIENTS[username.charCodeAt(0) % AVATAR_GRADIENTS.length];
 }
 
+/**
+ * Avatar sizes, in one place so the table can be retuned without hunting
+ * through JSX. These must stay literal Tailwind strings — the compiler scans
+ * source text, so a computed class name would be stripped from the build.
+ *
+ * Sized up from 28–44px to carry detailed or animated character art; below
+ * roughly 80px, rendered 3D detail collapses into a smudge.
+ */
+export const AVATAR_SIZES = {
+  /** Opponent seats around the top of the table */
+  opponent: { size: 'w-14 h-14 sm:w-20 sm:h-20', text: 'text-lg sm:text-2xl' },
+  /** The local player, bottom centre */
+  hero: { size: 'w-16 h-16 sm:w-24 sm:h-24', text: 'text-xl sm:text-3xl' },
+  /** Standalone seat component */
+  seat: { size: 'w-16 h-16 sm:w-20 sm:h-20', text: 'text-xl sm:text-2xl' },
+} as const;
+
 interface AvatarProps {
   username: string;
-  /** Tailwind size classes, e.g. "w-9 h-9 sm:w-11 sm:h-11" */
+  /** Tailwind size classes — use AVATAR_SIZES rather than inlining */
   sizeClass: string;
   /** Tailwind text size for the fallback letter */
   textClass?: string;
