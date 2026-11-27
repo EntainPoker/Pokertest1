@@ -102,7 +102,9 @@ export function Avatar({
     ) ?? null;
 
   return (
-    <div className="relative shrink-0">
+    // origin-bottom keeps the character's feet planted while it leans and grows,
+    // so it reaches up towards the cards rather than scaling from its middle.
+    <div className={`relative shrink-0 origin-bottom will-change-transform ${animationClass}`}>
       {emote && (
         <div
           className={`absolute left-1/2 -translate-x-1/2 z-30 whitespace-nowrap pointer-events-none ${
